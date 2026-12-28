@@ -52,6 +52,8 @@ The notebooks reach the sheets through the service account in `python/feudbase-*
 
 Every `ff_` table holds v1 and v2 rows; the `DataVersion` column (`v1` or `v2`) tells them apart. v1 IDs come first (GameID 1–2136, RoundID 1–11095) and v2 continues from there (GameID 2137–2858, RoundID 11096–14800). Columns that only one version has are empty for the other. A CSV backup of every table from just before the merge is in `python/supabase_backup_2026-12-17/`.
 
+**Access (2026-12-27):** every table in the project, including the old sports tables, has row-level security. The public key can read but not write. Tables with personal details are closed to it, and the storage buckets are read-only. The notebooks and scripts use the private key or the direct login, which skip these rules. A table that is dropped and recreated (by the original FF, FM and SD notebooks or `v2_06_supabase.py`) loses its protection: run [`supabase_rls.py`](../python/supabase_rls.py) `--write` afterwards. Without `--write` it only lists what it would change.
+
 The connection settings are in `python/.env` (`SUPABASE_URL`, `SUPABASE_USER_ROLE`, plus Postgres `MUFL_*` variables for direct SQL).
 
 | Table | Role |
@@ -61,7 +63,8 @@ The connection settings are in `python/.env` (`SUPABASE_URL`, `SUPABASE_USER_ROL
 | `ff_round_ff_parsed`, `ff_round_fm_parsed`, `ff_round_sd_parsed` | Parsed outputs. The `_v1v2` notebooks replace only the chosen versions' rows; the original notebooks **drop and recreate** the table |
 | `ff_episode_guide` | GameID → season, episode, version. v2 rows also have air dates and the proposed TheTVDB match (`TVDB_*`, `match_quality`) |
 | `ff_post`, `ff_post_content`, `ff_post_date`, `ff_comment`, `ff_comment_date`, `ff_game`, `ff_game_content`, `ff_round_content`, `ff_family`, `ff_player` | Facts from Bobby's blog. Older v1-only CSV copies (named `fct_*`) are in [`tables_final/`](../tables_final/) |
-| `ff_family_town` | Standardized family towns, one row per FamilyID + DataVersion: Location_Raw (as Bobby wrote it), City, State (two-letter, DC for Washington), Town ("City, ST"), Town_Note ("Originally from …", or why the field isn't a town), Town_Flag (empty = sure; otherwise why it's a guess). Built by [`town_standardize.py`](../python/town_standardize.py) from `ff_family.Location`, which it only reads; see [Family towns](#family-towns) |
+| `ff_family_town` | Standardized family towns, one row per FamilyID + DataVersion: Location_Raw (as Bobby wrote it), City, State (two-letter, DC for Washington), Town ("City, ST"), Town_Note ("Originally from …", or why the field isn't a town), Town_Flag (empty = sure; otherwise why it's a guess), Town_Source (Bobby, captions, or Bobby + captions), Caption_Town (the town Steve says in the family's introduction). Built by [`town_standardize.py`](../python/town_standardize.py) from `ff_family.Location`, which it only reads; see [Family towns](#family-towns) |
+| `ff_caption_answer`, `ff_caption_relationship`, `ff_caption_fact`, `ff_caption_name`, `ff_caption_bobby_slip`, `ff_caption_faceoff`, `ff_caption_coverage` | Findings from the YouTube TV captions, created 2026-12-27: what was said beside Bobby's answer, how players are related, facts, name differences, slips in Bobby's record, faceoff order, and which games have captions. Read-only with the public key. `yttv/caption_review/to_supabase.py --write` refills them from the CSVs |
 | `ff_bullseye`, `ff_split_issues` | v2 only: the Bullseye segment, and problems found while splitting posts into games |
 | `ff_b31` | An old benchmark snapshot (one row per v1 game); not part of the pipeline |
 
@@ -74,6 +77,13 @@ Bobby's codes (CHI, BKN, K.C.) become cities, known misspellings are fixed (Swan
 a town with no state gets the state of the best-known city with that name. Brooklyn, Bronx, Queens and Staten Island stay
 separate towns. "X; orig. from Y" keeps X as the town and notes "Originally from Y"; with only an origin, a US origin becomes
 the town and a foreign one leaves the town blank. Anything uncertain gets a `Town_Flag`.
+
+Towns from the captions (2026-12-24): `yttv/caption_review/intro_check.py` reads Steve's introduction in every YouTube TV
+caption episode ("from Canton, Georgia, it's the Griffin family") into `intro_check.csv`. `town_standardize.py` then:
+- fills the town from the captions when Bobby wrote none (`Town_Source` = captions; a spelling no Bobby town has is flagged);
+- takes Steve's state when Bobby wrote a city with no state (`Bobby + captions`, e.g. Gainesville → Gainesville, GA);
+- otherwise keeps Bobby's town and flags "Steve says …" where the two differ (often a caption misspelling).
+Run `intro_check.py` first so the captions are current. `yttv/` is untracked; without it the caption columns stay blank.
 
 ```
 feud_env\Scripts\python.exe python\town_standardize.py           # writes python/towns/family_town.csv, changes nothing in Supabase
@@ -109,6 +119,8 @@ Start Jupyter **from `python/`**, because the credential paths (`.env`, `feudbas
 | `write_supabase_table` | Upserts by RoundID |
 | `create_or_replace_supabase_table` | Original notebooks: **drops** the table and recreates it (deletes v2 rows). `_v1v2` notebooks: replaces only the chosen versions' rows |
 
-In the `_v1v2` notebooks, `WRITE = False` turns every write into a CSV in `python/check_v1v2/`.
+In the `_v1v2` notebooks, `WRITE = False` turns every write into a CSV in `python/check_v1v2/` (made when needed; delete it when you're done).
 
-Before a write, save a backup. The `df_finished_benchmark/` and `previous_benchmarks/` folders hold earlier snapshots.
+Before a write, save a backup. The `df_finished_benchmark/` and `previous_benchmarks/` folders hold earlier snapshots; Supabase and sheet backups go in `archive/supabase_backups/` as zips.
+
+`python/post_urls.csv` maps each PostID (v1 and v2) to its URL on Bobby's blog.
