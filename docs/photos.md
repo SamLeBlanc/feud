@@ -17,7 +17,7 @@ pipeline can't be sure who someone is, it saves the picture as `probable` with t
 
 Built 2026-12-14 to 12-17. The history of that build is in [photos/PROGRESS.md](../photos/PROGRESS.md).
 
-YouTube downloads and cloud scans are running again (Sam, 2026-12-27).
+YouTube downloads and cloud scans are running (since 2026-12-27; on two PCs since 2026-12-29).
 
 ## Where things are
 
@@ -127,9 +127,13 @@ can meet again years later. Both such items were wrong. Check the air year, or t
 
 ### Estimated race ([race.py](../photos/race.py))
 
-Per family: a contact sheet (podium shot plus one headshot per player) goes to an OpenAI vision model, which picks
-one of 8 groups. The 2010 Census surname table is a second signal. A disagreement, low confidence, or a rare group
-without high confidence sets `review=1`. Output: `state/race.csv`. The OpenAI key is read from
+Per family with at least one headshot (3 were needed before 2026-12-31): the podium shot and each person's headshot, one by one under
+their name, go to an OpenAI vision model, which picks one of 8 groups for each person. **One member of a different group makes the family
+`mixed`** (Sam, 2026-12-31: 4 Black and 1 white is mixed). If anyone differs or is unclear it is asked three times and the majority wins.
+`review=1` means Sam decides: the answers disagreed, someone looked mixed themselves, the only difference is between groups that are hard to
+tell apart (such as Latino and white), or the 2010 Census surname table points elsewhere. The Explorer shows those as not known.
+Families Sam has decided are listed in `state/race_sam.txt` and are never relabeled; pictures in `state/race_skip.txt` are not used.
+Output: `state/race.csv`. The OpenAI key is read from
 `python/openai_feud.py` on the PC, or from `~/feud/race_key` on the VM. Both are secret.
 
 ## Cloud machines

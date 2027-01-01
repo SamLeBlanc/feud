@@ -13,9 +13,9 @@ What the repo itself shows (file dates and notebook comments):
 | When | What |
 |---|---|
 | 2023 (last git commit Apr 2023) | First version tracked in git under `feud/Notebooks/` (FEUD, Trakt, TV Guide, IMDB, Philo notebooks) and the first browser game |
-| Feb 2023 | Snapshot of Bobby's blog (`bobbymgsk/bobbymgsk_20230204.*`) |
-| Aug 2025 | LLM parsing: `openai_feud.py` sent every regular round to gpt-4o 10 times and kept the output most runs agreed on (`chat_output_*.csv`, compared in FF.ipynb). Those outputs became the first Round_Fixed, which Sam then corrected by hand in Google Sheets. Benchmarks are in `df_finished_benchmark/`. Details: [round-fixed-format.md](round-fixed-format.md#where-round_fixed-came-from) |
-| Sep 2025 | `tables_final/` exported. Fill-in rules and checks in FF.ipynb. Guesses&Answers one-row-per-entry table |
+| Feb 2023 | Snapshot of Bobby's blog (`human_archive/bobbymgsk/bobbymgsk_20230204.*`) |
+| Aug 2025 | LLM parsing: `openai_feud.py` sent every regular round to gpt-4o 10 times and kept the output most runs agreed on (`chat_output_*.csv`, compared in FF.ipynb). Those outputs became the first Round_Fixed, which Sam then corrected by hand in Google Sheets. Benchmarks are in `human_archive/df_finished_benchmark/`. Details: [round-fixed-format.md](round-fixed-format.md#where-round_fixed-came-from) |
+| Sep 2025 | `tables_final/` (now in `human_archive/`) exported. Fill-in rules and checks in FF.ipynb. Guesses&Answers one-row-per-entry table |
 | Nov–Dec 2025 | FM and SD sheets and notebooks finalised. `ff_final.csv`, `fm_final.csv`, `sd_final.csv` written |
 
 _TODO: earlier history, failed approaches worth remembering, key decisions._

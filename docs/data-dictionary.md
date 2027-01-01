@@ -68,7 +68,7 @@ The FF Google Sheet and the Supabase table `ff_round_ff_parsed` also carry the w
 | [`df_unresolved_full.csv`](../df_unresolved_full.csv) | 53 parse and check columns | Rounds that can't be verified, with notes on why |
 | [`all_entries.csv`](../all_entries.csv) | RoundID, answer, Review, Class | One row per entry. `Class` is a **draft** answer grouping (e.g. "eat/chew" → `eat`). `Review` is a working mark. |
 
-## `tables_final/` (older v1-only copies of the Supabase fact tables)
+## `human_archive/tables_final/` (older v1-only copies of the Supabase fact tables)
 
 These CSVs predate the v2 merge and the `ff_` table names: `fct_post.csv` is a copy of `ff_post`, and so on. They have no v2 rows and no `DataVersion` column.
 

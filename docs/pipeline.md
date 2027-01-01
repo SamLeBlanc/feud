@@ -3,7 +3,7 @@
 ## Data flow
 
 ```
-1. Scrape        bobbymgsk/ ── Bobby Extract - Current.ipynb ──► posts, comments, games, rounds
+1. Scrape        human_archive/bobbymgsk/ ── Bobby Extract - Current.ipynb ──► posts, comments, games, rounds
 2. Store         Supabase ff_* tables, v1 and v2 rows together (DataVersion column)
 3. Hand-correct  Google Sheets FF / FM / SD  ← Round_Fixed edited by hand (v1 and v2 in separate sheets)
 4. Parse+check   FF_v1v2 / FM_v1v2 / SD_v1v2.ipynb  → write back to the sheets, Supabase, *_final.csv
@@ -12,7 +12,7 @@
 
 v2 (Bobby's posts after 2/3/23) was built by the scripts in `python/v2/` and merged into the same Supabase tables on 2026-12-17; see [v2.md](v2.md).
 
-Supporting sources: [`game_info/`](../game_info/) (episode numbers, dates, family names from other sites) and [`yttv/`](../yttv/) (YouTube TV episode list and captions).
+Supporting sources: [`human_archive/game_info/`](../human_archive/game_info/) (episode numbers, dates, family names from other sites) and [`yttv/`](../yttv/) (YouTube TV episode list and captions).
 
 ## Notebooks
 
@@ -30,10 +30,10 @@ All notebooks are in [`python/`](../python/). The links open the `.ipynb` file. 
 | [Bobby Extract - OG.ipynb](../python/Bobby%20Extract%20-%20OG.ipynb) | Historical | The original extractor |
 | [FEUD.ipynb](../python/FEUD.ipynb) | Probably historical (unconfirmed) | Earlier all-in-one notebook; was critical at one point |
 | [openai_feud.py](../python/openai_feud.py) | Historical | gpt-4o, run 10 times per round, keeping the output most runs agreed on; produced the first Round_Fixed candidates ([details](round-fixed-format.md#where-round_fixed-came-from)). **Contains a hardcoded OpenAI key.** |
-| [game_info/*.ipynb](../game_info/) | Archive | Episode and air-date scrapers: Google sidebar, IMDB, Philo, TV Guide, Trakt |
+| [human_archive/game_info/*.ipynb](../human_archive/game_info/) | Archive | Episode and air-date scrapers: Google sidebar, IMDB, Philo, TV Guide, Trakt |
 | [yttv/*.ipynb](../yttv/) | In progress | YouTube TV episode list and captions |
 
-The FF, FM and SD notebooks share the same helper cells: **Sheet Funcs** (`load_df_from_sheet`, `write_to_sheet`) and **Supa Funcs** (`read_supabase_table`, `write_supabase_table`, `create_or_replace_supabase_table`). Each one starts from Supabase `ff_round_family` (rounds joined with family info), and the "Refresh" section is the part you re-run.
+The FF, FM and SD notebooks share the same helper cells: **Sheet Funcs** (`load_df_from_sheet`, `write_to_sheet`) and **Supa Funcs** (`read_supabase_table`, `write_supabase_table`, `create_or_replace_supabase_table`). `Bobby Extract - Current` and `FEUD` still read `../tables_final/`, which moved to `human_archive/tables_final/` on 2026-12-28: fix that path before running those cells. Each one starts from Supabase `ff_round_family` (rounds joined with family info), and the "Refresh" section is the part you re-run.
 
 **Since the v2 merge, don't run the originals' last cell.** `create_or_replace_supabase_table` drops the parsed table and recreates it from v1 rows only, which deletes the v2 rows. The original notebooks also now read v2 rounds from `ff_round_family`. Use the `_v1v2` copies.
 
@@ -50,9 +50,9 @@ The notebooks reach the sheets through the service account in `python/feudbase-*
 
 ## Supabase
 
-Every `ff_` table holds v1 and v2 rows; the `DataVersion` column (`v1` or `v2`) tells them apart. v1 IDs come first (GameID 1–2136, RoundID 1–11095) and v2 continues from there (GameID 2137–2858, RoundID 11096–14800). Columns that only one version has are empty for the other. A CSV backup of every table from just before the merge is in `python/supabase_backup_2026-12-17/`.
+Every `ff_` table holds v1 and v2 rows; the `DataVersion` column (`v1` or `v2`) tells them apart. v1 IDs come first (GameID 1–2136, RoundID 1–11095) and v2 continues from there (GameID 2137–2858, RoundID 11096–14800). Columns that only one version has are empty for the other. A CSV backup of every table from just before the merge is in `archive/supabase_backups/supabase_backup_2026-12-17.zip`.
 
-**Access (2026-12-27):** every table in the project, including the old sports tables, has row-level security. The public key can read but not write. Tables with personal details are closed to it, and the storage buckets are read-only. The notebooks and scripts use the private key or the direct login, which skip these rules. A table that is dropped and recreated (by the original FF, FM and SD notebooks or `v2_06_supabase.py`) loses its protection: run [`supabase_rls.py`](../python/supabase_rls.py) `--write` afterwards. Without `--write` it only lists what it would change.
+**Access (2026-12-27):** every table in the project, including the old sports tables, has row-level security. The public key can read but not write. Tables with personal details are closed to it, and the storage buckets are read-only. The notebooks and scripts use the private key or the direct login, which skip these rules. A table that is dropped and recreated (by the original FF, FM and SD notebooks, for example) loses its protection: run [`supabase_rls.py`](../python/supabase_rls.py) `--write` afterwards. Without `--write` it only lists what it would change.
 
 The connection settings are in `python/.env` (`SUPABASE_URL`, `SUPABASE_USER_ROLE`, plus Postgres `MUFL_*` variables for direct SQL).
 
@@ -62,14 +62,14 @@ The connection settings are in `python/.env` (`SUPABASE_URL`, `SUPABASE_USER_ROL
 | `ff_round_fixed` | Upserted from FF, FM and SD: RoundID, Round_Fixed, notes, Round_Content_Resolved. For v2, empty Round_Content_Resolved means not reviewed yet; FALSE means Claude flagged the round |
 | `ff_round_ff_parsed`, `ff_round_fm_parsed`, `ff_round_sd_parsed` | Parsed outputs. The `_v1v2` notebooks replace only the chosen versions' rows; the original notebooks **drop and recreate** the table |
 | `ff_episode_guide` | GameID → season, episode, version. v2 rows also have air dates and the proposed TheTVDB match (`TVDB_*`, `match_quality`) |
-| `ff_post`, `ff_post_content`, `ff_post_date`, `ff_comment`, `ff_comment_date`, `ff_game`, `ff_game_content`, `ff_round_content`, `ff_family`, `ff_player` | Facts from Bobby's blog. Older v1-only CSV copies (named `fct_*`) are in [`tables_final/`](../tables_final/) |
+| `ff_post`, `ff_post_content`, `ff_post_date`, `ff_comment`, `ff_comment_date`, `ff_game`, `ff_game_content`, `ff_round_content`, `ff_family`, `ff_player` | Facts from Bobby's blog. Older v1-only CSV copies (named `fct_*`) are in [`human_archive/tables_final/`](../human_archive/tables_final/) |
 | `ff_family_town` | Standardized family towns, one row per FamilyID + DataVersion: Location_Raw (as Bobby wrote it), City, State (two-letter, DC for Washington), Town ("City, ST"), Town_Note ("Originally from …", or why the field isn't a town), Town_Flag (empty = sure; otherwise why it's a guess), Town_Source (Bobby, captions, or Bobby + captions), Caption_Town (the town Steve says in the family's introduction). Built by [`town_standardize.py`](../python/town_standardize.py) from `ff_family.Location`, which it only reads; see [Family towns](#family-towns) |
 | `ff_family_town_conflict` | 24 families whose town differs between Bobby and the captions: both towns, what was heard, a quote, Claude's note and an empty `Sam_Decision`. Bobby's town stays in use. Filled by [`town_conflicts.py --write`](../python/town_conflicts.py) from `python/towns/town_conflicts.csv`; it never overwrites `Sam_Decision` |
 | `ff_caption_answer`, `ff_caption_relationship`, `ff_caption_fact`, `ff_caption_name`, `ff_caption_bobby_slip`, `ff_caption_faceoff`, `ff_caption_coverage` | Findings from the YouTube TV captions, created 2026-12-27: what was said beside Bobby's answer, how players are related, facts, name differences, slips in Bobby's record, faceoff order, and which games have captions. Read-only with the public key. `yttv/caption_review/to_supabase.py --write` refills them from the CSVs |
 | `ff_bullseye`, `ff_split_issues` | v2 only: the Bullseye segment, and problems found while splitting posts into games |
 | `ff_b31` | An old benchmark snapshot (one row per v1 game); not part of the pipeline |
 
-The draft schema is in [erd/ERD.pdf](../erd/ERD.pdf).
+The draft schema is in [human_archive/erd/ERD.pdf](../human_archive/erd/ERD.pdf).
 
 ### Family towns
 
@@ -134,6 +134,6 @@ In the `_v1v2` notebooks, `WRITE = False` turns every write into a CSV in `pytho
 `archive/FM_v1v2_before_2026-12-31.ipynb`. The same day's fixes went straight to the changed cells and rows, not through the notebook, so
 `fm_final.csv` and `v2/out/fm_final_v2.csv` are older than the sheets and Supabase until the notebook is next run with `WRITE = True`.
 
-Before a write, save a backup. The `df_finished_benchmark/` and `previous_benchmarks/` folders hold earlier snapshots; Supabase and sheet backups go in `archive/supabase_backups/` as zips.
+Before a write, save a backup. The `df_finished_benchmark/` and `previous_benchmarks/` folders in `human_archive/` hold earlier snapshots; Supabase and sheet backups go in `archive/supabase_backups/` as zips.
 
 `python/post_urls.csv` maps each PostID (v1 and v2) to its URL on Bobby's blog.
