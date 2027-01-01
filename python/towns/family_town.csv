@@ -1,0 +1,2772 @@
+FamilyID,DataVersion,Location_Raw,City,State,Town,Town_Note,Town_Flag,Town_Source,Caption_Town
+1.0,v1,,Gainesville,FL,"Gainesville, FL",,,captions,"Gainesville, FL"
+2.0,v1,,,,,,,,
+3.0,v1,,,,,,,,
+4.0,v1,,,,,,,,
+5.0,v1,,,,,,,,
+6.0,v1,,,,,,,,
+7.0,v1,,,,,,,,
+8.0,v1,,,,,,,,
+9.0,v1,,,,,,,,
+10.0,v1,,,,,,,,
+11.0,v1,,,,,,,,
+12.0,v1,,,,,,,,
+13.0,v1,,,,,,,,
+14.0,v1,,,,,,,,
+15.0,v1,,,,,,,,
+16.0,v1,,,,,,,,
+17.0,v1,,,,,,,,
+18.0,v1,,,,,,,,
+19.0,v1,,,,,,,,
+20.0,v1,,,,,,,,
+21.0,v1,,,,,,,,
+22.0,v1,,,,,,,,
+23.0,v1,,,,,,,,
+24.0,v1,,,,,,,,
+25.0,v1,,,,,,,,
+26.0,v1,,,,,,,,
+27.0,v1,,,,,,,,
+28.0,v1,,,,,,,,
+29.0,v1,,,,,,,,
+30.0,v1,,,,,,,,
+31.0,v1,,,,,,,,
+32.0,v1,,,,,,,,
+33.0,v1,,,,,,,,
+34.0,v1,,,,,,,,
+35.0,v1,,,,,,,,
+36.0,v1,,,,,,,,
+37.0,v1,,,,,,,,
+38.0,v1,,,,,,,,
+39.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+40.0,v1,,,,,,,,
+41.0,v1,,,,,,,,
+42.0,v1,,,,,,,,
+43.0,v1,,,,,,,,
+45.0,v1,,,,,,,,
+46.0,v1,,,,,,,,
+47.0,v1,,,,,,,,
+48.0,v1,,,,,,,,
+49.0,v1,,,,,,,,
+50.0,v1,,,,,,,,
+51.0,v1,,,,,,,,
+52.0,v1,,,,,,,,
+53.0,v1,,,,,,,,
+54.0,v1,,,,,,,,
+55.0,v1,,,,,,,,
+56.0,v1,,,,,,,,
+57.0,v1,,,,,,,,
+58.0,v1,,,,,,,,
+59.0,v1,,,,,,,,
+60.0,v1,,,,,,,,
+61.0,v1,,,,,,,,
+62.0,v1,,,,,,,,
+63.0,v1,,,,,,,,
+64.0,v1,,,,,,,,
+66.0,v1,,,,,,,,
+67.0,v1,,,,,,,,
+68.0,v1,,,,,,,,
+69.0,v1,,,,,,,,
+70.0,v1,,,,,,,,
+71.0,v1,,,,,,,,
+72.0,v1,,,,,,,,
+73.0,v1,,,,,,,,
+74.0,v1,,Mount Dora,FL,"Mount Dora, FL",,,captions,"Mount Dora, FL"
+75.0,v1,,,,,,,,
+75.5,v1,,,,,,,,
+76.0,v1,,,,,,,,
+77.0,v1,,,,,,,,
+79.0,v1,,,,,,,,
+80.0,v1,,,,,,,,
+81.0,v1,,,,,,,,
+82.0,v1,,,,,,,,
+83.0,v1,,,,,,,,
+84.0,v1,,,,,,,,
+85.0,v1,,,,,,,,
+87.0,v1,,,,,,,,
+88.0,v1,,,,,,,,
+89.0,v1,,,,,,,,
+90.0,v1,,,,,,,,
+91.0,v1,,,,,,,,
+92.0,v1,,,,,,,,
+93.0,v1,,,,,,,,
+94.0,v1,,,,,,,,
+95.0,v1,,,,,,,,
+96.0,v1,,,,,,,,
+97.0,v1,,,,,,,,
+98.0,v1,,,,,,,,
+99.0,v1,,,,,,,,
+100.0,v1,,,,,,,,
+101.0,v1,,,,,,,,
+102.0,v1,,,,,,,,
+103.0,v1,,,,,,,,
+104.0,v1,,,,,,,,
+105.0,v1,,,,,,,,
+106.0,v1,,,,,,,,
+107.0,v1,,,,,,,,
+108.0,v1,,,,,,,,
+109.0,v1,,,,,,,,
+110.0,v1,,,,,,,,
+111.0,v1,,,,,,,,
+112.0,v1,,,,,,,,
+113.0,v1,,,,,,,,
+114.0,v1,,,,,,,,
+115.0,v1,,,,,,,,
+116.0,v1,,,,,,,,
+117.0,v1,,,,,,,,
+118.0,v1,,,,,,,,
+119.0,v1,,,,,,,,
+120.0,v1,,,,,,,,
+121.0,v1,,,,,,,,
+122.0,v1,,,,,,,,
+123.0,v1,,,,,,,,
+124.0,v1,,,,,,,,
+125.0,v1,,,,,,,,
+126.0,v1,,,,,,,,
+127.0,v1,,,,,,,,
+128.0,v1,,,,,,,,
+129.0,v1,,,,,,,,
+130.0,v1,,,,,,,,
+131.0,v1,,,,,,,,
+132.0,v1,,,,,,,,
+133.0,v1,,,,,,,,
+134.0,v1,,,,,,,,
+135.0,v1,,,,,,,,
+136.0,v1,,,,,,,,
+138.0,v1,,,,,,,,
+139.0,v1,,,,,,,,
+140.0,v1,,,,,,,,
+141.0,v1,,,,,,,,
+142.0,v1,,,,,,,,
+143.0,v1,,,,,,,,
+145.0,v1,,,,,,,,
+146.0,v1,,,,,,,,
+147.0,v1,,,,,,,,
+148.0,v1,,,,,,,,
+150.0,v1,,,,,,,,
+156.0,v1,,,,,,,,
+157.0,v1,,,,,,,,
+158.0,v1,,,,,,,,
+159.0,v1,,,,,,,,
+160.0,v1,,,,,,,,
+161.0,v1,,,,,,,,
+162.0,v1,,,,,,,,
+163.0,v1,,,,,,,,
+165.0,v1,,,,,,,,
+166.0,v1,,,,,,,,
+167.0,v1,,,,,,,,
+168.0,v1,,,,,,,,
+169.0,v1,,,,,,,,
+171.0,v1,,,,,,,,
+172.0,v1,,,,,,,,
+173.0,v1,,,,,,,,
+175.0,v1,,,,,,,,
+177.0,v1,,,,,,,,
+178.0,v1,,,,,,,,
+179.0,v1,,,,,,,,
+180.0,v1,,,,,,,,
+181.0,v1,,,,,,,,
+182.0,v1,,,,,,,,
+183.0,v1,,,,,,,,
+184.0,v1,,,,,,,,
+185.0,v1,,,,,,,,
+186.0,v1,,,,,,,,
+187.0,v1,,,,,,,,
+188.0,v1,,,,,,,,
+189.0,v1,,,,,,,,
+190.0,v1,,,,,,,,
+191.0,v1,,,,,,,,
+192.0,v1,,,,,,,,
+193.0,v1,,,,,,,,
+194.0,v1,,,,,,,,
+196.0,v1,,,,,,,,
+197.0,v1,,,,,,,,
+198.0,v1,,,,,,,,
+199.0,v1,,,,,,,,
+201.0,v1,,,,,,,,
+202.0,v1,,,,,,,,
+203.0,v1,,,,,,,,
+204.0,v1,,,,,,,,
+205.0,v1,,,,,,,,
+206.0,v1,,,,,,,,
+207.0,v1,,,,,,,,
+208.0,v1,,,,,,,,
+209.0,v1,,,,,,,,
+210.0,v1,,,,,,,,
+211.0,v1,,Eagar,AZ,"Eagar, AZ",,,captions,"Eagar, AZ"
+212.0,v1,,,,,,,,
+213.0,v1,,,,,,,,
+214.0,v1,,,,,,,,
+215.0,v1,,,,,,,,
+216.0,v1,,,,,,,,
+217.0,v1,,,,,,,,
+218.0,v1,,,,,,,,
+219.0,v1,,,,,,,,
+220.0,v1,,,,,,,,
+222.0,v1,,,,,,,,
+223.0,v1,,,,,,,,
+224.0,v1,,,,,,,,
+225.0,v1,,,,,,,,
+226.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+227.0,v1,,,,,,,,
+228.0,v1,,Bronx,NY,"Bronx, NY",,,captions,"Bronx, NY"
+230.0,v1,,Dallas,TX,"Dallas, TX",,"one introduction says Little Elm, TX",captions,"Dallas, TX"
+231.0,v1,,Crestwood,KY,"Crestwood, KY",,,captions,"Crestwood, KY"
+232.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+233.0,v1,,Renton,WA,"Renton, WA",,,captions,"Renton, WA"
+234.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+235.0,v1,,Rowlett,TX,"Rowlett, TX",,,captions,"Rowlett, TX"
+236.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+237.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+238.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+239.0,v1,,Berlin,PA,"Berlin, PA",,,captions,"Berlin, PA"
+240.0,v1,,Charleston,SC,"Charleston, SC",,,captions,"Charleston, SC"
+241.0,v1,,Stillmore,GA,"Stillmore, GA",,,captions,"Stillmore, GA"
+242.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+243.0,v1,,Waterford,CT,"Waterford, CT",,,captions,"Waterford, CT"
+244.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+245.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+246.0,v1,,Waltham,MA,"Waltham, MA",,,captions,"Waltham, MA"
+247.0,v1,,Guthrie,OK,"Guthrie, OK",,,captions,"Guthrie, OK"
+248.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+249.0,v1,,Tinley Park,IL,"Tinley Park, IL",,,captions,"Tinley Park, IL"
+250.0,v1,,Lynden,WA,"Lynden, WA",,,captions,"Lynden, WA"
+251.0,v1,,Suwanee,GA,"Suwanee, GA",,,captions,"Suwanee, GA"
+252.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+253.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+254.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+255.0,v1,,Alpharetta,GA,"Alpharetta, GA",,,captions,"Alpharetta, GA"
+256.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+257.0,v1,,,,,,"captions say Chicago, IL and Champaign, IL",,
+258.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+259.0,v1,,Marysville,PA,"Marysville, PA",,,captions,"Marysville, PA"
+260.0,v1,,Woodstock,GA,"Woodstock, GA",,,captions,"Woodstock, GA"
+260.5,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+261.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+262.0,v1,,Blackfoot,ID,"Blackfoot, ID",,,captions,"Blackfoot, ID"
+263.0,v1,,Dublin,GA,"Dublin, GA",,,captions,"Dublin, GA"
+264.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+265.0,v1,,Renton,WA,"Renton, WA",,,captions,"Renton, WA"
+266.0,v1,,Huntsville,AL,"Huntsville, AL",,,captions,"Huntsville, AL"
+267.0,v1,,Cape Cod,MA,"Cape Cod, MA",,"a region, not a city",captions,"Cape Cod, MA"
+268.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+269.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+270.0,v1,,Boston,MA,"Boston, MA",,,captions,"Boston, MA"
+271.0,v1,,,,,,,,
+272.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+273.0,v1,,Douglasville,GA,"Douglasville, GA",,,captions,"Douglasville, GA"
+274.0,v1,,Tupelo,MS,"Tupelo, MS",,,captions,"Tupelo, MS"
+275.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+276.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+277.0,v1,,Winder,GA,"Winder, GA",,,captions,"Winder, GA"
+278.0,v1,,Laconia,NH,"Laconia, NH",,,captions,"Laconia, NH"
+278.5,v1,,Boston,MA,"Boston, MA",,,captions,"Boston, MA"
+279.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+280.0,v1,,Locust Grove,GA,"Locust Grove, GA",,,captions,"Locust Grove, GA"
+281.0,v1,,Alpharetta,GA,"Alpharetta, GA",,,captions,"Alpharetta, GA"
+283.0,v1,,,,,,,,
+284.0,v1,,Grafton,MA,"Grafton, MA",,,captions,"Grafton, MA"
+285.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+286.0,v1,,McDonough,GA,"McDonough, GA",,,captions,"McDonough, GA"
+287.0,v1,,,,,,,,
+288.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+289.0,v1,,Libertyville,IL,"Libertyville, IL",,,captions,"Libertyville, IL"
+290.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+291.0,v1,,Barrington,IL,"Barrington, IL",,,captions,"Barrington, IL"
+292.0,v1,,Norwalk,CT,"Norwalk, CT",,,captions,"Norwalk, CT"
+293.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+294.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+295.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+296.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+297.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+298.0,v1,,Hazlehurst,GA,"Hazlehurst, GA",,,captions,"Hazlehurst, GA"
+299.0,v1,,Vincent,AL,"Vincent, AL",,,captions,"Vincent, AL"
+300.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+301.0,v1,,Warren,RI,"Warren, RI",,,captions,"Warren, RI"
+302.0,v1,,Lawrenceville,GA,"Lawrenceville, GA",,,captions,"Lawrenceville, GA"
+303.0,v1,,Columbus,GA,"Columbus, GA",,,captions,"Columbus, GA"
+304.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+305.0,v1,,Dallas,GA,"Dallas, GA",,,captions,"Dallas, GA"
+306.0,v1,,Appleton,WI,"Appleton, WI",,,captions,"Appleton, WI"
+307.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+308.0,v1,,Shelton,CT,"Shelton, CT",,,captions,"Shelton, CT"
+309.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+310.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+311.0,v1,,Western Springs,IL,"Western Springs, IL",,,captions,"Western Springs, IL"
+312.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+313.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+314.0,v1,,Hillside,NJ,"Hillside, NJ",,,captions,"Hillside, NJ"
+315.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+316.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+317.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+318.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+319.0,v1,,Kansas City,KS,"Kansas City, KS",,,captions,"Kansas City, KS"
+320.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+321.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+322.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+323.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+324.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+325.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+326.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+327.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+328.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+329.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+330.0,v1,,LaGrange,GA,"LaGrange, GA",,,captions,"LaGrange, GA"
+331.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+332.0,v1,,Elmhurst,IL,"Elmhurst, IL",,,captions,"Elmhurst, IL"
+333.0,v1,,New London,WI,"New London, WI",,,captions,"New London, WI"
+334.0,v1,,New Orleans,LA,"New Orleans, LA",,,captions,"New Orleans, LA"
+338.0,v1,,Newark,NJ,"Newark, NJ",,,captions,"Newark, NJ"
+340.0,v1,,Boston,MA,"Boston, MA",,,captions,"Boston, MA"
+342.0,v1,,Fayetteville,GA,"Fayetteville, GA",,,captions,"Fayetteville, GA"
+345.5,v1,,Lexington,KY,"Lexington, KY",,,captions,"Lexington, KY"
+346.0,v1,,Everett,WA,"Everett, WA",,,captions,"Everett, WA"
+347.0,v1,,Waltham,MA,"Waltham, MA",,,captions,"Waltham, MA"
+347.5,v1,,Decatur,GA,"Decatur, GA",,,captions,"Decatur, GA"
+348.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+349.0,v1,,Union City,GA,"Union City, GA",,,captions,"Union City, GA"
+350.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+351.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+353.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+356.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+357.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+358.0,v1,,Columbia,SC,"Columbia, SC",,,captions,"Columbia, SC"
+359.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+360.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+361.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+362.0,v1,,Worcester,MA,"Worcester, MA",,,captions,"Worcester, MA"
+363.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+364.0,v1,,Carteret,NJ,"Carteret, NJ",,,captions,"Carteret, NJ"
+365.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+366.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+367.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+368.0,v1,,,,,,,,
+369.0,v1,,Minneapolis,MN,"Minneapolis, MN",,,captions,"Minneapolis, MN"
+370.0,v1,,Loganville,GA,"Loganville, GA",,,captions,"Loganville, GA"
+371.0,v1,,Pepperell,MA,"Pepperell, MA",,,captions,"Pepperell, MA"
+372.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+373.0,v1,,LaPlace,LA,"LaPlace, LA",,,captions,"LaPlace, LA"
+374.0,v1,,Seattle,WA,"Seattle, WA",,,captions,"Seattle, WA"
+375.0,v1,,Atlantic City,NJ,"Atlantic City, NJ",,,captions,"Atlantic City, NJ"
+376.0,v1,,Belle Vernon,PA,"Belle Vernon, PA",,,captions,"Belle Vernon, PA"
+377.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+378.0,v1,,Myrtle Beach,SC,"Myrtle Beach, SC",,,captions,"Myrtle Beach, SC"
+379.0,v1,,Crown Point,IN,"Crown Point, IN",,,captions,"Crown Point, IN"
+380.0,v1,,Powder Springs,GA,"Powder Springs, GA",,,captions,"Powder Springs, GA"
+381.0,v1,,Pacific,WA,"Pacific, WA",,,captions,"Pacific, WA"
+382.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+383.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+385.0,v1,,,,,,,,
+386.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+387.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+388.0,v1,,Puyallup,WA,"Puyallup, WA",,,captions,"Puyallup, WA"
+389.0,v1,,Lansing,MI,"Lansing, MI",,,captions,"Lansing, MI"
+390.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+391.0,v1,,Milton,GA,"Milton, GA",,,captions,"Milton, GA"
+392.0,v1,,Newnan,GA,"Newnan, GA",,,captions,"Newnan, GA"
+394.0,v1,,Johnstown,PA,"Johnstown, PA",,,captions,"Johnstown, PA"
+395.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+396.0,v1,,Olympia,WA,"Olympia, WA",,,captions,"Olympia, WA"
+397.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+398.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+399.0,v1,,Leominster,MA,"Leominster, MA",,,captions,"Leominster, MA"
+400.0,v1,,Maywood,IL,"Maywood, IL",,,captions,"Maywood, IL"
+401.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+402.0,v1,,Roswell,GA,"Roswell, GA",,,captions,"Roswell, GA"
+403.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+404.0,v1,,St. Charles,IL,"St. Charles, IL",,,captions,"St. Charles, IL"
+405.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+406.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+407.0,v1,,,,,,,,
+408.0,v1,,Alpharetta,GA,"Alpharetta, GA",,,captions,"Alpharetta, GA"
+409.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+412.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+413.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+414.0,v1,,Columbus,GA,"Columbus, GA",,,captions,"Columbus, GA"
+415.0,v1,,,,,,,,
+416.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+417.0,v1,,Pittsburgh,PA,"Pittsburgh, PA",,,captions,"Pittsburgh, PA"
+418.0,v1,,Roy,WA,"Roy, WA",,,captions,"Roy, WA"
+419.0,v1,,Providence,RI,"Providence, RI",,,captions,"Providence, RI"
+420.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+422.0,v1,,Leicester,MA,"Leicester, MA",,,captions,"Leicester, MA"
+423.0,v1,,Lithonia,GA,"Lithonia, GA",,,captions,"Lithonia, GA"
+424.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+425.0,v1,,,,,,,,
+426.0,v1,,Pittsburg,CA,"Pittsburg, CA",,,captions,"Pittsburg, CA"
+427.0,v1,,,,,,,,
+428.0,v1,,Hyattsville,MD,"Hyattsville, MD",,,captions,"Hyattsville, MD"
+429.0,v1,,,,,,,,
+430.0,v1,,West Orange,NJ,"West Orange, NJ",,,captions,"West Orange, NJ"
+431.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+432.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+433.0,v1,,,,,,,,
+434.0,v1,,,,,,,,
+435.0,v1,,Maplewood,NJ,"Maplewood, NJ",,,captions,"Maplewood, NJ"
+437.0,v1,,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,captions,"Fort Lauderdale, FL"
+438.0,v1,,Beresford,SD,"Beresford, SD",,,captions,"Beresford, SD"
+439.0,v1,,Burlingame,CA,"Burlingame, CA",,,captions,"Burlingame, CA"
+440.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+440.5,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+441.0,v1,,Lithonia,GA,"Lithonia, GA",,,captions,"Lithonia, GA"
+442.0,v1,,Glendale,AZ,"Glendale, AZ",,,captions,"Glendale, AZ"
+443.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+444.0,v1,,Alexandria,VA,"Alexandria, VA",,,captions,"Alexandria, VA"
+445.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+446.0,v1,,San Mateo,CA,"San Mateo, CA",,,captions,"San Mateo, CA"
+447.0,v1,,Phoenix,AZ,"Phoenix, AZ",,,captions,"Phoenix, AZ"
+448.0,v1,,Temple Hills,MD,"Temple Hills, MD",,,captions,"Temple Hills, MD"
+449.0,v1,,Coral Springs,FL,"Coral Springs, FL",,,captions,"Coral Springs, FL"
+451.0,v1,,Fayetteville,NC,"Fayetteville, NC",,,captions,"Fayetteville, NC"
+452.0,v1,,Woodstock,GA,"Woodstock, GA",,,captions,"Woodstock, GA"
+453.0,v1,,Bowie,MD,"Bowie, MD",,,captions,"Bowie, MD"
+454.0,v1,,Oakland,CA,"Oakland, CA",,,captions,"Oakland, CA"
+455.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+456.0,v1,,Decatur,GA,"Decatur, GA",,,captions,"Decatur, GA"
+457.0,v1,,Oak Forest,IL,"Oak Forest, IL",,,captions,"Oak Forest, IL"
+458.0,v1,,Phoenix,AZ,"Phoenix, AZ",,,captions,"Phoenix, AZ"
+459.0,v1,,Camden,NJ,"Camden, NJ",,,captions,"Camden, NJ"
+461.0,v1,,Phoenix,AZ,"Phoenix, AZ",,,captions,"Phoenix, AZ"
+462.0,v1,,,,,,,,
+463.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+464.0,v1,,,,,,,,
+465.0,v1,,,,,,,,
+466.0,v1,,,,,,"captions say Bridgeton, NJ (E43, E47) and Brigantine, NJ (E45)",,
+467.0,v1,,McDonough,GA,"McDonough, GA",,,captions,"McDonough, GA"
+468.0,v1,,Westfield,IN,"Westfield, IN",,,captions,"Westfield, IN"
+469.0,v1,,Camden,NJ,"Camden, NJ",,,captions,"Camden, NJ"
+470.0,v1,,Pollock Pines,CA,"Pollock Pines, CA",,,captions,"Pollock Pines, CA"
+471.0,v1,,Cumming,GA,"Cumming, GA",,,captions,"Cumming, GA"
+472.0,v1,,,,,,,,
+473.0,v1,,Gilbert,AZ,"Gilbert, AZ",,,captions,"Gilbert, AZ"
+474.0,v1,,Sacramento,CA,"Sacramento, CA",,,captions,"Sacramento, CA"
+475.0,v1,,Scottsdale,AZ,"Scottsdale, AZ",,,captions,"Scottsdale, AZ"
+476.0,v1,,Wilton,CA,"Wilton, CA",,,captions,"Wilton, CA"
+477.0,v1,,Miami,FL,"Miami, FL",,,captions,"Miami, FL"
+478.0,v1,,,,,,,,
+479.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+480.0,v1,,,,,,,,
+481.0,v1,,Tewksbury,MA,"Tewksbury, MA",,,captions,"Tewksbury, MA"
+482.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+483.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+484.0,v1,,,,,,,,
+485.0,v1,,Birmingham,AL,"Birmingham, AL",,,captions,"Birmingham, AL"
+486.0,v1,,,,,,,,
+487.0,v1,,,,,,,,
+488.0,v1,,San Francisco,CA,"San Francisco, CA",,,captions,"San Francisco, CA"
+489.0,v1,,Miami,FL,"Miami, FL",,,captions,"Miami, FL"
+490.0,v1,,Alpharetta,GA,"Alpharetta, GA",,,captions,"Alpharetta, GA"
+491.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+492.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+493.0,v1,,Houston,TX,"Houston, TX",,,captions,"Houston, TX"
+495.0,v1,,San Jose,CA,"San Jose, CA",,,captions,"San Jose, CA"
+496.0,v1,,Canton,GA,"Canton, GA",,,captions,"Canton, GA"
+497.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+498.0,v1,,McDonough,GA,"McDonough, GA",,,captions,"McDonough, GA"
+499.0,v1,,,,,,,,
+500.0,v1,,Santa Rosa,CA,"Santa Rosa, CA",,,captions,"Santa Rosa, CA"
+501.0,v1,,,,,,,,
+502.0,v1,,Ringgold,GA,"Ringgold, GA",,,captions,"Ringgold, GA"
+503.0,v1,,Manvel,TX,"Manvel, TX",,,captions,"Manvel, TX"
+504.0,v1,,Oakland,CA,"Oakland, CA",,"Steve says ""Oaktown""",captions,"Oakland, CA"
+505.0,v1,,Detroit,MI,"Detroit, MI",,,captions,"Detroit, MI"
+506.0,v1,,Milwaukee,WI,"Milwaukee, WI",,,captions,"Milwaukee, WI"
+507.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+508.0,v1,,Miami,FL,"Miami, FL",,,captions,"Miami, FL"
+509.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+510.0,v1,,Bedford,IN,"Bedford, IN",,,captions,"Bedford, IN"
+511.0,v1,,Sugar Land,TX,"Sugar Land, TX",,,captions,"Sugar Land, TX"
+513.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+514.0,v1,,Antioch,CA,"Antioch, CA",,,captions,"Antioch, CA"
+515.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+516.0,v1,,Boston,MA,"Boston, MA",,,captions,"Boston, MA"
+518.0,v1,,Philadelphia,PA,"Philadelphia, PA",,,captions,"Philadelphia, PA"
+520.0,v1,,Alexandria,VA,"Alexandria, VA",,,captions,"Alexandria, VA"
+521.0,v1,,,,,,,,
+522.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+524.0,v1,,Dawsonville,GA,"Dawsonville, GA",,,captions,"Dawsonville, GA"
+525.0,v1,,Pembroke Pines,FL,"Pembroke Pines, FL",,"captioned ""Pembroke Palms"" once",captions,"Pembroke Pines, FL"
+526.0,v1,,,,,,,,
+527.0,v1,,Mesa,AZ,"Mesa, AZ",,,captions,"Mesa, AZ"
+528.0,v1,,,,,,,,
+529.0,v1,,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,captions,"Fort Lauderdale, FL"
+531.0,v1,,Hanover Township,NJ,"Hanover Township, NJ",,,captions,"Hanover Township, NJ"
+532.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+533.0,v1,,Covington,GA,"Covington, GA",,,captions,"Covington, GA"
+534.0,v1,,Phoenix,AZ,"Phoenix, AZ",,,captions,"Phoenix, AZ"
+535.0,v1,,Decatur,GA,"Decatur, GA",,,captions,"Decatur, GA"
+538.0,v1,,Raleigh,NC,"Raleigh, NC",,,captions,"Raleigh, NC"
+540.0,v1,,Philadelphia,PA,"Philadelphia, PA",,,captions,"Philadelphia, PA"
+541.0,v1,,Little Rock,AR,"Little Rock, AR",,,captions,"Little Rock, AR"
+542.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+543.0,v1,,San Jose,CA,"San Jose, CA",,,captions,"San Jose, CA"
+544.0,v1,,Cincinnati,OH,"Cincinnati, OH",,,captions,"Cincinnati, OH"
+545.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+546.0,v1,,Pacific Grove,CA,"Pacific Grove, CA",,,captions,"Pacific Grove, CA"
+547.0,v1,,Philadelphia,PA,"Philadelphia, PA",,,captions,"Philadelphia, PA"
+549.0,v1,,Washington,DC,"Washington, DC",,,captions,"Washington, DC"
+551.0,v1,,Pflugerville,TX,"Pflugerville, TX",,,captions,"Pflugerville, TX"
+552.0,v1,,Carmel,IN,"Carmel, IN",,,captions,"Carmel, IN"
+553.0,v1,,Hallandale Beach,FL,"Hallandale Beach, FL",,,captions,"Hallandale Beach, FL"
+554.0,v1,,Barnesville,GA,"Barnesville, GA",,,captions,"Barnesville, GA"
+555.0,v1,,Holly Pond,AL,"Holly Pond, AL",,,captions,"Holly Pond, AL"
+556.0,v1,,Sharpsburg,GA,"Sharpsburg, GA",,,captions,"Sharpsburg, GA"
+557.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+558.0,v1,,Houston,TX,"Houston, TX",,,captions,"Houston, TX"
+559.0,v1,,Woonsocket,RI,"Woonsocket, RI",,,captions,"Woonsocket, RI"
+560.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+561.0,v1,,Indianapolis,IN,"Indianapolis, IN",,,captions,"Indianapolis, IN"
+562.0,v1,,Stockton,CA,"Stockton, CA",,,captions,"Stockton, CA"
+563.0,v1,,,,,,,,
+564.0,v1,,Oakland,CA,"Oakland, CA",,,captions,"Oakland, CA"
+565.0,v1,,Woodmere,NY,"Woodmere, NY",,,captions,"Woodmere, NY"
+566.0,v1,,Round Rock,TX,"Round Rock, TX",,,captions,"Round Rock, TX"
+568.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+571.0,v1,,Miami,FL,"Miami, FL",,,captions,"Miami, FL"
+572.0,v1,,Hampton,GA,"Hampton, GA",,,captions,"Hampton, GA"
+573.0,v1,,Washington,DC,"Washington, DC",,,captions,"Washington, DC"
+574.0,v1,,Phoenix,AZ,"Phoenix, AZ",,,captions,"Phoenix, AZ"
+575.0,v1,,Tuscaloosa,AL,"Tuscaloosa, AL",,,captions,"Tuscaloosa, AL"
+576.0,v1,,Boston,MA,"Boston, MA",,,captions,"Boston, MA"
+579.0,v1,,Lawrenceville,GA,"Lawrenceville, GA",,,captions,"Lawrenceville, GA"
+580.0,v1,,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,captions,"Fort Lauderdale, FL"
+581.0,v1,,Villa Rica,GA,"Villa Rica, GA",,,captions,"Villa Rica, GA"
+582.0,v1,,Brooklyn,NY,"Brooklyn, NY",,,captions,"Brooklyn, NY"
+583.0,v1,,Temple,GA,"Temple, GA",,,captions,"Temple, GA"
+584.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+585.0,v1,,,,,,,,
+587.0,v1,,,,,,,,
+589.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+590.0,v1,,,,,,,,
+591.0,v1,,Burlington,NJ,"Burlington, NJ",,,captions,"Burlington, NJ"
+592.0,v1,,,,,,,,
+593.0,v1,,Philadelphia,PA,"Philadelphia, PA",,,captions,"Philadelphia, PA"
+596.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+597.0,v1,,Modesto,CA,"Modesto, CA",,,captions,"Modesto, CA"
+598.0,v1,,Phoenix,AZ,"Phoenix, AZ",,,captions,"Phoenix, AZ"
+599.0,v1,,Washington,DC,"Washington, DC",,,captions,"Washington, DC"
+600.0,v1,,Pembroke Pines,FL,"Pembroke Pines, FL",,,captions,"Pembroke Pines, FL"
+601.0,v1,,Columbus,GA,"Columbus, GA",,,captions,"Columbus, GA"
+602.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+603.0,v1,,Columbus,GA,"Columbus, GA",,,captions,"Columbus, GA"
+604.0,v1,,Groton,MA,"Groton, MA",,,captions,"Groton, MA"
+605.0,v1,,Philadelphia,PA,"Philadelphia, PA",,,captions,"Philadelphia, PA"
+606.0,v1,,San Leandro,CA,"San Leandro, CA",,,captions,"San Leandro, CA"
+607.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+608.0,v1,,Columbus,GA,"Columbus, GA",,,captions,"Columbus, GA"
+609.0,v1,,,,,,,,
+610.0,v1,,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,captions,"Fort Lauderdale, FL"
+611.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+613.0,v1,,Salt Lake City,UT,"Salt Lake City, UT",,,captions,"Salt Lake City, UT"
+614.0,v1,,Douglasville,GA,"Douglasville, GA",,,captions,"Douglasville, GA"
+615.0,v1,,Kokomo,IN,"Kokomo, IN",,,captions,"Kokomo, IN"
+616.0,v1,,Newnan,GA,"Newnan, GA",,,captions,"Newnan, GA"
+617.0,v1,,,,,,,,
+620.0,v1,,Henderson,TN,"Henderson, TN",,,captions,"Henderson, TN"
+622.0,v1,,,,,,,,
+623.0,v1,,McDonough,GA,"McDonough, GA",,,captions,"McDonough, GA"
+624.0,v1,,Cross Plains,TN,"Cross Plains, TN",,,captions,"Cross Plains, TN"
+625.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+626.0,v1,,Franklin Park,NJ,"Franklin Park, NJ",,,captions,"Franklin Park, NJ"
+627.0,v1,,Arlington,TX,"Arlington, TX",,,captions,"Arlington, TX"
+628.0,v1,,Tampa,FL,"Tampa, FL",,,captions,"Tampa, FL"
+629.0,v1,,Bronx,NY,"Bronx, NY",,,captions,"Bronx, NY"
+630.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+631.0,v1,,Munster,IN,"Munster, IN",,,captions,"Munster, IN"
+632.0,v1,,,,,,,,
+633.0,v1,,Plant City,FL,"Plant City, FL",,,captions,"Plant City, FL"
+634.0,v1,,Charleston,SC,"Charleston, SC",,,captions,"Charleston, SC"
+635.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+636.0,v1,,Dacula,GA,"Dacula, GA",,,captions,"Dacula, GA"
+636.5,v1,,Kennesaw,GA,"Kennesaw, GA",,,captions,"Kennesaw, GA"
+637.0,v1,,,,,,"captions say Langston, SC; no such town known, probably misheard",,
+638.0,v1,,Fresno,CA,"Fresno, CA",,,captions,"Fresno, CA"
+639.0,v1,,Mount Juliet,TN,"Mount Juliet, TN",,,captions,"Mount Juliet, TN"
+640.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+641.0,v1,,,,,,,,
+642.0,v1,,Fayetteville,GA,"Fayetteville, GA",,,captions,"Fayetteville, GA"
+643.0,v1,,Savannah,GA,"Savannah, GA",,,captions,"Savannah, GA"
+644.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+645.0,v1,,,,,,,,
+646.0,v1,,Tampa,FL,"Tampa, FL",,,captions,"Tampa, FL"
+647.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+648.0,v1,"Champlin, MN",Champlin,MN,"Champlin, MN",,,Bobby,"Champlin, MN"
+649.0,v1,,Old Bridge,NJ,"Old Bridge, NJ",,,captions,"Old Bridge, NJ"
+650.0,v1,,Poughkeepsie,NY,"Poughkeepsie, NY",,,captions,"Poughkeepsie, NY"
+651.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+652.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+653.0,v1,,Tampa,FL,"Tampa, FL",,,captions,"Tampa, FL"
+654.0,v1,,Kennett,MO,"Kennett, MO",,,captions,"Kennett, MO"
+655.0,v1,,,,,,"captions say Lansing, SC; no such town known, probably misheard",,
+656.0,v1,,Montevallo,AL,"Montevallo, AL",,,captions,"Montevallo, AL"
+657.0,v1,,Akron,OH,"Akron, OH",,,captions,"Akron, OH"
+658.0,v1,,,,,,,,
+659.0,v1,,,,,,,,
+660.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+661.0,v1,,,,,,,,
+662.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+663.0,v1,,,,,,,,
+664.0,v1,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,"Douglasville, GA"
+665.0,v1,,,,,,,,
+666.0,v1,,,,,,,,
+667.0,v1,,Rome,GA,"Rome, GA",,,captions,"Rome, GA"
+668.0,v1,,,,,,,,
+669.0,v1,,College Grove,TN,"College Grove, TN",,,captions,"College Grove, TN"
+670.0,v1,,St. Petersburg,FL,"St. Petersburg, FL",,,captions,"St. Petersburg, FL"
+671.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+672.0,v1,,Belgrade,MN,"Belgrade, MN",,,captions,"Belgrade, MN"
+673.0,v1,,Vance,SC,"Vance, SC",,,captions,"Vance, SC"
+674.0,v1,,Naperville,IL,"Naperville, IL",,,captions,"Naperville, IL"
+675.0,v1,,Bear,DE,"Bear, DE",,,captions,"Bear, DE"
+676.0,v1,,Lickskillet,KY,"Lickskillet, KY",,said once; not checked against a map,captions,"Lickskillet, KY"
+677.0,v1,,,,,,,,
+678.0,v1,,Fargo,ND,"Fargo, ND",,,captions,"Fargo, ND"
+679.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+680.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+681.0,v1,,Dayton,TN,"Dayton, TN",,,captions,"Dayton, TN"
+682.0,v1,,Augusta,GA,"Augusta, GA",,,captions,"Augusta, GA"
+683.0,v1,,Roswell,GA,"Roswell, GA",,,captions,"Roswell, GA"
+684.0,v1,,Columbia,SC,"Columbia, SC",,,captions,"Columbia, SC"
+685.0,v1,,Tampa,FL,"Tampa, FL",,,captions,"Tampa, FL"
+686.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+687.0,v1,,Grady,AL,"Grady, AL",,,captions,"Grady, AL"
+688.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+689.0,v1,,Charleston,SC,"Charleston, SC",,,captions,"Charleston, SC"
+690.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+691.0,v1,,St. Paul,MN,"St. Paul, MN",,,captions,"St. Paul, MN"
+693.0,v1,,St. Paul,MN,"St. Paul, MN",,,captions,"St. Paul, MN"
+694.0,v1,,Houston,TX,"Houston, TX",,,captions,"Houston, TX"
+695.0,v1,,Ellsworth,WI,"Ellsworth, WI",,,captions,"Ellsworth, WI"
+696.0,v1,,Brooklyn,NY,"Brooklyn, NY",,,captions,"Brooklyn, NY"
+697.0,v1,,Tifton,GA,"Tifton, GA",,,captions,"Tifton, GA"
+698.0,v1,,Powder Springs,GA,"Powder Springs, GA",,,captions,"Powder Springs, GA"
+699.0,v1,,Vidalia,GA,"Vidalia, GA",,"one introduction is captioned ""Dahlia""",captions,"Vidalia, GA"
+702.0,v1,,Lanett,AL,"Lanett, AL",,,captions,"Lanett, AL"
+703.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+704.0,v1,,Columbia,TN,"Columbia, TN",,,captions,"Columbia, TN"
+705.0,v1,,Washington,DC,"Washington, DC",,,captions,"Washington, DC"
+706.0,v1,,Charleston,SC,"Charleston, SC",,,captions,"Charleston, SC"
+707.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+708.0,v1,,Athens,GA,"Athens, GA",,,captions,"Athens, GA"
+709.0,v1,,Anniston,AL,"Anniston, AL",,,captions,"Anniston, AL"
+710.0,v1,,Summerville,SC,"Summerville, SC",,,captions,"Summerville, SC"
+711.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+712.0,v1,,Port St. Lucie,FL,"Port St. Lucie, FL",,,captions,"Port St. Lucie, FL"
+713.0,v1,,Columbia,SC,"Columbia, SC",,,captions,"Columbia, SC"
+716.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+717.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+718.0,v1,,Pearland,TX,"Pearland, TX",,,captions,"Pearland, TX"
+719.0,v1,,Dickson,TN,"Dickson, TN",,"captioned ""Dixon""",captions,"Dickson, TN"
+720.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+721.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+722.0,v1,,Buffalo Lake,MN,"Buffalo Lake, MN",,,captions,"Buffalo Lake, MN"
+723.0,v1,,Alpharetta,GA,"Alpharetta, GA",,,captions,"Alpharetta, GA"
+724.0,v1,,Philadelphia,PA,"Philadelphia, PA",,,captions,"Philadelphia, PA"
+725.0,v1,,Tampa,FL,"Tampa, FL",,,captions,"Tampa, FL"
+726.0,v1,,Cross,SC,"Cross, SC",,,captions,"Cross, SC"
+727.0,v1,,Loganville,GA,"Loganville, GA",,,captions,"Loganville, GA"
+728.0,v1,,,,,,,,
+729.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+730.0,v1,,,,,,,,
+731.0,v1,,Manitowoc,WI,"Manitowoc, WI",,,captions,"Manitowoc, WI"
+732.0,v1,,,,,,,,
+733.0,v1,,Warner Robins,GA,"Warner Robins, GA",,,captions,"Warner Robins, GA"
+733.5,v1,,,,,,,,
+734.0,v1,,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,captions,"Fort Lauderdale, FL"
+735.0,v1,,,,,,,,
+736.0,v1,,Hendersonville,TN,"Hendersonville, TN",,,captions,"Hendersonville, TN"
+737.0,v1,,,,,,,,
+738.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+739.0,v1,"Richmond, VA",Richmond,VA,"Richmond, VA",,,Bobby,
+740.0,v1,,Augusta,GA,"Augusta, GA",,,captions,"Augusta, GA"
+741.0,v1,,,,,,,,
+742.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+742.5,v1,,,,,,,,
+743.0,v1,,Delano,MN,"Delano, MN",,,captions,"Delano, MN"
+744.0,v1,,Pottstown,PA,"Pottstown, PA",,,captions,"Pottstown, PA"
+745.0,v1,,,,,,,,
+746.0,v1,,,,,,,,
+747.0,v1,,Columbia,SC,"Columbia, SC",,,captions,"Columbia, SC"
+748.0,v1,,,,,,,,
+749.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+750.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+751.0,v1,,Jacksonville,AL,"Jacksonville, AL",,,captions,"Jacksonville, AL"
+752.0,v1,,Tucker,GA,"Tucker, GA",,,captions,"Tucker, GA"
+753.0,v1,,,,,,,,
+754.0,v1,,New Hampton,IA,"New Hampton, IA",,,captions,"New Hampton, IA"
+755.0,v1,,,,,,,,
+756.0,v1,,Riverview,FL,"Riverview, FL",,,captions,"Riverview, FL"
+757.0,v1,,,,,,,,
+758.0,v1,,Sweetwater,TN,"Sweetwater, TN",,,captions,"Sweetwater, TN"
+759.0,v1,,,,,,,,
+760.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+763.0,v1,,,,,,,,
+764.0,v1,,Clearwater,FL,"Clearwater, FL",,,captions,"Clearwater, FL"
+765.0,v1,,,,,,,,
+767.0,v1,,Charlotte,NC,"Charlotte, NC",,,captions,"Charlotte, NC"
+768.0,v1,,Minneapolis,MN,"Minneapolis, MN",,,captions,"Minneapolis, MN"
+769.0,v1,,Ellenwood,GA,"Ellenwood, GA",,,captions,"Ellenwood, GA"
+770.0,v1,,,,,,,,
+771.0,v1,,Birmingham,AL,"Birmingham, AL",,,captions,"Birmingham, AL"
+772.0,v1,,Lansing,MI,"Lansing, MI",,,captions,"Lansing, MI"
+773.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+774.0,v1,,Plainfield,NJ,"Plainfield, NJ",,,captions,"Plainfield, NJ"
+775.0,v1,,,,,,,,
+776.0,v1,,San Diego,CA,"San Diego, CA",,,captions,"San Diego, CA"
+777.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+778.0,v1,,Verona,NJ,"Verona, NJ",,,captions,"Verona, NJ"
+779.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+780.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+781.0,v1,,,,,,,,
+782.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+783.0,v1,,Valley,AL,"Valley, AL",,,captions,"Valley, AL"
+784.0,v1,,,,,,,,
+785.0,v1,,,,,,,,
+786.0,v1,,,,,,,,
+788.0,v1,,Ellenwood,GA,"Ellenwood, GA",,,captions,"Ellenwood, GA"
+790.0,v1,,,,,,,,
+791.0,v1,,Eagle Mountain,UT,"Eagle Mountain, UT",,,captions,"Eagle Mountain, UT"
+792.0,v1,,,,,,,,
+793.0,v1,,,,,,,,
+794.0,v1,,,,,,,,
+795.0,v1,,,,,,,,
+796.0,v1,,,,,,,,
+797.0,v1,,,,,,,,
+798.0,v1,,,,,,,,
+799.0,v1,,,,,,,,
+800.0,v1,,,,,,,,
+801.0,v1,,,,,,,,
+802.0,v1,,,,,,,,
+803.0,v1,,,,,,,,
+804.0,v1,,,,,,,,
+805.0,v1,,,,,,,,
+806.0,v1,,,,,,,,
+806.5,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+807.0,v1,,,,,,,,
+808.0,v1,,Colorado Springs,CO,"Colorado Springs, CO",,,captions,"Colorado Springs, CO"
+809.0,v1,,Omaha,NE,"Omaha, NE",,,captions,"Omaha, NE"
+811.0,v1,,Belton,KY,"Belton, KY",,,captions,"Belton, KY"
+813.0,v1,,Mount Prospect,IL,"Mount Prospect, IL",,,captions,"Mount Prospect, IL"
+814.0,v1,orig. from India,Dallas,TX,"Dallas, TX",Originally from India,,captions,"Dallas, TX"
+815.0,v1,,Monroe,NY,"Monroe, NY",,,captions,"Monroe, NY"
+816.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+817.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+818.0,v1,,Omaha,NE,"Omaha, NE",,,captions,"Omaha, NE"
+819.0,v1,,San Jose,CA,"San Jose, CA",,,captions,"San Jose, CA"
+820.0,v1,,Richmond,CA,"Richmond, CA",,,captions,"Richmond, CA"
+821.0,v1,,Gillsville,GA,"Gillsville, GA",,,captions,"Gillsville, GA"
+822.0,v1,,Columbus,OH,"Columbus, OH",,,captions,"Columbus, OH"
+823.0,v1,,Gary,IN,"Gary, IN",,,captions,"Gary, IN"
+824.0,v1,,Rockport,TX,"Rockport, TX",,,captions,"Rockport, TX"
+825.0,v1,,Staten Island,NY,"Staten Island, NY",,,captions,"Staten Island, NY"
+826.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+827.0,v1,,Decatur,AL,"Decatur, AL",,,captions,"Decatur, AL"
+828.0,v1,,Suwanee,GA,"Suwanee, GA",,,captions,"Suwanee, GA"
+829.0,v1,,Naperville,IL,"Naperville, IL",,,captions,"Naperville, IL"
+830.0,v1,,Birmingham,AL,"Birmingham, AL",,,captions,"Birmingham, AL"
+831.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+832.0,v1,,Brooklyn,NY,"Brooklyn, NY",,,captions,"Brooklyn, NY"
+833.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+834.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+835.0,v1,,Georgetown,KY,"Georgetown, KY",,,captions,"Georgetown, KY"
+836.0,v1,,Poughkeepsie,NY,"Poughkeepsie, NY",,,captions,"Poughkeepsie, NY"
+837.0,v1,,Oakland,NE,"Oakland, NE",,,captions,"Oakland, NE"
+838.0,v1,,Dallas,GA,"Dallas, GA",,,captions,"Dallas, GA"
+839.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+840.0,v1,,Sylvania,GA,"Sylvania, GA",,,captions,"Sylvania, GA"
+841.0,v1,,Columbus,OH,"Columbus, OH",,,captions,"Columbus, OH"
+842.0,v1,,Nashville,TN,"Nashville, TN",,,captions,"Nashville, TN"
+843.0,v1,,Trussville,AL,"Trussville, AL",,,captions,"Trussville, AL"
+844.0,v1,,Lafayette,CA,"Lafayette, CA",,,captions,"Lafayette, CA"
+845.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+846.0,v1,,Hayward,CA,"Hayward, CA",,,captions,"Hayward, CA"
+847.0,v1,,Leitchfield,KY,"Leitchfield, KY",,,captions,"Leitchfield, KY"
+848.0,v1,,Omaha,NE,"Omaha, NE",,,captions,"Omaha, NE"
+849.0,v1,,Omaha,NE,"Omaha, NE",,,captions,"Omaha, NE"
+850.0,v1,,Cincinnati,OH,"Cincinnati, OH",,,captions,"Cincinnati, OH"
+851.0,v1,,Bronx,NY,"Bronx, NY",,,captions,"Bronx, NY"
+852.0,v1,,Long Island,NY,"Long Island, NY",,,captions,"Long Island, NY"
+853.0,v1,,Lawrenceburg,KY,"Lawrenceburg, KY",,,captions,"Lawrenceburg, KY"
+853.5,v1,,Birmingham,AL,"Birmingham, AL",,,captions,"Birmingham, AL"
+854.0,v1,,Jonesboro,GA,"Jonesboro, GA",,,captions,"Jonesboro, GA"
+855.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+856.0,v1,,Sacramento,CA,"Sacramento, CA",,,captions,"Sacramento, CA"
+857.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+858.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+859.0,v1,,Omaha,NE,"Omaha, NE",,,captions,"Omaha, NE"
+860.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+861.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+862.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+863.0,v1,,Marietta,GA,"Marietta, GA",,,captions,"Marietta, GA"
+864.0,v1,,Antioch,CA,"Antioch, CA",,,captions,"Antioch, CA"
+865.0,v1,,Columbus,OH,"Columbus, OH",,,captions,"Columbus, OH"
+866.0,v1,,Santa Rosa,CA,"Santa Rosa, CA",,,captions,"Santa Rosa, CA"
+867.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+868.0,v1,,Columbus,OH,"Columbus, OH",,,captions,"Columbus, OH"
+869.0,v1,,Bay Minette,AL,"Bay Minette, AL",,,captions,"Bay Minette, AL"
+870.0,v1,,Birmingham,AL,"Birmingham, AL",,,captions,"Birmingham, AL"
+871.0,v1,,Harlem,NY,"Harlem, NY",,,captions,"Harlem, NY"
+872.0,v1,,Lincoln,NE,"Lincoln, NE",,,captions,"Lincoln, NE"
+873.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+874.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+875.0,v1,,Lawrenceville,GA,"Lawrenceville, GA",,,captions,"Lawrenceville, GA"
+876.0,v1,,San Francisco,CA,"San Francisco, CA",,,captions,"San Francisco, CA"
+877.0,v1,,,,,,,,
+878.0,v1,,Bronx,NY,"Bronx, NY",,,captions,"Bronx, NY"
+879.0,v1,,Austin,TX,"Austin, TX",,,captions,"Austin, TX"
+880.0,v1,,Louisa,KY,"Louisa, KY",,,captions,"Louisa, KY"
+881.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+882.0,v1,,Council Bluffs,IA,"Council Bluffs, IA",,,captions,"Council Bluffs, IA"
+883.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+884.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+885.0,v1,,Dallas,TX,"Dallas, TX",,,captions,"Dallas, TX"
+886.0,v1,,,,,,,,
+887.0,v1,,Omaha,NE,"Omaha, NE",,,captions,"Omaha, NE"
+888.0,v1,,,,,,,,
+889.0,v1,,Louisville,KY,"Louisville, KY",,,captions,"Louisville, KY"
+890.0,v1,,,,,,,,
+891.0,v1,,Cleveland,OH,"Cleveland, OH",,,captions,"Cleveland, OH"
+892.0,v1,,,,,,,,
+893.0,v1,,,,,,,,
+894.0,v1,,,,,,,,
+895.0,v1,,Alexander City,AL,"Alexander City, AL",,,captions,"Alexander City, AL"
+896.0,v1,,New York,NY,"New York, NY",,,captions,"New York, NY"
+897.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+898.0,v1,,Emerson,GA,"Emerson, GA",,,captions,"Emerson, GA"
+899.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+900.0,v1,,Dublin,OH,"Dublin, OH",,,captions,"Dublin, OH"
+901.0,v1,,Brooklyn,NY,"Brooklyn, NY",,,captions,"Brooklyn, NY"
+902.0,v1,,Little Rock,AR,"Little Rock, AR",,,captions,"Little Rock, AR"
+903.0,v1,,Columbus,GA,"Columbus, GA",,,captions,"Columbus, GA"
+904.0,v1,,Grover Beach,CA,"Grover Beach, CA",,,captions,"Grover Beach, CA"
+905.0,v1,"Livermore, CA",Livermore,CA,"Livermore, CA",,,Bobby,"Livermore, CA"
+908.0,v1,"Monticello, GA",Monticello,GA,"Monticello, GA",,,Bobby,"Monticello, GA"
+910.0,v1,"Lawrenceville, GA",Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,"Lawrenceville, GA"
+911.0,v1,Dayton,Dayton,OH,"Dayton, OH",,,Bobby,
+912.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+913.0,v1,"Lexington, KY",Lexington,KY,"Lexington, KY",,,Bobby,"Lexington, KY"
+914.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+915.0,v1,"Jacksonville, AL",Jacksonville,AL,"Jacksonville, AL",,,Bobby,"Jacksonville, AL"
+916.0,v1,"Hartwell, GA",Hartwell,GA,"Hartwell, GA",,,Bobby,"Hartwell, GA"
+917.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+918.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+919.0,v1,SEA,Seattle,WA,"Seattle, WA",,,Bobby,"Seattle, WA"
+920.0,v1,"College Park, MD",College Park,MD,"College Park, MD",,,Bobby,"College Park, MD"
+921.0,v1,"Buford, GA",Buford,GA,"Buford, GA",,,Bobby,"Buford, GA"
+922.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+923.0,v1,"Westerville, OH",Westerville,OH,"Westerville, OH",,,Bobby,
+924.0,v1,Kennesaw,Kennesaw,GA,"Kennesaw, GA",,,Bobby,"Kennesaw, GA"
+925.0,v1,"Sylacauga, AL",Sylacauga,AL,"Sylacauga, AL",,,Bobby,"Sylacauga, AL"
+926.0,v1,"Winamac, IN",Winamac,IN,"Winamac, IN",,,Bobby,"Winamac, IN"
+927.0,v1,Decatur,Decatur,GA,"Decatur, GA",,"Decatur, AL and IL are also possible",Bobby,"Decatur, GA"
+928.0,v1,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,"Columbus, OH"
+929.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,"Austin, TX"
+930.0,v1,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+931.0,v1,"Vestavia Hills, AL",Vestavia Hills,AL,"Vestavia Hills, AL",,,Bobby,
+932.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+933.0,v1,"Clayton, CA",Clayton,CA,"Clayton, CA",,,Bobby,"Clayton, CA"
+934.0,v1,Brentwood,Brentwood,CA,"Brentwood, CA",,state from Steve's introduction (Bobby wrote no state),Bobby + captions,"Brentwood, CA"
+935.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+936.0,v1,"Avoca, IL",Avoca,IL,"Avoca, IL",,"only a township in Illinois, no town; Steve says Avoca, IA",Bobby,"Avoca, IA"
+937.0,v1,"Hoover, AL",Hoover,AL,"Hoover, AL",,,Bobby,"Hoover, AL"
+938.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+939.0,v1,LOU,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+940.0,v1,Queens,Queens,NY,"Queens, NY",,,Bobby,"Queens, NY"
+941.0,v1,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+942.0,v1,Westerville,Westerville,OH,"Westerville, OH",,,Bobby,"Westerville, OH"
+943.0,v1,"Summerville, SC",Summerville,SC,"Summerville, SC",,,Bobby,
+944.0,v1,San Jose,San Jose,CA,"San Jose, CA",,,Bobby,"San Jose, CA"
+945.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+946.0,v1,"College Grove, TN",College Grove,TN,"College Grove, TN",,,Bobby,"College Grove, TN"
+947.0,v1,"Lancaster, OH",Lancaster,OH,"Lancaster, OH",,,Bobby,"Lancaster, OH"
+948.0,v1,San Jose,San Jose,CA,"San Jose, CA",,,Bobby,
+949.0,v1,"Sandy Springs, GA",Sandy Springs,GA,"Sandy Springs, GA",,,Bobby,
+950.0,v1,,,,,,,,
+951.0,v1,Indianapolis,Indianapolis,IN,"Indianapolis, IN",,,Bobby,"Indianapolis, IN"
+952.0,v1,"Florence, SC",Florence,SC,"Florence, SC",,,Bobby,"Florence, SC"
+953.0,v1,McDonough,McDonough,GA,"McDonough, GA",,,Bobby,"McDonough, GA"
+955.0,v1,"CLE; orig. from Athens, GA",Cleveland,OH,"Cleveland, OH","Originally from Athens, GA","Cleveland, OH assumed; with roots in Georgia, Cleveland, GA is possible; Steve says Athens, GA",Bobby,"Athens, GA"
+956.0,v1,"Lexington, TN",Lexington,TN,"Lexington, TN",,,Bobby,"Lexington, TN"
+957.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+958.0,v1,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+959.0,v1,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+960.0,v1,"Youngstown, OH",Youngstown,OH,"Youngstown, OH",,,Bobby,"Youngstown, OH"
+961.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+962.0,v1,"Monroeville, AL",Monroeville,AL,"Monroeville, AL",,,Bobby,"Monroeville, AL"
+963.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,
+965.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+966.0,v1,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,
+968.0,v1,"O'Neill, NE",O'Neill,NE,"O'Neill, NE",,,Bobby,"O'Neill, NE"
+969.0,v1,"Neptune Township, NJ",Neptune Township,NJ,"Neptune Township, NJ",,,Bobby,
+970.0,v1,"Sea Side, CA",Seaside,CA,"Seaside, CA",,,Bobby,"Seaside, CA"
+971.0,v1,"Columbia, TN",Columbia,TN,"Columbia, TN",,,Bobby,
+972.0,v1,"Batavia, IL",Batavia,IL,"Batavia, IL",,,Bobby,"Batavia, IL"
+973.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+974.0,v1,"Hopkinsville, KY",Hopkinsville,KY,"Hopkinsville, KY",,,Bobby,
+975.0,v1,"Antioch, CA",Antioch,CA,"Antioch, CA",,,Bobby,"Antioch, CA"
+976.0,v1,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,"Columbus, OH"
+977.0,v1,San Jose,San Jose,CA,"San Jose, CA",,,Bobby,"San Jose, CA"
+978.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+979.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+980.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+981.0,v1,"Fayetteville, NC",Fayetteville,NC,"Fayetteville, NC",,,Bobby,"Fayetteville, NC"
+982.0,v1,"Pearland, TX",Pearland,TX,"Pearland, TX",,,Bobby,"Pearland, TX"
+983.0,v1,"Amherst, NY",Amherst,NY,"Amherst, NY",,,Bobby,
+985.0,v1,Lincoln,Lincoln,NE,"Lincoln, NE",,,Bobby,"Lincoln, NE"
+986.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+987.0,v1,"Gadsden, AL",Gadsden,AL,"Gadsden, AL",,,Bobby,"Gadsden, AL"
+988.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+989.0,v1,Montgomery,Montgomery,AL,"Montgomery, AL",,,Bobby,"Montgomery, AL"
+990.0,v1,"Villa Rica, GA",Villa Rica,GA,"Villa Rica, GA",,,Bobby,"Villa Rica, GA"
+991.0,v1,"East Orange, NJ",East Orange,NJ,"East Orange, NJ",,,Bobby,"East Orange, NJ"
+992.0,v1,"Smyra, TN",Smyrna,TN,"Smyrna, TN",,,Bobby,"Smyrna, TN"
+993.0,v1,"Cedar Park, TX",Cedar Park,TX,"Cedar Park, TX",,,Bobby,"Cedar Park, TX"
+994.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+995.0,v1,Atlantic City,Atlantic City,NJ,"Atlantic City, NJ",,,Bobby,"Atlantic City, NJ"
+996.0,v1,Jacksonville,Jacksonville,FL,"Jacksonville, FL",,,Bobby,"Jacksonville, FL"
+997.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+998.0,v1,"Charleston, SC",Charleston,SC,"Charleston, SC",,,Bobby,"Charleston, SC"
+999.0,v1,"Hayward, CA",Hayward,CA,"Hayward, CA",,,Bobby,"Hayward, CA"
+1000.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+1001.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1002.0,v1,Ann Arbor,Ann Arbor,MI,"Ann Arbor, MI",,,Bobby,"Ann Arbor, MI"
+1002.5,v1,"Eastman, GA",Eastman,GA,"Eastman, GA",,,Bobby,"Eastman, GA"
+1003.0,v1,"Vine City, KY",Vine City,KY,"Vine City, KY",,"no Vine City in Kentucky found; Steve says Vine Grove, KY",Bobby,"Vine Grove, KY"
+1004.0,v1,"Lafayette, CA",Lafayette,CA,"Lafayette, CA",,,Bobby,"Lafayette, CA"
+1005.0,v1,Cedar Park,Cedar Park,TX,"Cedar Park, TX",,,Bobby,"Cedar Park, TX"
+1006.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+1007.0,v1,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,"Columbus, OH"
+1008.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,"Austin, TX"
+1009.0,v1,Summerville,Summerville,GA,"Summerville, GA",,state from Steve's introduction (Bobby wrote no state),Bobby + captions,"Summerville, GA"
+1010.0,v1,NYC,New York,NY,"New York, NY",,,Bobby,"New York, NY"
+1011.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1012.0,v1,Villa Rica,Villa Rica,GA,"Villa Rica, GA",,,Bobby,"Villa Rica, GA"
+1013.0,v1,"Lake Forest, CA",Lake Forest,CA,"Lake Forest, CA",,,Bobby,"Lake Forest, CA"
+1014.0,v1,"Bloomington, MN",Bloomington,MN,"Bloomington, MN",,,Bobby,"Bloomington, MN"
+1015.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1015.5,v1,"Jeffersonville, IN",Jeffersonville,IN,"Jeffersonville, IN",,,Bobby,"Jeffersonville, IN"
+1016.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,"Austin, TX"
+1017.0,v1,"West Orange, NJ",West Orange,NJ,"West Orange, NJ",,,Bobby,"West Orange, NJ"
+1019.0,v1,"Warsaw, VA",Warsaw,VA,"Warsaw, VA",,,Bobby,"Warsaw, VA"
+1020.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1021.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1022.0,v1,,Mesa,AZ,"Mesa, AZ",,,captions,"Mesa, AZ"
+1023.0,v1,"Mt. Laurel, NJ",Mount Laurel,NJ,"Mount Laurel, NJ",,,Bobby,"Mount Laurel, NJ"
+1024.0,v1,"Broomville, CO",Broomfield,CO,"Broomfield, CO",,guess: no Broomville in Colorado,Bobby,"Broomfield, CO"
+1025.0,v1,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,"Raleigh, NC"
+1026.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1027.0,v1,Coral Springs,Coral Springs,FL,"Coral Springs, FL",,,Bobby,"Coral Springs, FL"
+1028.0,v1,"Austell, GA",Austell,GA,"Austell, GA",,,Bobby,"Austell, GA"
+1029.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+1030.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1031.0,v1,Ft. Lauderdale,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,Bobby,"Fort Lauderdale, FL"
+1032.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+1033.0,v1,"Nokesville, VA",Nokesville,VA,"Nokesville, VA",,,Bobby,"Nokesville, VA"
+1034.0,v1,"K.C., KS",Kansas City,KS,"Kansas City, KS",,,Bobby,"Kansas City, KS"
+1035.0,v1,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,"Columbus, OH"
+1036.0,v1,"Hanover Park, IL",Hanover Park,IL,"Hanover Park, IL",,,Bobby,"Hanover Park, IL"
+1036.5,v1,Silver Spring,Silver Spring,MD,"Silver Spring, MD",,,Bobby,"Silver Spring, MD"
+1037.0,v1,"Yuma, CO",Yuma,CO,"Yuma, CO",,,Bobby,"Yuma, CO"
+1038.0,v1,"Netawaka, KS",Netawaka,KS,"Netawaka, KS",,,Bobby,"Netawaka, KS"
+1039.0,v1,"Snellville, GA",Snellville,GA,"Snellville, GA",,,Bobby,"Snellville, GA"
+1040.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1041.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1042.0,v1,"Henderson, CO",Henderson,CO,"Henderson, CO",,,Bobby,"Henderson, CO"
+1043.0,v1,East Palo Alto,East Palo Alto,CA,"East Palo Alto, CA",,,Bobby,"East Palo Alto, CA"
+1044.0,v1,Peachtree City,Peachtree City,GA,"Peachtree City, GA",,,Bobby,"Peachtree City, GA"
+1045.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1046.0,v1,Coconut Creek,Coconut Creek,FL,"Coconut Creek, FL",,,Bobby,"Coconut Creek, FL"
+1047.0,v1,"Lake Forest, CA",Lake Forest,CA,"Lake Forest, CA",,,Bobby,"Lake Forest, CA"
+1048.0,v1,Dover,Dover,DE,"Dover, DE",,another Dover is possible,Bobby,"Dover, DE"
+1049.0,v1,"Temple, GA",Temple,GA,"Temple, GA",,,Bobby,
+1050.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1051.0,v1,Lawrenceville,Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,"Lawrenceville, GA"
+1052.0,v1,"Collegeville, PA",Collegeville,PA,"Collegeville, PA",,,Bobby,"Collegeville, PA"
+1053.0,v1,"K.C., MO",Kansas City,MO,"Kansas City, MO",,,Bobby,"Kansas City, MO"
+1054.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1055.0,v1,"Tallahoosa, GA",Tallapoosa,GA,"Tallapoosa, GA",,,Bobby,
+1056.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1057.0,v1,"Davie, FL",Davie,FL,"Davie, FL",,,Bobby,"Davie, FL"
+1058.0,v1,Ft. Lauderdale,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,Bobby,"Fort Lauderdale, FL"
+1059.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,
+1060.0,v1,Topeka,Topeka,KS,"Topeka, KS",,,Bobby,"Topeka, KS"
+1061.0,v1,Aurora,Aurora,CO,"Aurora, CO",,"Aurora, IL is also possible",Bobby,"Aurora, CO"
+1062.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1062.5,v1,"Manchester, GA",Manchester,GA,"Manchester, GA",,,Bobby,"Manchester, GA"
+1063.0,v1,Ft. Lauderdale,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,Bobby,"Fort Lauderdale, FL"
+1064.0,v1,"Pender, NE",Pender,NE,"Pender, NE",,,Bobby,"Pender, NE"
+1065.0,v1,UCLA Rape Crisis Center,,,,"Location holds an organization, not a town: UCLA Rape Crisis Center",not a town,,
+1066.0,v1,"Big Brothers, Big Sisters",,,,"Location holds an organization, not a town: Big Brothers, Big Sisters",not a town,,
+1067.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1068.0,v1,"Langhorne, PA",Langhorne,PA,"Langhorne, PA",,,Bobby,
+1069.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1070.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1071.0,v1,Honolulu,Honolulu,HI,"Honolulu, HI",,,Bobby,"Honolulu, HI"
+1072.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,
+1073.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,
+1074.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1075.0,v1,"Sharpsburg, GA",Sharpsburg,GA,"Sharpsburg, GA",,,Bobby,"Sharpsburg, GA"
+1076.0,v1,"CLE, TN",Cleveland,TN,"Cleveland, TN",,,Bobby,"Cleveland, TN"
+1077.0,v1,"Windfield, AL",Winfield,AL,"Winfield, AL",,,Bobby,"Winfield, AL"
+1078.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1079.0,v1,MIA,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+1080.0,v1,"Glassboro, NJ",Glassboro,NJ,"Glassboro, NJ",,,Bobby,"Glassboro, NJ"
+1081.0,v1,"Deer Park, TX",Deer Park,TX,"Deer Park, TX",,,Bobby,"Deer Park, TX"
+1083.0,v1,"K.C., MO",Kansas City,MO,"Kansas City, MO",,,Bobby,"Kansas City, MO"
+1084.0,v1,"Kiowa, CO",Kiowa,CO,"Kiowa, CO",,,Bobby,"Kiowa, CO"
+1085.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1086.0,v1,Gilbert,Gilbert,AZ,"Gilbert, AZ",,,Bobby,
+1087.0,v1,MIA,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+1088.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,
+1089.0,v1,"Parker, KS",Parker,KS,"Parker, KS",,,Bobby,"Parker, KS"
+1090.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1091.0,v1,"Florence, AL",Florence,AL,"Florence, AL",,,Bobby,"Florence, AL"
+1092.0,v1,Lawrenceville,Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,"Lawrenceville, GA"
+1093.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1094.0,v1,"Montgomery, TX",Montgomery,TX,"Montgomery, TX",,,Bobby,"Montgomery, TX"
+1095.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1096.0,v1,Decatur,Decatur,GA,"Decatur, GA",,"Decatur, AL and IL are also possible",Bobby,"Decatur, GA"
+1097.0,v1,"Westville, NJ",Westville,NJ,"Westville, NJ",,"Steve says Westfield, NJ",Bobby,"Westfield, NJ"
+1098.0,v1,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+1099.0,v1,"Selma, AL",Selma,AL,"Selma, AL",,,Bobby,"Selma, AL"
+1100.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1101.0,v1,Ft. Lauderdale,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,Bobby,"Fort Lauderdale, FL"
+1102.0,v1,"K.C., KS",Kansas City,KS,"Kansas City, KS",,,Bobby,"Kansas City, KS"
+1103.0,v1,Peachtree City,Peachtree City,GA,"Peachtree City, GA",,,Bobby,"Peachtree City, GA"
+1104.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1105.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1106.0,v1,"Powder Springs, GA",Powder Springs,GA,"Powder Springs, GA",,,Bobby,"Powder Springs, GA"
+1107.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1108.0,v1,,Castro Valley,CA,"Castro Valley, CA",,,captions,"Castro Valley, CA"
+1109.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1110.0,v1,Ft. Lauderdale,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,Bobby,"Fort Lauderdale, FL"
+1112.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1114.0,v1,"Mitchellville, MD",Mitchellville,MD,"Mitchellville, MD",,,Bobby,"Mitchellville, MD"
+1115.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1116.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1117.0,v1,"Livermore, CA",Livermore,CA,"Livermore, CA",,,Bobby,"Livermore, CA"
+1118.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1119.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1120.0,v1,"Fayetteville, GA",Fayetteville,GA,"Fayetteville, GA",,,Bobby,"Fayetteville, GA"
+1121.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1122.0,v1,Knoxville,Knoxville,TN,"Knoxville, TN",,,Bobby,"Knoxville, TN"
+1123.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1124.0,v1,,Snellville,GA,"Snellville, GA",,,captions,"Snellville, GA"
+1125.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1126.0,v1,MIA,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+1127.0,v1,"Firestone, CO",Firestone,CO,"Firestone, CO",,,Bobby,"Firestone, CO"
+1128.0,v1,Des Moines,Des Moines,IA,"Des Moines, IA",,,Bobby,"Des Moines, IA"
+1129.0,v1,"Frederick, CO",Frederick,CO,"Frederick, CO",,,Bobby,"Frederick, CO"
+1130.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+1131.0,v1,"Overland Park, KS",Overland Park,KS,"Overland Park, KS",,,Bobby,"Overland Park, KS"
+1132.0,v1,LOU,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1133.0,v1,"K.C., MO",Kansas City,MO,"Kansas City, MO",,,Bobby,"Kansas City, MO"
+1134.0,v1,"El Campo, TX",El Campo,TX,"El Campo, TX",,,Bobby,"El Campo, TX"
+1136.0,v1,"Chester, PA",Chester,PA,"Chester, PA",,,Bobby,"Chester, PA"
+1137.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1138.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1139.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+1140.0,v1,"Hubertus, WI",Hubertus,WI,"Hubertus, WI",,,Bobby,"Hubertus, WI"
+1141.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+1142.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1143.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1144.0,v1,"Dania Beach, FL",Dania Beach,FL,"Dania Beach, FL",,,Bobby,"Dania Beach, FL"
+1145.0,v1,Overland Park,Overland Park,KS,"Overland Park, KS",,,Bobby,"Overland Park, KS"
+1146.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1147.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1148.0,v1,"Syracuse, KS",Syracuse,KS,"Syracuse, KS",,,Bobby,"Syracuse, KS"
+1149.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,
+1150.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1151.0,v1,,Lake Elmo,MN,"Lake Elmo, MN",,,captions,"Lake Elmo, MN"
+1152.0,v1,"Crawfordville, GA",Crawfordville,GA,"Crawfordville, GA",,,Bobby,"Crawfordville, GA"
+1153.0,v1,"Atchison, KS",Atchison,KS,"Atchison, KS",,,Bobby,"Atchison, KS"
+1154.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1155.0,v1,"Columbia, MD",Columbia,MD,"Columbia, MD",,,Bobby,"Columbia, MD"
+1156.0,v1,"Callaway, NJ",Callaway,NJ,"Callaway, NJ",,"no Callaway in New Jersey found; Steve says Galloway, NJ",Bobby,"Galloway, NJ"
+1157.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1158.0,v1,"Coral Springs, FL",Coral Springs,FL,"Coral Springs, FL",,,Bobby,"Coral Springs, FL"
+1159.0,v1,"Waterloo, IL",Waterloo,IL,"Waterloo, IL",,,Bobby,"Waterloo, IL"
+1160.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+1161.0,v1,N.O.,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+1162.0,v1,"Newman, GA",Newnan,GA,"Newnan, GA",,,Bobby,"Newnan, GA"
+1164.0,v1,"Livermore, CA",Livermore,CA,"Livermore, CA",,,Bobby,"Livermore, CA"
+1164.5,v1,,College Park,GA,"College Park, GA",,,captions,"College Park, GA"
+1165.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1167.0,v1,MIA,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+1168.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1170.0,v1,"Casa Grande, AZ",Casa Grande,AZ,"Casa Grande, AZ",,,Bobby,"Casa Grande, AZ"
+1171.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1172.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1174.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1175.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1176.0,v1,"Milton, GA",Milton,GA,"Milton, GA",,,Bobby,"Milton, GA"
+1177.0,v1,Alpharetta,Alpharetta,GA,"Alpharetta, GA",,,Bobby,"Alpharetta, GA"
+1178.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1179.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1180.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+1181.0,v1,"Long Switch, MS",Long Switch,MS,"Long Switch, MS",,no Long Switch in Mississippi found,Bobby,
+1182.0,v1,"Burkeville, TX",Burkeville,TX,"Burkeville, TX",,,Bobby,"Burkeville, TX"
+1183.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1184.0,v1,Sugarland,Sugar Land,TX,"Sugar Land, TX",,,Bobby,
+1185.0,v1,"Elk Grove, CA",Elk Grove,CA,"Elk Grove, CA",,,Bobby,"Elk Grove, CA"
+1186.0,v1,"Franklin, WI",Franklin,WI,"Franklin, WI",,,Bobby,"Franklin, WI"
+1187.0,v1,"Doylestown, PA",Doylestown,PA,"Doylestown, PA",,,Bobby,"Doylestown, PA"
+1188.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1189.0,v1,NSH,Nashville,TN,"Nashville, TN",,,Bobby,"Nashville, TN"
+1190.0,v1,Scottsdale,Scottsdale,AZ,"Scottsdale, AZ",,,Bobby,"Scottsdale, AZ"
+1191.0,v1,"Glendale, AZ",Glendale,AZ,"Glendale, AZ",,,Bobby,"Glendale, AZ"
+1192.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1193.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1194.0,v1,"Columbia, SC",Columbia,SC,"Columbia, SC",,,Bobby,"Columbia, SC"
+1195.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1196.0,v1,"Salinas, CA",Salinas,CA,"Salinas, CA",,,Bobby,"Salinas, CA"
+1197.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+1198.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1199.0,v1,"Dacula, GA",Dacula,GA,"Dacula, GA",,,Bobby,"Dacula, GA"
+1200.0,v1,"Nevada, MO",Nevada,MO,"Nevada, MO",,,Bobby,"Nevada, MO"
+1201.0,v1,San Ramon,San Ramon,CA,"San Ramon, CA",,,Bobby,"San Ramon, CA"
+1202.0,v1,MIA,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+1203.0,v1,"McPherson, KS",McPherson,KS,"McPherson, KS",,,Bobby,"McPherson, KS"
+1204.0,v1,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+1206.0,v1,"Andover, KS",Andover,KS,"Andover, KS",,,Bobby,
+1207.0,v1,"Shippensburg, PA",Shippensburg,PA,"Shippensburg, PA",,,Bobby,"Shippensburg, PA"
+1208.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1209.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1210.0,v1,"Cheyenne, WY",Cheyenne,WY,"Cheyenne, WY",,,Bobby,"Cheyenne, WY"
+1212.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1213.0,v1,Chandler,Chandler,AZ,"Chandler, AZ",,,Bobby,"Chandler, AZ"
+1214.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+1215.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+1216.0,v1,"Cedarburg, WI",Cedarburg,WI,"Cedarburg, WI",,,Bobby,"Cedarburg, WI"
+1217.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1218.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1219.0,v1,BIR,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+1220.0,v1,"Warsaw, MO",Warsaw,MO,"Warsaw, MO",,,Bobby,"Warsaw, MO"
+1221.0,v1,"Hattiesburg, MS",Hattiesburg,MS,"Hattiesburg, MS",,,Bobby,"Hattiesburg, MS"
+1222.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,
+1226.0,v1,Plano,Plano,TX,"Plano, TX",,,Bobby,"Plano, TX"
+1227.0,v1,"Canton, GA",Canton,GA,"Canton, GA",,,Bobby,"Canton, GA"
+1228.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1229.0,v1,"New Britain, CT",New Britain,CT,"New Britain, CT",,,Bobby,
+1230.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+1231.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1232.0,v1,"Upper Marlboro, MD",Upper Marlboro,MD,"Upper Marlboro, MD",,,Bobby,
+1233.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1235.0,v1,"Chester, PA",Chester,PA,"Chester, PA",,,Bobby,"Chester, PA"
+1236.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1237.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1238.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1239.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1240.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1241.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1242.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1243.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1244.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1245.0,v1,"Spanish Fork, UT",Spanish Fork,UT,"Spanish Fork, UT",,,Bobby,"Spanish Fork, UT"
+1246.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1247.0,v1,"Upper Marlboro, MD",Upper Marlboro,MD,"Upper Marlboro, MD",,,Bobby,"Upper Marlboro, MD"
+1248.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1249.0,v1,"Monroe, GA",Monroe,GA,"Monroe, GA",,,Bobby,"Monroe, GA"
+1250.0,v1,"Hoover, AL",Hoover,AL,"Hoover, AL",,,Bobby,"Hoover, AL"
+1251.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1252.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1253.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1254.0,v1,SLC,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1255.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1256.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+1257.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1257.5,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1258.0,v1,"Atoka, OK",Atoka,OK,"Atoka, OK",,,Bobby,"Atoka, OK"
+1259.0,v1,"Arnold, MD",Arnold,MD,"Arnold, MD",,,Bobby,"Arnold, MD"
+1260.0,v1,"DAL, GA",Dallas,GA,"Dallas, GA",,,Bobby,"Dallas, GA"
+1261.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1262.0,v1,"Mt. Clemens, MI",Mount Clemens,MI,"Mount Clemens, MI",,,Bobby,"Mount Clemens, MI"
+1263.0,v1,"Lancaster, TX",Lancaster,TX,"Lancaster, TX",,,Bobby,"Lancaster, TX"
+1264.0,v1,"Haverhill, MA",Haverhill,MA,"Haverhill, MA",,,Bobby,"Haverhill, MA"
+1265.0,v1,"Cumming, GA",Cumming,GA,"Cumming, GA",,,Bobby,"Cumming, GA"
+1266.0,v1,"Cordell, OK",Cordell,OK,"Cordell, OK",,,Bobby,"Cordell, OK"
+1267.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1267.5,v1,"Midwest City, OK",Midwest City,OK,"Midwest City, OK",,,Bobby,"Midwest City, OK"
+1268.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1269.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1270.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,
+1271.0,v1,Tallahassee,Tallahassee,FL,"Tallahassee, FL",,,Bobby,"Tallahassee, FL"
+1271.5,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1272.0,v1,Athens,Athens,GA,"Athens, GA",,"Athens, GA or another Athens",Bobby,
+1274.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1275.0,v1,"Milpitas, CA",Milpitas,CA,"Milpitas, CA",,,Bobby,"Milpitas, CA"
+1276.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1276.5,v1,Scottsdale,Scottsdale,AZ,"Scottsdale, AZ",,,Bobby,"Scottsdale, AZ"
+1277.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1278.0,v1,"Byron, GA",Byron,GA,"Byron, GA",,,Bobby,"Byron, GA"
+1279.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1280.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1281.0,v1,"LaGrange, GA",LaGrange,GA,"LaGrange, GA",,,Bobby,"LaGrange, GA"
+1282.0,v1,Ft. Worth,Fort Worth,TX,"Fort Worth, TX",,,Bobby,"Fort Worth, TX"
+1283.0,v1,"Macon, GA",Macon,GA,"Macon, GA",,,Bobby,
+1284.0,v1,"Hemlock, MI",Hemlock,MI,"Hemlock, MI",,,Bobby,"Hemlock, MI"
+1285.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,
+1286.0,v1,Tulsa,Tulsa,OK,"Tulsa, OK",,,Bobby,"Tulsa, OK"
+1287.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1288.0,v1,Ft. Worth,Fort Worth,TX,"Fort Worth, TX",,,Bobby,"Fort Worth, TX"
+1289.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1290.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1291.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1292.0,v1,"Mableton, GA",Mableton,GA,"Mableton, GA",,"Steve says Mapleton, GA",Bobby,"Mapleton, GA"
+1293.0,v1,"Farmington, UT",Farmington,UT,"Farmington, UT",,,Bobby,"Farmington, UT"
+1294.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1295.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1296.0,v1,"Ledyard, IA",Ledyard,IA,"Ledyard, IA",,,Bobby,"Ledyard, IA"
+1297.0,v1,"Roswell, GA",Roswell,GA,"Roswell, GA",,,Bobby,"Roswell, GA"
+1298.0,v1,"Woodbury, GA",Woodbury,GA,"Woodbury, GA",,,Bobby,"Woodbury, GA"
+1299.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1300.0,v1,Ft. Worth,Fort Worth,TX,"Fort Worth, TX",,,Bobby,
+1301.0,v1,"Enid, OK",Enid,OK,"Enid, OK",,,Bobby,"Enid, OK"
+1302.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1303.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,
+1304.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1305.0,v1,ORL,Orlando,FL,"Orlando, FL",,,Bobby,"Orlando, FL"
+1306.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1307.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1308.0,v1,"Decatur, GA",Decatur,GA,"Decatur, GA",,,Bobby,"Decatur, GA"
+1309.0,v1,"Stone Mountain, GA",Stone Mountain,GA,"Stone Mountain, GA",,,Bobby,"Stone Mountain, GA"
+1310.0,v1,"Shoreview, MN",Shoreview,MN,"Shoreview, MN",,,Bobby,"Shoreview, MN"
+1311.0,v1,"Manchester, VT",Manchester,VT,"Manchester, VT",,,Bobby,"Manchester, VT"
+1312.0,v1,,Oklahoma City,OK,"Oklahoma City, OK",,,captions,"Oklahoma City, OK"
+1313.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1314.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1315.0,v1,"Ardmore, OK",Ardmore,OK,"Ardmore, OK",,,Bobby,"Ardmore, OK"
+1316.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1317.0,v1,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,"Washington, DC"
+1318.0,v1,"Longboro, MA",Longboro,MA,"Longboro, MA",,"no Longboro in Massachusetts found; Steve says Marlborough, MA",Bobby,"Marlborough, MA"
+1319.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1320.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1321.0,v1,"Sunrise, FL",Sunrise,FL,"Sunrise, FL",,,Bobby,"Sunrise, FL"
+1322.0,v1,"Loganville, GA",Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+1323.0,v1,"Green River, WY",Green River,WY,"Green River, WY",,,Bobby,"Green River, WY"
+1326.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1327.0,v1,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,"Douglasville, GA"
+1328.0,v1,Ft. Worth,Fort Worth,TX,"Fort Worth, TX",,,Bobby,
+1329.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,
+1330.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1331.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1332.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+1333.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1334.0,v1,"New Brighton, MN",New Brighton,MN,"New Brighton, MN",,,Bobby,"New Brighton, MN"
+1335.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1336.0,v1,"Okmulgee, OK",Okmulgee,OK,"Okmulgee, OK",,,Bobby,"Okmulgee, OK"
+1337.0,v1,Lawrenceville,Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,"Lawrenceville, GA"
+1338.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1339.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1340.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1341.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1342.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1343.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1344.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1345.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1346.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1347.0,v1,ATL,Atlanta,GA,"Atlanta, GA",,,Bobby,"Atlanta, GA"
+1348.0,v1,"Buford, GA",Buford,GA,"Buford, GA",,,Bobby,"Buford, GA"
+1349.0,v1,St. Paul,St. Paul,MN,"St. Paul, MN",,,Bobby,"St. Paul, MN"
+1350.0,v1,"K.C., MO",Kansas City,MO,"Kansas City, MO",,,Bobby,"Kansas City, MO"
+1351.0,v1,Alpharetta,Alpharetta,GA,"Alpharetta, GA",,,Bobby,"Alpharetta, GA"
+1352.0,v1,OKC,Oklahoma City,OK,"Oklahoma City, OK",,,Bobby,"Oklahoma City, OK"
+1353.0,v1,TAM,Tampa,FL,"Tampa, FL",,,Bobby,"Tampa, FL"
+1354.0,v1,Decatur,Decatur,GA,"Decatur, GA",,"Decatur, AL and IL are also possible",Bobby,"Decatur, GA"
+1355.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1356.0,v1,"Eastman, GA",Eastman,GA,"Eastman, GA",,,Bobby,"Eastman, GA"
+1357.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1358.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1359.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1360.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1361.0,v1,"Brentwood, CA",Brentwood,CA,"Brentwood, CA",,,Bobby,"Brentwood, CA"
+1362.0,v1,"Oakland, KS",Oakland,KS,"Oakland, KS",,"Oakland is a Topeka neighborhood; Steve says Oakley, KS",Bobby,"Oakley, KS"
+1363.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1364.0,v1,"Lake Elsinore, CA",Lake Elsinore,CA,"Lake Elsinore, CA",,,Bobby,"Lake Elsinore, CA"
+1365.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1366.0,v1,Surprise,Surprise,AZ,"Surprise, AZ",,,Bobby,"Surprise, AZ"
+1367.0,v1,"Washington, OK",Washington,OK,"Washington, OK",,,Bobby,"Washington, OK"
+1368.0,v1,,Antioch,CA,"Antioch, CA",,,captions,"Antioch, CA"
+1369.0,v1,"Buford, GA",Buford,GA,"Buford, GA",,,Bobby,"Buford, GA"
+1370.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1370.5,v1,"Columbia, MD",Columbia,MD,"Columbia, MD",,,Bobby,"Columbia, MD"
+1371.0,v1,"Stone Mtn., GA",Stone Mountain,GA,"Stone Mountain, GA",,,Bobby,"Stone Mountain, GA"
+1372.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1373.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1374.0,v1,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+1375.0,v1,Orange County,Orange County,CA,"Orange County, CA",,"a county, not a city",Bobby,"Orange County, CA"
+1376.0,v1,Scottsdale,Scottsdale,AZ,"Scottsdale, AZ",,,Bobby,"Scottsdale, AZ"
+1377.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1379.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1381.0,v1,Tulsa,Tulsa,OK,"Tulsa, OK",,,Bobby,"Tulsa, OK"
+1382.0,v1,"Leawood, KS",Leawood,KS,"Leawood, KS",,,Bobby,"Leawood, KS"
+1383.0,v1,"Irvine, CA",Irvine,CA,"Irvine, CA",,,Bobby,"Irvine, CA"
+1384.0,v1,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+1385.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1386.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1387.0,v1,"Graceville, MN",Graceville,MN,"Graceville, MN",,,Bobby,"Graceville, MN"
+1388.0,v1,Moreno Valley,Moreno Valley,CA,"Moreno Valley, CA",,,Bobby,"Moreno Valley, CA"
+1389.0,v1,"Logan Township, NJ",Logan Township,NJ,"Logan Township, NJ",,,Bobby,"Logan Township, NJ"
+1390.0,v1,"Porter Ranch, CA",Porter Ranch,CA,"Porter Ranch, CA",,,Bobby,"Porter Ranch, CA"
+1392.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1393.0,v1,OKC,Oklahoma City,OK,"Oklahoma City, OK",,,Bobby,"Oklahoma City, OK"
+1394.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1395.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1396.0,v1,Silver Spring,Silver Spring,MD,"Silver Spring, MD",,,Bobby,"Silver Spring, MD"
+1397.0,v1,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+1398.0,v1,Corona,Corona,CA,"Corona, CA",,,Bobby,"Corona, CA"
+1399.0,v1,Temecula,Temecula,CA,"Temecula, CA",,,Bobby,
+1400.0,v1,Grand Rapids,Grand Rapids,MI,"Grand Rapids, MI",,,Bobby,
+1401.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1402.0,v1,"San Pedro, CA",San Pedro,CA,"San Pedro, CA",,,Bobby,
+1403.0,v1,"Cromwell, OK",Cromwell,OK,"Cromwell, OK",,,Bobby,"Cromwell, OK"
+1404.0,v1,Salt Lake City,Salt Lake City,UT,"Salt Lake City, UT",,,Bobby,"Salt Lake City, UT"
+1405.0,v1,Palmdale,Palmdale,CA,"Palmdale, CA",,,Bobby,"Palmdale, CA"
+1406.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1408.0,v1,"Wildomar, CA",Wildomar,CA,"Wildomar, CA",,,Bobby,"Wildomar, CA"
+1409.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1410.0,v1,Kennesaw,Kennesaw,GA,"Kennesaw, GA",,,Bobby,"Kennesaw, GA"
+1411.0,v1,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+1412.0,v1,"La Habra, CA",La Habra,CA,"La Habra, CA",,,Bobby,"La Habra, CA"
+1413.0,v1,Orange Co.,Orange County,CA,"Orange County, CA",,"a county, not a city",Bobby,"Orange County, CA"
+1414.0,v1,"Lakewood, CA",Lakewood,CA,"Lakewood, CA",,,Bobby,"Lakewood, CA"
+1415.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1416.0,v1,OKC,Oklahoma City,OK,"Oklahoma City, OK",,,Bobby,
+1417.0,v1,MIN,Minneapolis,MN,"Minneapolis, MN",,,Bobby,"Minneapolis, MN"
+1418.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1419.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1420.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,
+1421.0,v1,"Brea, CA",Brea,CA,"Brea, CA",,,Bobby,"Brea, CA"
+1422.0,v1,"Oak Park, CA",Oak Park,CA,"Oak Park, CA",,,Bobby,"Oak Park, CA"
+1423.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1424.0,v1,"Loganville, GA",Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+1425.0,v1,"Irvine, CA",Irvine,CA,"Irvine, CA",,,Bobby,"Irvine, CA"
+1426.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1427.0,v1,Ames,Ames,IA,"Ames, IA",,,Bobby,"Ames, IA"
+1428.0,v1,"BAL, MD",Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1429.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1430.0,v1,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+1431.0,v1,OKC,Oklahoma City,OK,"Oklahoma City, OK",,,Bobby,"Oklahoma City, OK"
+1432.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+1433.0,v1,"Tarboro, NC",Tarboro,NC,"Tarboro, NC",,,Bobby,"Tarboro, NC"
+1435.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,"Rancho Cucamonga, CA"
+1437.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,
+1438.0,v1,"CLE, OH",Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1439.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1440.0,v1,"Creedmoor, NC",Creedmoor,NC,"Creedmoor, NC",,,Bobby,"Creedmoor, NC"
+1441.0,v1,Akron,Akron,OH,"Akron, OH",,,Bobby,"Akron, OH"
+1442.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1443.0,v1,"Morgan, UT",Morgan,UT,"Morgan, UT",,,Bobby,"Morgan, UT"
+1444.0,v1,"Fond du Lac, WI",Fond du Lac,WI,"Fond du Lac, WI",,,Bobby,
+1445.0,v1,Staten Island,Staten Island,NY,"Staten Island, NY",,,Bobby,"Staten Island, NY"
+1446.0,v1,"Conway, AR",Conway,AR,"Conway, AR",,,Bobby,"Conway, AR"
+1447.0,v1,"Bonner Springs, KS",Bonner Springs,KS,"Bonner Springs, KS",,,Bobby,"Bonner Springs, KS"
+1448.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1449.0,v1,Queens,Queens,NY,"Queens, NY",,,Bobby,"Queens, NY"
+1450.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1451.0,v1,"Cyprus, CA",Cypress,CA,"Cypress, CA",,,Bobby,"Cypress, CA"
+1452.0,v1,D.C.,Washington,DC,"Washington, DC",,,Bobby,"Washington, DC"
+1453.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,"Rancho Cucamonga, CA"
+1454.0,v1,"MEM, TX",Memphis,TX,"Memphis, TX",,"Memphis, TX is a small town; Bobby may have meant Memphis, TN",Bobby,"Memphis, TX"
+1455.0,v1,"Carlyle, IL",Carlyle,IL,"Carlyle, IL",,"Steve says Carlisle, IL",Bobby,"Carlisle, IL"
+1456.0,v1,"Lake Mills, WI",Lake Mills,WI,"Lake Mills, WI",,,Bobby,"Lake Mills, WI"
+1457.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+1458.0,v1,"Bellflower, CA",Bellflower,CA,"Bellflower, CA",,,Bobby,"Bellflower, CA"
+1459.0,v1,"Gray Summit, MO",Gray Summit,MO,"Gray Summit, MO",,,Bobby,"Gray Summit, MO"
+1460.0,v1,"Charlotte, NC",Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1461.0,v1,"Wellington, NC",Wellington,NC,"Wellington, NC",,"no Wellington in North Carolina found; Steve says Weddington, NC",Bobby,"Weddington, NC"
+1462.0,v1,West Covina,West Covina,CA,"West Covina, CA",,,Bobby,"West Covina, CA"
+1463.0,v1,Newport Beach,Newport Beach,CA,"Newport Beach, CA",,,Bobby,"Newport Beach, CA"
+1464.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1465.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1466.0,v1,"Sandy, UT",Sandy,UT,"Sandy, UT",,,Bobby,"Sandy, UT"
+1467.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1468.0,v1,"Charlotte, NC",Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1469.0,v1,Burbank,Burbank,CA,"Burbank, CA",,,Bobby,"Burbank, CA"
+1470.0,v1,Santa Ana,Santa Ana,CA,"Santa Ana, CA",,,Bobby,"Santa Ana, CA"
+1471.0,v1,"Pontiac, MI",Pontiac,MI,"Pontiac, MI",,,Bobby,"Pontiac, MI"
+1472.0,v1,"Keller, TX",Keller,TX,"Keller, TX",,,Bobby,"Keller, TX"
+1473.0,v1,"Jacksonville, AR",Jacksonville,AR,"Jacksonville, AR",,,Bobby,"Jacksonville, AR"
+1474.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1475.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+1476.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+1477.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1478.0,v1,Queens,Queens,NY,"Queens, NY",,,Bobby,"Queens, NY"
+1479.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1480.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1481.0,v1,"Norton, OH",Norton,OH,"Norton, OH",,,Bobby,"Norton, OH"
+1482.0,v1,Silicon Valley,Silicon Valley,CA,"Silicon Valley, CA",,"a region, not a city",Bobby,"Silicon Valley, CA"
+1483.0,v1,"Union, NJ",Union,NJ,"Union, NJ",,,Bobby,"Union, NJ"
+1484.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1485.0,v1,North Little Rock,North Little Rock,AR,"North Little Rock, AR",,,Bobby,"North Little Rock, AR"
+1486.0,v1,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1487.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1488.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1488.5,v1,Compton,Compton,CA,"Compton, CA",,,Bobby,"Compton, CA"
+1488.75,v1,"Madison, WI",Madison,WI,"Madison, WI",,,Bobby,"Madison, WI"
+1489.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1490.0,v1,"Pleasanton, CA",Pleasanton,CA,"Pleasanton, CA",,,Bobby,"Pleasanton, CA"
+1491.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1492.0,v1,"Lake Balboa, CA",Lake Balboa,CA,"Lake Balboa, CA",,,Bobby,"Lake Balboa, CA"
+1493.0,v1,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+1494.0,v1,"Krum, TX",Krum,TX,"Krum, TX",,,Bobby,"Krum, TX"
+1495.0,v1,OAK,Oakland,CA,"Oakland, CA",,,Bobby,"Oakland, CA"
+1496.0,v1,"Charlotte, NC",Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1497.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+1498.0,v1,"Orrville, OH",Orrville,OH,"Orrville, OH",,,Bobby,"Orrville, OH"
+1499.0,v1,San Diego,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1502.0,v1,"Charleston, WV",Charleston,WV,"Charleston, WV",,,Bobby,"Charleston, WV"
+1504.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1507.0,v1,"Franklin, WI",Franklin,WI,"Franklin, WI",,,Bobby,"Franklin, WI"
+1510.0,v1,K.C.,Kansas City,MO,"Kansas City, MO",,"Kansas City, KS is also possible",Bobby,"Kansas City, MO"
+1511.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1512.0,v1,Oshkosh,Oshkosh,WI,"Oshkosh, WI",,,Bobby,"Oshkosh, WI"
+1513.0,v1,"Halifax, VA",Halifax,VA,"Halifax, VA",,,Bobby,"Halifax, VA"
+1514.0,v1,"Oradell, NJ",Oradell,NJ,"Oradell, NJ",,,Bobby,"Oradell, NJ"
+1515.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1516.0,v1,BNX,Bronx,NY,"Bronx, NY",,,Bobby,"Bronx, NY"
+1517.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1518.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1519.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1520.0,v1,"Bodega, CA",Bodega,CA,"Bodega, CA",,,Bobby,"Bodega, CA"
+1521.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1522.0,v1,BNX,Bronx,NY,"Bronx, NY",,,Bobby,"Bronx, NY"
+1523.0,v1,Canyon Lake,Canyon Lake,CA,"Canyon Lake, CA",,"Canyon Lake, TX is also possible",Bobby,"Canyon Lake, CA"
+1524.0,v1,"Freemont, CA",Fremont,CA,"Fremont, CA",,,Bobby,"Fremont, CA"
+1525.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1527.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1529.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+1530.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1531.0,v1,"Garner, NC",Garner,NC,"Garner, NC",,,Bobby,"Garner, NC"
+1532.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,"Rancho Cucamonga, CA"
+1533.0,v1,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+1534.0,v1,"Cookeville, TN",Cookeville,TN,"Cookeville, TN",,,Bobby,"Cookeville, TN"
+1535.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,
+1536.0,v1,"St. Joseph, MN",St. Joseph,MN,"St. Joseph, MN",,,Bobby,"St. Joseph, MN"
+1537.0,v1,Saginaw,Saginaw,MI,"Saginaw, MI",,,Bobby,"Saginaw, MI"
+1538.0,v1,Toledo,Toledo,OH,"Toledo, OH",,,Bobby,"Toledo, OH"
+1539.0,v1,"Yucaipa, CA",Yucaipa,CA,"Yucaipa, CA",,,Bobby,"Yucaipa, CA"
+1540.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1541.0,v1,Santa Rosa,Santa Rosa,CA,"Santa Rosa, CA",,,Bobby,"Santa Rosa, CA"
+1542.0,v1,North Little Rock,North Little Rock,AR,"North Little Rock, AR",,,Bobby,"North Little Rock, AR"
+1543.0,v1,"Rocky Mountain, NC",Rocky Mount,NC,"Rocky Mount, NC",,,Bobby,"Rocky Mount, NC"
+1544.0,v1,"Ontario, CA",Ontario,CA,"Ontario, CA",,,Bobby,"Ontario, CA"
+1545.0,v1,"Somers, NY",Somers,NY,"Somers, NY",,,Bobby,"Somers, NY"
+1546.0,v1,"Pleasanton, CA",Pleasanton,CA,"Pleasanton, CA",,,Bobby,"Pleasanton, CA"
+1547.0,v1,"Fayetteville, NC",Fayetteville,NC,"Fayetteville, NC",,,Bobby,"Fayetteville, NC"
+1548.0,v1,"La Mirada, CA",La Mirada,CA,"La Mirada, CA",,,Bobby,"La Mirada, CA"
+1549.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1550.0,v1,"Warren, OH",Warren,OH,"Warren, OH",,,Bobby,
+1551.0,v1,Fontana,Fontana,CA,"Fontana, CA",,,Bobby,"Fontana, CA"
+1552.0,v1,"Searcy, AR",Searcy,AR,"Searcy, AR",,,Bobby,"Searcy, AR"
+1553.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,
+1554.0,v1,Queens,Queens,NY,"Queens, NY",,,Bobby,"Queens, NY"
+1555.0,v1,"Dobbs Ferry, NY",Dobbs Ferry,NY,"Dobbs Ferry, NY",,,Bobby,"Dobbs Ferry, NY"
+1556.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1557.0,v1,"Locust, NC",Locust,NC,"Locust, NC",,,Bobby,"Locust, NC"
+1558.0,v1,"Charlotte, NC",Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1559.0,v1,"Bartlett, IL",Bartlett,IL,"Bartlett, IL",,,Bobby,"Bartlett, IL"
+1560.0,v1,"Freedom, WI",Freedom,WI,"Freedom, WI",,,Bobby,"Freedom, WI"
+1561.0,v1,"Union City, CA",Union City,CA,"Union City, CA",,,Bobby,"Union City, CA"
+1562.0,v1,Simi Valley,Simi Valley,CA,"Simi Valley, CA",,,Bobby,"Simi Valley, CA"
+1563.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1565.0,v1,"Statesville, NC",Statesville,NC,"Statesville, NC",,,Bobby,"Statesville, NC"
+1566.0,v1,"Marvell, AR",Marvell,AR,"Marvell, AR",,,Bobby,"Marvell, AR"
+1567.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1568.0,v1,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+1570.0,v1,,,,,,,,
+1571.0,v1,CLE Heights,Cleveland Heights,OH,"Cleveland Heights, OH",,,Bobby,
+1572.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+1573.0,v1,"Elk Grove, CA",Elk Grove,CA,"Elk Grove, CA",,,Bobby,"Elk Grove, CA"
+1574.0,v1,,,,,,,,
+1575.0,v1,"Lilburn, GA",Lilburn,GA,"Lilburn, GA",,,Bobby,"Lilburn, GA"
+1576.0,v1,"East St. Louis, IL",East St. Louis,IL,"East St. Louis, IL",,,Bobby,"East St. Louis, IL"
+1577.0,v1,"Charlotte, NC",Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1578.0,v1,,,,,,,,
+1579.0,v1,"Milltown, NJ",Milltown,NJ,"Milltown, NJ",,,Bobby,"Milltown, NJ"
+1580.0,v1,Northridge,Northridge,CA,"Northridge, CA",,,Bobby,"Northridge, CA"
+1581.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1583.0,v1,,St. Louis,MO,"St. Louis, MO",,,captions,"St. Louis, MO"
+1585.0,v1,Searcy,Searcy,AR,"Searcy, AR",,,Bobby,"Searcy, AR"
+1586.0,v1,"CLE, OH",Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1587.0,v1,"Carson, CA",Carson,CA,"Carson, CA",,,Bobby,"Carson, CA"
+1588.0,v1,"Carteret, NJ",Carteret,NJ,"Carteret, NJ",,,Bobby,"Carteret, NJ"
+1589.0,v1,"Cuyahoga Falls, OH",Cuyahoga Falls,OH,"Cuyahoga Falls, OH",,,Bobby,"Cuyahoga Falls, OH"
+1590.0,v1,"Shreveport, LA",Shreveport,LA,"Shreveport, LA",,,Bobby,"Shreveport, LA"
+1591.0,v1,"Singer, WI",Singer,WI,"Singer, WI",,"no Singer in Wisconsin found; Steve says Slinger, WI",Bobby,"Slinger, WI"
+1592.0,v1,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,"Raleigh, NC"
+1593.0,v1,"Carson, CA",Carson,CA,"Carson, CA",,,Bobby,"Carson, CA"
+1594.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+1595.0,v1,"CLE, OH",Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1596.0,v1,Yorba Linda,Yorba Linda,CA,"Yorba Linda, CA",,,Bobby,"Yorba Linda, CA"
+1597.0,v1,Moreno Valley,Moreno Valley,CA,"Moreno Valley, CA",,,Bobby,"Moreno Valley, CA"
+1598.0,v1,"Chinquapin, NC",Chinquapin,NC,"Chinquapin, NC",,,Bobby,"Chinquapin, NC"
+1599.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1600.0,v1,Kenosha,Kenosha,WI,"Kenosha, WI",,,Bobby,"Kenosha, WI"
+1602.0,v1,"Rialto, CA",Rialto,CA,"Rialto, CA",,,Bobby,"Rialto, CA"
+1603.0,v1,"Walnut Creek, CA",Walnut Creek,CA,"Walnut Creek, CA",,,Bobby,"Walnut Creek, CA"
+1604.0,v1,"Concord, CA",Concord,CA,"Concord, CA",,,Bobby,"Concord, CA"
+1605.0,v1,"Placentia, CA",Placentia,CA,"Placentia, CA",,,Bobby,"Placentia, CA"
+1606.0,v1,"Troy, MO",Troy,MO,"Troy, MO",,,Bobby,"Troy, MO"
+1607.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+1608.0,v1,Temecula,Temecula,CA,"Temecula, CA",,,Bobby,"Temecula, CA"
+1609.0,v1,"Newark, NJ",Newark,NJ,"Newark, NJ",,,Bobby,"Newark, NJ"
+1610.0,v1,Glendale,Glendale,CA,"Glendale, CA",,"Glendale, AZ is also possible",Bobby,
+1611.0,v1,BNX,Bronx,NY,"Bronx, NY",,,Bobby,"Bronx, NY"
+1612.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1613.0,v1,"Vermillion, OH",Vermilion,OH,"Vermilion, OH",,,Bobby,"Vermilion, OH"
+1614.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1615.0,v1,East STL,East St. Louis,IL,"East St. Louis, IL",,,Bobby,
+1616.0,v1,"Pittsburgh, CA",Pittsburg,CA,"Pittsburg, CA",,,Bobby,"Pittsburg, CA"
+1617.0,v1,"East CLE, OH",East Cleveland,OH,"East Cleveland, OH",,,Bobby,
+1618.0,v1,"Cyprus, CA",Cypress,CA,"Cypress, CA",,,Bobby,"Cypress, CA"
+1619.0,v1,Valejo,Vallejo,CA,"Vallejo, CA",,,Bobby,"Vallejo, CA"
+1620.0,v1,"Milton, MA",Milton,MA,"Milton, MA",,,Bobby,"Milton, MA"
+1621.0,v1,Culver City,Culver City,CA,"Culver City, CA",,,Bobby,"Culver City, CA"
+1622.0,v1,"Pflugerville, TX",Pflugerville,TX,"Pflugerville, TX",,,Bobby,"Pflugerville, TX"
+1623.0,v1,"San Pedro, CA",San Pedro,CA,"San Pedro, CA",,,Bobby,"San Pedro, CA"
+1624.0,v1,"Charlotte, NC",Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+1625.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,"Milwaukee, WI"
+1626.0,v1,"Big Salem, PA",Big Salem,PA,"Big Salem, PA",,no Big Salem in Pennsylvania found,Bobby,"Big Salem, PA"
+1627.0,v1,Frisco,Frisco,TX,"Frisco, TX",,,Bobby,"Frisco, TX"
+1628.0,v1,Mesa,Mesa,AZ,"Mesa, AZ",,,Bobby,"Mesa, AZ"
+1629.0,v1,"Carson, CA",Carson,CA,"Carson, CA",,,Bobby,"Carson, CA"
+1630.0,v1,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+1631.0,v1,"Leominster, MA",Leominster,MA,"Leominster, MA",,,Bobby,"Leominster, MA"
+1632.0,v1,"Maxton, NC",Maxton,NC,"Maxton, NC",,,Bobby,"Maxton, NC"
+1633.0,v1,Yorba Linda,Yorba Linda,CA,"Yorba Linda, CA",,,Bobby,"Yorba Linda, CA"
+1634.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1635.0,v1,"Birmingham, AL",Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+1636.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,
+1637.0,v1,South PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1640.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1641.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1642.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+1643.0,v1,San Diego,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1645.0,v1,"Denniston, KY",Denniston,KY,"Denniston, KY",,,Bobby,"Denniston, KY"
+1646.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1647.0,v1,Long Beach,Long Beach,CA,"Long Beach, CA",,,Bobby,"Long Beach, CA"
+1648.0,v1,"Hillside, NJ",Hillside,NJ,"Hillside, NJ",,,Bobby,"Hillside, NJ"
+1649.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1650.0,v1,Santa Barbara,Santa Barbara,CA,"Santa Barbara, CA",,,Bobby,"Santa Barbara, CA"
+1651.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1652.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+1653.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+1654.0,v1,"Ontario, CA",Ontario,CA,"Ontario, CA",,,Bobby,"Ontario, CA"
+1655.0,v1,MIL,Milwaukee,WI,"Milwaukee, WI",,,Bobby,
+1656.0,v1,"Belchertown, MA",Belchertown,MA,"Belchertown, MA",,,Bobby,"Belchertown, MA"
+1657.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1658.0,v1,"Rockford, IL",Rockford,IL,"Rockford, IL",,,Bobby,"Rockford, IL"
+1659.0,v1,Torrance,Torrance,CA,"Torrance, CA",,,Bobby,"Torrance, CA"
+1660.0,v1,Covina,Covina,CA,"Covina, CA",,,Bobby,"Covina, CA"
+1661.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1662.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1663.0,v1,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,"Raleigh, NC"
+1664.0,v1,"Ardmore, AL",Ardmore,AL,"Ardmore, AL",,"Steve says Atmore, AL",Bobby,"Atmore, AL"
+1665.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+1666.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1667.0,v1,"Germantown, WI",Germantown,WI,"Germantown, WI",,,Bobby,"Germantown, WI"
+1668.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1669.0,v1,Orange Co.,Orange County,CA,"Orange County, CA",,"a county, not a city",Bobby,"Orange County, CA"
+1670.0,v1,Riverside,Riverside,CA,"Riverside, CA",,,Bobby,"Riverside, CA"
+1671.0,v1,"San Pedro, CA",San Pedro,CA,"San Pedro, CA",,,Bobby,"San Pedro, CA"
+1672.0,v1,"Ellisville, MS",Ellisville,MS,"Ellisville, MS",,,Bobby,"Ellisville, MS"
+1673.0,v1,"Marino Valley, CA",Moreno Valley,CA,"Moreno Valley, CA",,,Bobby,"Moreno Valley, CA"
+1674.0,v1,"Santa Maria, CA",Santa Maria,CA,"Santa Maria, CA",,,Bobby,"Santa Maria, CA"
+1675.0,v1,Gilbert,Gilbert,AZ,"Gilbert, AZ",,,Bobby,"Gilbert, AZ"
+1676.0,v1,"Salem, IN",Salem,IN,"Salem, IN",,,Bobby,"Salem, IN"
+1677.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+1678.0,v1,"Gillberts, IL",Gilberts,IL,"Gilberts, IL",,,Bobby,"Gilberts, IL"
+1679.0,v1,"Wilmington, MA",Wilmington,MA,"Wilmington, MA",,,Bobby,"Wilmington, MA"
+1680.0,v1,Santa Clarita,Santa Clarita,CA,"Santa Clarita, CA",,,Bobby,"Santa Clarita, CA"
+1681.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+1682.0,v1,Biloxi,Biloxi,MS,"Biloxi, MS",,,Bobby,"Biloxi, MS"
+1683.0,v1,"La Grange, TX",La Grange,TX,"La Grange, TX",,,Bobby,"La Grange, TX"
+1684.0,v1,"Rolla, MO",Rolla,MO,"Rolla, MO",,,Bobby,
+1685.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1686.0,v1,"Ontario, CA",Ontario,CA,"Ontario, CA",,,Bobby,"Ontario, CA"
+1687.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1688.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1689.0,v1,"Summerton, AZ",Summerton,AZ,"Summerton, AZ",,"no Summerton in Arizona found (Somerton?); Steve says Somerton, AZ",Bobby,"Somerton, AZ"
+1690.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1691.0,v1,Manhattan Beach,Manhattan Beach,CA,"Manhattan Beach, CA",,,Bobby,"Manhattan Beach, CA"
+1692.0,v1,"Conway, AR",Conway,AR,"Conway, AR",,,Bobby,"Conway, AR"
+1693.0,v1,"Pleasanton, CA",Pleasanton,CA,"Pleasanton, CA",,,Bobby,"Pleasanton, CA"
+1694.0,v1,"Lorraine, OH",Lorain,OH,"Lorain, OH",,,Bobby,"Lorain, OH"
+1695.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,
+1697.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+1698.0,v1,"Centerville, IL",Centreville,IL,"Centreville, IL",,,Bobby,"Centreville, IL"
+1701.0,v1,Trenton,Trenton,NJ,"Trenton, NJ",,,Bobby,"Trenton, NJ"
+1703.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1705.0,v1,"San Pedro, CA",San Pedro,CA,"San Pedro, CA",,,Bobby,"San Pedro, CA"
+1707.0,v1,"Haywood, CA",Hayward,CA,"Hayward, CA",,,Bobby,"Hayward, CA"
+1708.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1710.0,v1,Providence,Providence,RI,"Providence, RI",,,Bobby,"Providence, RI"
+1711.0,v1,"Evergreen, AL",Evergreen,AL,"Evergreen, AL",,,Bobby,"Evergreen, AL"
+1712.0,v1,DAL,Dallas,TX,"Dallas, TX",,"Steve says Fort Worth, TX",Bobby,"Fort Worth, TX"
+1713.0,v1,"Skokie, IL",Skokie,IL,"Skokie, IL",,,Bobby,"Skokie, IL"
+1714.0,v1,,New York,NY,"New York, NY",,,captions,"New York, NY"
+1715.0,v1,Pasadena,Pasadena,CA,"Pasadena, CA",,"Pasadena, TX is also possible",Bobby,"Pasadena, CA"
+1716.0,v1,"Harrisburg, PA",Harrisburg,PA,"Harrisburg, PA",,,Bobby,"Harrisburg, PA"
+1717.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1718.0,v1,Kailua,Kailua,HI,"Kailua, HI",,,Bobby,
+1719.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1720.0,v1,"Wakefield, MA",Wakefield,MA,"Wakefield, MA",,,Bobby,"Wakefield, MA"
+1721.0,v1,"Fairhope, AL",Fairhope,AL,"Fairhope, AL",,,Bobby,"Fairhope, AL"
+1722.0,v1,Pomona,Pomona,CA,"Pomona, CA",,,Bobby,"Pomona, CA"
+1723.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+1724.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+1725.0,v1,"Victor, CA",Victor,CA,"Victor, CA",,"Victor or Victorville?; Steve says Vista, CA",Bobby,"Vista, CA"
+1726.0,v1,Columbus,Columbus,OH,"Columbus, OH",,"Columbus, GA is also possible",Bobby,"Columbus, OH"
+1727.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+1728.0,v1,,New York,NY,"New York, NY",,,captions,"New York, NY"
+1729.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1730.0,v1,"Kingman, IN",Kingman,IN,"Kingman, IN",,,Bobby,"Kingman, IN"
+1731.0,v1,"Clinton, IN",Clinton,IN,"Clinton, IN",,,Bobby,"Clinton, IN"
+1732.0,v1,"Elgin, IL",Elgin,IL,"Elgin, IL",,,Bobby,"Elgin, IL"
+1733.0,v1,Mesa,Mesa,AZ,"Mesa, AZ",,,Bobby,"Mesa, AZ"
+1734.0,v1,"Montclair, CA",Montclair,CA,"Montclair, CA",,,Bobby,"Montclair, CA"
+1735.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1737.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1738.0,v1,"Plainsboro, NJ",Plainsboro,NJ,"Plainsboro, NJ",,,Bobby,"Plainsboro, NJ"
+1740.0,v1,"Stockton, CA",Stockton,CA,"Stockton, CA",,,Bobby,"Stockton, CA"
+1741.0,v1,"Radcliffe, KY",Radcliff,KY,"Radcliff, KY",,,Bobby,"Radcliff, KY"
+1744.0,v1,"Decatur, IL",Decatur,IL,"Decatur, IL",,,Bobby,
+1745.0,v1,Worcester,Worcester,MA,"Worcester, MA",,,Bobby,"Worcester, MA"
+1746.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,
+1747.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,
+1748.0,v1,"Fountain Valley, CA",Fountain Valley,CA,"Fountain Valley, CA",,,Bobby,"Fountain Valley, CA"
+1749.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+1750.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+1751.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1752.0,v1,Hattiesburg,Hattiesburg,MS,"Hattiesburg, MS",,,Bobby,"Hattiesburg, MS"
+1753.0,v1,"Salyersville, KY",Salyersville,KY,"Salyersville, KY",,,Bobby,"Salyersville, KY"
+1754.0,v1,Gilbert,Gilbert,AZ,"Gilbert, AZ",,,Bobby,"Gilbert, AZ"
+1755.0,v1,Carlsbad,Carlsbad,CA,"Carlsbad, CA",,,Bobby,"Carlsbad, CA"
+1756.0,v1,"Oakland, NJ",Oakland,NJ,"Oakland, NJ",,,Bobby,"Oakland, NJ"
+1757.0,v1,"La Palma, CA",La Palma,CA,"La Palma, CA",,,Bobby,"La Palma, CA"
+1758.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+1759.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1760.0,v1,South PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1761.0,v1,"Melrose, MA",Melrose,MA,"Melrose, MA",,,Bobby,"Melrose, MA"
+1762.0,v1,"Taylor, TX",Taylor,TX,"Taylor, TX",,,Bobby,"Taylor, TX"
+1763.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1764.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+1765.0,v1,"Oceanside, CA",Oceanside,CA,"Oceanside, CA",,,Bobby,"Oceanside, CA"
+1766.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1769.0,v1,"Mattoon, IL",Mattoon,IL,"Mattoon, IL",,,Bobby,"Mattoon, IL"
+1770.0,v1,West Chester,West Chester,PA,"West Chester, PA",,"West Chester, OH is also possible",Bobby,"West Chester, PA"
+1771.0,v1,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+1772.0,v1,"Andover, MA",Andover,MA,"Andover, MA",,,Bobby,"Andover, MA"
+1773.0,v1,Staten Island,Staten Island,NY,"Staten Island, NY",,,Bobby,"Staten Island, NY"
+1774.0,v1,Huntington Beach,Huntington Beach,CA,"Huntington Beach, CA",,,Bobby,"Huntington Beach, CA"
+1775.0,v1,San Diego,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1776.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+1777.0,v1,Santa Clarita,Santa Clarita,CA,"Santa Clarita, CA",,,Bobby,"Santa Clarita, CA"
+1778.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+1779.0,v1,"Matteson, IL",Matteson,IL,"Matteson, IL",,,Bobby,"Matteson, IL"
+1780.0,v1,"PHI, MS",Philadelphia,MS,"Philadelphia, MS",,,Bobby,"Philadelphia, MS"
+1781.0,v1,"Brockton, MA",Brockton,MA,"Brockton, MA",,,Bobby,"Brockton, MA"
+1782.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1783.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1784.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1785.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1786.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,"Austin, TX"
+1787.0,v1,"Newcastle, DE",New Castle,DE,"New Castle, DE",,,Bobby,"New Castle, DE"
+1788.0,v1,Pasadena,Pasadena,CA,"Pasadena, CA",,"Pasadena, TX is also possible",Bobby,"Pasadena, CA"
+1791.0,v1,"Union, KY",Union,KY,"Union, KY",,,Bobby,"Union, KY"
+1792.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+1793.0,v1,"Lake Elsinore, CA",Lake Elsinore,CA,"Lake Elsinore, CA",,,Bobby,"Lake Elsinore, CA"
+1794.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1795.0,v1,,Los Angeles,CA,"Los Angeles, CA",,,captions,"Los Angeles, CA"
+1796.0,v1,Pensacola,Pensacola,FL,"Pensacola, FL",,,Bobby,"Pensacola, FL"
+1797.0,v1,"Georgetown, KY",Georgetown,KY,"Georgetown, KY",,,Bobby,"Georgetown, KY"
+1798.0,v1,San Diego,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1799.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,"Rancho Cucamonga, CA"
+1800.0,v1,Long Beach,Long Beach,CA,"Long Beach, CA",,,Bobby,"Long Beach, CA"
+1801.0,v1,Woodland Hills,Woodland Hills,CA,"Woodland Hills, CA",,,Bobby,"Woodland Hills, CA"
+1802.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1803.0,v1,"Peoria, AZ",Peoria,AZ,"Peoria, AZ",,,Bobby,"Peoria, AZ"
+1804.0,v1,"Enterprise, AL",Enterprise,AL,"Enterprise, AL",,,Bobby,"Enterprise, AL"
+1805.0,v1,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,"Little Rock, AR"
+1807.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1808.0,v1,CIN,Cincinnati,OH,"Cincinnati, OH",,,Bobby,"Cincinnati, OH"
+1809.0,v1,"Cheltenham, PA",Cheltenham,PA,"Cheltenham, PA",,,Bobby,"Cheltenham, PA"
+1810.0,v1,"Cypress, CA",Cypress,CA,"Cypress, CA",,,Bobby,"Cypress, CA"
+1811.0,v1,Rancho Cucamonga,Rancho Cucamonga,CA,"Rancho Cucamonga, CA",,,Bobby,"Rancho Cucamonga, CA"
+1812.0,v1,"Bryan, TX",Bryan,TX,"Bryan, TX",,,Bobby,"Bryan, TX"
+1813.0,v1,"Rowland Heights, CA",Rowland Heights,CA,"Rowland Heights, CA",,"Steve says Rolling Heights, CA",Bobby,"Rolling Heights, CA"
+1814.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,"Austin, TX"
+1815.0,v1,"Lexington, KY",Lexington,KY,"Lexington, KY",,,Bobby,"Lexington, KY"
+1817.0,v1,San Diego,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1818.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1819.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1820.0,v1,"Mt. Prospect, IL",Mount Prospect,IL,"Mount Prospect, IL",,,Bobby,"Mount Prospect, IL"
+1821.0,v1,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+1823.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+1825.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1826.0,v1,"Chino Hills, CA",Chino Hills,CA,"Chino Hills, CA",,,Bobby,"Chino Hills, CA"
+1827.0,v1,"New Haven, WV",New Haven,WV,"New Haven, WV",,,Bobby,"New Haven, WV"
+1828.0,v1,"Linwood, CA",Lynwood,CA,"Lynwood, CA",,,Bobby,"Lynwood, CA"
+1829.0,v1,"Lexington, SC",Lexington,SC,"Lexington, SC",,,Bobby,"Lexington, SC"
+1830.0,v1,Corona,Corona,CA,"Corona, CA",,,Bobby,"Corona, CA"
+1831.0,v1,Pasadena,Pasadena,CA,"Pasadena, CA",,"Pasadena, TX is also possible",Bobby,"Pasadena, CA"
+1832.0,v1,Van Nuys,Van Nuys,CA,"Van Nuys, CA",,,Bobby,"Van Nuys, CA"
+1833.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1834.0,v1,Montgomery,Montgomery,AL,"Montgomery, AL",,,Bobby,"Montgomery, AL"
+1835.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1836.0,v1,"Camas, WA",Camas,WA,"Camas, WA",,,Bobby,"Camas, WA"
+1837.0,v1,Shreveport,Shreveport,LA,"Shreveport, LA",,,Bobby,"Shreveport, LA"
+1838.0,v1,"Bowie, MD",Bowie,MD,"Bowie, MD",,,Bobby,"Bowie, MD"
+1839.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1841.0,v1,,,,,,"captions say Bayonne, TN; probably misheard",,
+1842.0,v1,Biloxi,Biloxi,MS,"Biloxi, MS",,,Bobby,"Biloxi, MS"
+1843.0,v1,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+1844.0,v1,San Diego,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+1845.0,v1,Huntsville,Huntsville,AL,"Huntsville, AL",,,Bobby,"Huntsville, AL"
+1846.0,v1,"Charleston, WV",Charleston,WV,"Charleston, WV",,,Bobby,"Charleston, WV"
+1847.0,v1,Chino,Chino,CA,"Chino, CA",,,Bobby,"Chino, CA"
+1848.0,v1,"Johnston, RI",Johnston,RI,"Johnston, RI",,,Bobby,"Johnston, RI"
+1849.0,v1,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+1850.0,v1,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,"Woodstock, GA"
+1851.0,v1,Pensacola,Pensacola,FL,"Pensacola, FL",,,Bobby,"Pensacola, FL"
+1852.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1855.0,v1,Bowling Green,Bowling Green,KY,"Bowling Green, KY",,"Bowling Green, OH is also possible",Bobby,"Bowling Green, KY"
+1856.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+1857.0,v1,"DiBoll, TX",Diboll,TX,"Diboll, TX",,,Bobby,"Diboll, TX"
+1858.0,v1,"Lake Charles, LA",Lake Charles,LA,"Lake Charles, LA",,,Bobby,"Lake Charles, LA"
+1859.0,v1,Rowland Heights,Rowland Heights,CA,"Rowland Heights, CA",,,Bobby,"Rowland Heights, CA"
+1860.0,v1,"Auburn, GA",Auburn,GA,"Auburn, GA",,,Bobby,"Auburn, GA"
+1861.0,v1,"Brea, CA",Brea,CA,"Brea, CA",,,Bobby,"Brea, CA"
+1862.0,v1,"Sterling, VA; orig. from Sierra Leone, West Africa",Sterling,VA,"Sterling, VA","Originally from Sierra Leone, West Africa",,Bobby,"Sterling, VA"
+1863.0,v1,"Darien, IL",Darien,IL,"Darien, IL",,,Bobby,"Darien, IL"
+1864.0,v1,Riverside,Riverside,CA,"Riverside, CA",,,Bobby,
+1865.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1866.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,
+1867.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1868.0,v1,"Juliette, GA",Juliette,GA,"Juliette, GA",,,Bobby,"Juliette, GA"
+1869.0,v1,"Grenada, MS",Grenada,MS,"Grenada, MS",,,Bobby,
+1870.0,v1,Loganville,Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+1871.0,v1,"Kermit, WV",Kermit,WV,"Kermit, WV",,,Bobby,"Kermit, WV"
+1872.0,v1,"Ponchatoula, LA",Ponchatoula,LA,"Ponchatoula, LA",,,Bobby,"Ponchatoula, LA"
+1873.0,v1,"Emmons, WV",Emmons,WV,"Emmons, WV",,,Bobby,"Emmons, WV"
+1874.0,v1,"Pearl City, HI",Pearl City,HI,"Pearl City, HI",,,Bobby,"Pearl City, HI"
+1875.0,v1,Beaverton,Beaverton,OR,"Beaverton, OR",,,Bobby,"Beaverton, OR"
+1876.0,v1,"Plains, GA",Plains,GA,"Plains, GA",,,Bobby,"Plains, GA"
+1877.0,v1,Kailua,Kailua,HI,"Kailua, HI",,,Bobby,"Kailua, HI"
+1878.0,v1,"Beaumont, TX",Beaumont,TX,"Beaumont, TX",,,Bobby,"Beaumont, TX"
+1879.0,v1,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,"Washington, DC"
+1880.0,v1,Shreveport,Shreveport,LA,"Shreveport, LA",,,Bobby,"Shreveport, LA"
+1881.0,v1,Dubuque,Dubuque,IA,"Dubuque, IA",,,Bobby,"Dubuque, IA"
+1882.0,v1,"La Pine, OR",La Pine,OR,"La Pine, OR",,,Bobby,"La Pine, OR"
+1883.0,v1,Gainesville,Gainesville,GA,"Gainesville, GA",,state from Steve's introduction (Bobby wrote no state),Bobby + captions,"Gainesville, GA"
+1885.0,v1,"Marlboro, MD",Upper Marlboro,MD,"Upper Marlboro, MD",,"guess: Marlboro, MD usually means Upper Marlboro",Bobby,"Upper Marlboro, MD"
+1886.0,v1,"Stockbridge, GA",Stockbridge,GA,"Stockbridge, GA",,,Bobby,"Stockbridge, GA"
+1887.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1888.0,v1,"Bluefield, WV",Bluefield,WV,"Bluefield, WV",,,Bobby,
+1889.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+1890.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1892.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1893.0,v1,Kailua,Kailua,HI,"Kailua, HI",,,Bobby,
+1894.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+1895.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1896.0,v1,Loganville,Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+1897.0,v1,"Clinton, MS",Clinton,MS,"Clinton, MS",,,Bobby,"Clinton, MS"
+1898.0,v1,"Reston, VA",Reston,VA,"Reston, VA",,,Bobby,"Reston, VA"
+1900.0,v1,"New Iberia, LA",New Iberia,LA,"New Iberia, LA",,,Bobby,"New Iberia, LA"
+1901.0,v1,"Williamstown, NJ",Williamstown,NJ,"Williamstown, NJ",,,Bobby,"Williamstown, NJ"
+1902.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1903.0,v1,"Forrestville, MD",Forestville,MD,"Forestville, MD",,,Bobby,"Forestville, MD"
+1903.5,v1,"Burnet, TX",Burnet,TX,"Burnet, TX",,,Bobby,"Burnet, TX"
+1904.0,v1,"Lapeer, MI",Lapeer,MI,"Lapeer, MI",,,Bobby,"Lapeer, MI"
+1905.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+1906.0,v1,"Madison, GA",Madison,GA,"Madison, GA",,,Bobby,"Madison, GA"
+1907.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1910.0,v1,"Port Allen, LA",Port Allen,LA,"Port Allen, LA",,,Bobby,"Port Allen, LA"
+1911.0,v1,Stockbridge,Stockbridge,GA,"Stockbridge, GA",,,Bobby,"Stockbridge, GA"
+1912.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+1913.0,v1,"Charleston, WV",Charleston,WV,"Charleston, WV",,,Bobby,"Charleston, WV"
+1914.0,v1,"Kahala, HI",Kahala,HI,"Kahala, HI",,a Honolulu neighborhood,Bobby,"Kahala, HI"
+1915.0,v1,Torrance,Torrance,CA,"Torrance, CA",,,Bobby,"Torrance, CA"
+1916.0,v1,Ft. Wayne,Fort Wayne,IN,"Fort Wayne, IN",,,Bobby,"Fort Wayne, IN"
+1917.0,v1,"Oxford, MS",Oxford,MS,"Oxford, MS",,,Bobby,
+1918.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1919.0,v1,"Hiram, GA",Hiram,GA,"Hiram, GA",,,Bobby,"Hiram, GA"
+1920.0,v1,"Cottondale, FL",Cottondale,FL,"Cottondale, FL",,,Bobby,"Cottondale, FL"
+1921.0,v1,Staten Island,Staten Island,NY,"Staten Island, NY",,,Bobby,"Staten Island, NY"
+1922.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1923.0,v1,"Marengo, IN",Marengo,IN,"Marengo, IN",,,Bobby,
+1924.0,v1,"Waldport, OR",Waldport,OR,"Waldport, OR",,,Bobby,"Waldport, OR"
+1925.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+1926.0,v1,"Ualapue, HI",Ualapue,HI,"Ualapue, HI",,,Bobby,"Ualapue, HI"
+1928.0,v1,Peachtree Corners,Peachtree Corners,GA,"Peachtree Corners, GA",,,Bobby,"Peachtree Corners, GA"
+1929.0,v1,Kennesaw,Kennesaw,GA,"Kennesaw, GA",,,Bobby,"Kennesaw, GA"
+1930.0,v1,"Blytheville, AR",Blytheville,AR,"Blytheville, AR",,,Bobby,"Blytheville, AR"
+1931.0,v1,Wilmington,Wilmington,DE,"Wilmington, DE",,"Wilmington, NC is also possible",Bobby,"Wilmington, DE"
+1934.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1935.0,v1,"Baldwin, NY",Baldwin,NY,"Baldwin, NY",,,Bobby,"Baldwin, NY"
+1936.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1937.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+1938.0,v1,"Harrington, DE",Harrington,DE,"Harrington, DE",,,Bobby,"Harrington, DE"
+1939.0,v1,,Charleston,WV,"Charleston, WV",,,captions,"Charleston, WV"
+1940.0,v1,"Charleston, SC",Charleston,SC,"Charleston, SC",,,Bobby,"Charleston, SC"
+1941.0,v1,"Newnan, GA",Newnan,GA,"Newnan, GA",,,Bobby,"Newnan, GA"
+1943.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1944.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+1946.0,v1,Queens,Queens,NY,"Queens, NY",,,Bobby,"Queens, NY"
+1947.0,v1,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,"Washington, DC"
+1948.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1949.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+1950.0,v1,"Indian Head, MD",Indian Head,MD,"Indian Head, MD",,,Bobby,"Indian Head, MD"
+1951.0,v1,"Huntington, WV",Huntington,WV,"Huntington, WV",,,Bobby,"Huntington, WV"
+1952.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1953.0,v1,"Dripping Springs, TX",Dripping Springs,TX,"Dripping Springs, TX",,,Bobby,"Dripping Springs, TX"
+1954.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1955.0,v1,Waianae,Waianae,HI,"Waianae, HI",,,Bobby,"Waianae, HI"
+1956.0,v1,"Sharpsburg, GA",Sharpsburg,GA,"Sharpsburg, GA",,,Bobby,"Sharpsburg, GA"
+1957.0,v1,"Madison, GA",Madison,GA,"Madison, GA",,,Bobby,"Madison, GA"
+1958.0,v1,Mapleton,Mapleton,UT,"Mapleton, UT",,"guess; Steve says Mableton, GA",Bobby,"Mableton, GA"
+1959.0,v1,,New York,NY,"New York, NY",,,captions,"New York, NY"
+1961.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+1962.0,v1,"Hiram, GA",Hiram,GA,"Hiram, GA",,,Bobby,"Hiram, GA"
+1963.0,v1,"Warrenton, VA",Warrenton,VA,"Warrenton, VA",,,Bobby,"Warrenton, VA"
+1964.0,v1,"Hoschton, GA",Hoschton,GA,"Hoschton, GA",,,Bobby,"Hoschton, GA"
+1965.0,v1,"West Orange, NJ",West Orange,NJ,"West Orange, NJ",,,Bobby,"West Orange, NJ"
+1966.0,v1,"Laie, HI",Laie,HI,"Laie, HI",,,Bobby,
+1967.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1969.0,v1,Riverside,Riverside,CA,"Riverside, CA",,,Bobby,"Riverside, CA"
+1970.0,v1,"Stone Mountain, GA",Stone Mountain,GA,"Stone Mountain, GA",,,Bobby,"Stone Mountain, GA"
+1971.0,v1,"Beckley, WV",Beckley,WV,"Beckley, WV",,,Bobby,"Beckley, WV"
+1972.0,v1,Gainesville,Gainesville,GA,"Gainesville, GA",,state from Steve's introduction (Bobby wrote no state),Bobby + captions,"Gainesville, GA"
+1973.0,v1,"Covington, GA",Covington,GA,"Covington, GA",,,Bobby,"Covington, GA"
+1974.0,v1,CIN,Cincinnati,OH,"Cincinnati, OH",,,Bobby,
+1976.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1977.0,v1,"Bartlett, TN",Bartlett,TN,"Bartlett, TN",,,Bobby,"Bartlett, TN"
+1978.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1979.0,v1,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,"Woodstock, GA"
+1980.0,v1,Morgantown,Morgantown,WV,"Morgantown, WV",,,Bobby,"Morgantown, WV"
+1981.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+1982.0,v1,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,"Phoenix, AZ"
+1983.0,v1,"Danville, VA",Danville,VA,"Danville, VA",,,Bobby,
+1985.0,v1,BAL,Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+1986.0,v1,"Ewa Beach, HI",Ewa Beach,HI,"Ewa Beach, HI",,,Bobby,"Ewa Beach, HI"
+1987.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+1988.0,v1,Sioux Falls,Sioux Falls,SD,"Sioux Falls, SD",,,Bobby,"Sioux Falls, SD"
+1989.0,v1,DeSoto,DeSoto,TX,"DeSoto, TX",,,Bobby,"DeSoto, TX"
+1991.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+1992.0,v1,"Ewa, HI",Ewa,HI,"Ewa, HI",,Ewa or Ewa Beach?,Bobby,"Ewa, HI"
+1993.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+1994.0,v1,"Charleston, WV",Charleston,WV,"Charleston, WV",,,Bobby,"Charleston, WV"
+1995.0,v1,"Kankakee, IL",Kankakee,IL,"Kankakee, IL",,,Bobby,"Kankakee, IL"
+1996.0,v1,"Yorktown, NY",Yorktown,NY,"Yorktown, NY",,,Bobby,"Yorktown, NY"
+1997.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,
+1998.0,v1,Broken Arrow,Broken Arrow,OK,"Broken Arrow, OK",,,Bobby,"Broken Arrow, OK"
+1999.0,v1,Naperville,Naperville,IL,"Naperville, IL",,,Bobby,"Naperville, IL"
+2000.0,v1,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2001.0,v1,Boise,Boise,ID,"Boise, ID",,,Bobby,"Boise, ID"
+2002.0,v1,"Newbern, TN",Newbern,TN,"Newbern, TN",,,Bobby,"Newbern, TN"
+2003.0,v1,"Armuchee, GA",Armuchee,GA,"Armuchee, GA",,,Bobby,"Armuchee, GA"
+2004.0,v1,"Nazareth, PA",Nazareth,PA,"Nazareth, PA",,,Bobby,"Nazareth, PA"
+2005.0,v1,"Jackson, MS",Jackson,MS,"Jackson, MS",,,Bobby,"Jackson, MS"
+2006.0,v1,Albany,Albany,NY,"Albany, NY",,"Albany, GA is also possible",Bobby,"Albany, NY"
+2007.0,v1,"Hampton, GA",Hampton,GA,"Hampton, GA",,,Bobby,"Hampton, GA"
+2008.0,v1,"Frederick, MD",Frederick,MD,"Frederick, MD",,,Bobby,"Frederick, MD"
+2009.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+2009.5,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+2010.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2011.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2012.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2013.0,v1,Stillwater,Stillwater,OK,"Stillwater, OK",,"Stillwater, MN is also possible",Bobby,"Stillwater, OK"
+2014.0,v1,"Bear, DE",Bear,DE,"Bear, DE",,,Bobby,
+2015.0,v1,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,"Douglasville, GA"
+2016.0,v1,Provo,Provo,UT,"Provo, UT",,,Bobby,"Provo, UT"
+2017.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+2018.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2019.0,v1,Honolulu,Honolulu,HI,"Honolulu, HI",,,Bobby,"Honolulu, HI"
+2020.0,v1,Kaneohe,Kaneohe,HI,"Kaneohe, HI",,,Bobby,"Kaneohe, HI"
+2021.0,v1,,New York,NY,"New York, NY",,,captions,"New York, NY"
+2022.0,v1,,,,,,,,
+2023.0,v1,"Byron, MN",Byron,MN,"Byron, MN",,,Bobby,"Byron, MN"
+2024.0,v1,OKC,Oklahoma City,OK,"Oklahoma City, OK",,,Bobby,"Oklahoma City, OK"
+2025.0,v1,PIT,Pittsburgh,PA,"Pittsburgh, PA",,,Bobby,"Pittsburgh, PA"
+2026.0,v1,"Aquasco, MD",Aquasco,MD,"Aquasco, MD",,,Bobby,"Aquasco, MD"
+2027.0,v1,"Stoughton, MA",Stoughton,MA,"Stoughton, MA",,,Bobby,"Stoughton, MA"
+2028.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+2029.0,v1,Austin,Austin,TX,"Austin, TX",,,Bobby,"Austin, TX"
+2030.0,v1,ORL,Orlando,FL,"Orlando, FL",,,Bobby,
+2031.0,v1,Coral Springs,Coral Springs,FL,"Coral Springs, FL",,,Bobby,"Coral Springs, FL"
+2032.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,
+2033.0,v1,Yorba Linda,Yorba Linda,CA,"Yorba Linda, CA",,,Bobby,"Yorba Linda, CA"
+2034.0,v1,"Avon, NY",Avon,NY,"Avon, NY",,,Bobby,"Avon, NY"
+2035.0,v1,"Windsor, CT",Windsor,CT,"Windsor, CT",,,Bobby,"Windsor, CT"
+2036.0,v1,Montgomery,Montgomery,AL,"Montgomery, AL",,,Bobby,"Montgomery, AL"
+2037.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+2038.0,v1,South PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2039.0,v1,Wake Forest,Wake Forest,NC,"Wake Forest, NC",,,Bobby,"Wake Forest, NC"
+2040.0,v1,"Sugar Hill, GA",Sugar Hill,GA,"Sugar Hill, GA",,,Bobby,"Sugar Hill, GA"
+2042.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2043.0,v1,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,"Washington, DC"
+2044.0,v1,"Dahlonega, GA",Dahlonega,GA,"Dahlonega, GA",,,Bobby,
+2045.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+2046.0,v1,"Newnan, GA",Newnan,GA,"Newnan, GA",,,Bobby,"Newnan, GA"
+2047.0,v1,"Phillipsburg, NJ",Phillipsburg,NJ,"Phillipsburg, NJ",,,Bobby,
+2048.0,v1,"Troy, OH",Troy,OH,"Troy, OH",,,Bobby,"Troy, OH"
+2049.0,v1,"Hillside, NJ",Hillside,NJ,"Hillside, NJ",,,Bobby,"Hillside, NJ"
+2052.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2055.0,v1,"Salmon, ID",Salmon,ID,"Salmon, ID",,,Bobby,"Salmon, ID"
+2056.0,v1,"Powder Springs, GA",Powder Springs,GA,"Powder Springs, GA",,,Bobby,"Powder Springs, GA"
+2058.0,v1,"East Point, GA",East Point,GA,"East Point, GA",,,Bobby,"East Point, GA"
+2059.0,v1,"Sylvania, OH",Sylvania,OH,"Sylvania, OH",,,Bobby,"Sylvania, OH"
+2061.0,v1,"Washington, D.C.; orig. from Nigeria",Washington,DC,"Washington, DC",Originally from Nigeria,,Bobby,"Washington, DC"
+2062.0,v1,San Fernando,San Fernando,CA,"San Fernando, CA",,,Bobby,"San Fernando, CA"
+2063.0,v1,"Dallas, GA",Dallas,GA,"Dallas, GA",,,Bobby,"Dallas, GA"
+2064.0,v1,OKC,Oklahoma City,OK,"Oklahoma City, OK",,,Bobby,"Oklahoma City, OK"
+2065.0,v1,"Bowie, MD",Bowie,MD,"Bowie, MD",,,Bobby,"Bowie, MD"
+2066.0,v1,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,"Raleigh, NC"
+2067.0,v1,"DAL, TX",Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2068.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2069.0,v1,"Cortland, NY",Cortland,NY,"Cortland, NY",,"Steve says Courtland, NY",Bobby,"Courtland, NY"
+2070.0,v1,Morgantown,Morgantown,WV,"Morgantown, WV",,,Bobby,"Morgantown, WV"
+2071.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2072.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2073.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2074.0,v1,"Dalton, GA",Dalton,GA,"Dalton, GA",,,Bobby,"Dalton, GA"
+2075.0,v1,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2076.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2077.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2078.0,v1,Baton Rouge,Baton Rouge,LA,"Baton Rouge, LA",,,Bobby,
+2080.0,v1,"Madison, GA",Madison,GA,"Madison, GA",,,Bobby,"Madison, GA"
+2081.0,v1,"California, KY",California,KY,"California, KY",,,Bobby,"California, KY"
+2082.0,v1,Alpharetta,Alpharetta,GA,"Alpharetta, GA",,,Bobby,"Alpharetta, GA"
+2084.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2085.0,v1,BKN; orig. from Haiti,Brooklyn,NY,"Brooklyn, NY",Originally from Haiti,,Bobby,"Brooklyn, NY"
+2086.0,v1,"Seaford, NY",Seaford,NY,"Seaford, NY",,,Bobby,
+2087.0,v1,,,,,,,,
+2088.0,v1,"Elkridge, MD",Elkridge,MD,"Elkridge, MD",,,Bobby,
+2089.0,v1,Baton Rouge,Baton Rouge,LA,"Baton Rouge, LA",,,Bobby,"Baton Rouge, LA"
+2090.0,v1,"Waimanalo, HI",Waimanalo,HI,"Waimanalo, HI",,,Bobby,
+2091.0,v1,"Bowie, MD",Bowie,MD,"Bowie, MD",,,Bobby,"Bowie, MD"
+2092.0,v1,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,"Mobile, AL"
+2093.0,v1,"Kapolei, HI",Kapolei,HI,"Kapolei, HI",,,Bobby,"Kapolei, HI"
+2094.0,v1,"Hingham, MA",Hingham,MA,"Hingham, MA",,,Bobby,"Hingham, MA"
+2095.0,v1,Murrieta,Murrieta,CA,"Murrieta, CA",,"Steve says Marietta, CA",Bobby,"Marietta, CA"
+2096.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+2097.0,v1,"Radcliffe, KY",Radcliff,KY,"Radcliff, KY",,,Bobby,"Radcliff, KY"
+2098.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2099.0,v1,"Vancouver, WA",Vancouver,WA,"Vancouver, WA",,,Bobby,
+2101.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+2103.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2104.0,v1,"Macon, GA",Macon,GA,"Macon, GA",,,Bobby,"Macon, GA"
+2105.0,v1,"Plainfield, IL",Plainfield,IL,"Plainfield, IL",,,Bobby,"Plainfield, IL"
+2107.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+2108.0,v1,Norfolk,Norfolk,VA,"Norfolk, VA",,,Bobby,"Norfolk, VA"
+2109.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2110.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2111.0,v1,Peachtree Corners,Peachtree Corners,GA,"Peachtree Corners, GA",,,Bobby,"Peachtree Corners, GA"
+2112.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+2113.0,v1,"Sulphur, LA",Sulphur,LA,"Sulphur, LA",,,Bobby,"Sulphur, LA"
+2113.5,v1,"Dunkirk, MD",Dunkirk,MD,"Dunkirk, MD",,,Bobby,"Dunkirk, MD"
+2114.0,v1,"Uniontown, PA",Uniontown,PA,"Uniontown, PA",,,Bobby,
+2115.0,v1,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+2117.0,v1,"Hammond, LA",Hammond,LA,"Hammond, LA",,,Bobby,"Hammond, LA"
+2118.0,v1,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,"Woodstock, GA"
+2119.0,v1,Wichita,Wichita,KS,"Wichita, KS",,,Bobby,"Wichita, KS"
+2120.0,v1,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+2121.0,v1,Kailua,Kailua,HI,"Kailua, HI",,,Bobby,"Kailua, HI"
+2122.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+2123.0,v1,"Oxford, MS",Oxford,MS,"Oxford, MS",,,Bobby,"Oxford, MS"
+2124.0,v1,Yonkers,Yonkers,NY,"Yonkers, NY",,,Bobby,
+2125.0,v1,BAL,Baltimore,MD,"Baltimore, MD",,,Bobby,
+2126.0,v1,"Gary, IN",Gary,IN,"Gary, IN",,,Bobby,"Gary, IN"
+2127.0,v1,,,,,,,,
+2128.0,v1,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,"Washington, DC"
+2129.0,v1,Orem,Orem,UT,"Orem, UT",,,Bobby,"Orem, UT"
+2130.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2131.0,v1,S.D.,San Diego,CA,"San Diego, CA",,,Bobby,"San Diego, CA"
+2132.0,v1,"Lexington, KY; orig. from DET",Lexington,KY,"Lexington, KY","Originally from Detroit, MI",,Bobby,
+2133.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,
+2134.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,
+2135.0,v1,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+2136.0,v1,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+2137.0,v1,Albuquerque,Albuquerque,NM,"Albuquerque, NM",,,Bobby,"Albuquerque, NM"
+2138.0,v1,"Parsippany, NJ",Parsippany,NJ,"Parsippany, NJ",,,Bobby,"Parsippany, NJ"
+2139.0,v1,"Canton, GA",Canton,GA,"Canton, GA",,,Bobby,"Canton, GA"
+2140.0,v1,"Charleston, WV",Charleston,WV,"Charleston, WV",,,Bobby,
+2141.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2142.0,v1,"Malvern, AR",Malvern,AR,"Malvern, AR",,,Bobby,
+2143.0,v1,Knoxville,Knoxville,TN,"Knoxville, TN",,,Bobby,"Knoxville, TN"
+2146.0,v1,West Des Moines,West Des Moines,IA,"West Des Moines, IA",,,Bobby,
+2147.0,v1,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+2148.0,v1,"Perry Hall, MD",Perry Hall,MD,"Perry Hall, MD",,,Bobby,"Perry Hall, MD"
+2150.0,v1,"Locust Grove, GA",Locust Grove,GA,"Locust Grove, GA",,,Bobby,"Locust Grove, GA"
+2151.0,v1,"Athens, GA",Athens,GA,"Athens, GA",,,Bobby,"Athens, GA"
+2152.0,v1,"Canton, GA",Canton,GA,"Canton, GA",,"Steve says Canon, GA",Bobby,"Canon, GA"
+2153.0,v1,"Metuchen, NJ",Metuchen,NJ,"Metuchen, NJ",,,Bobby,
+2154.0,v1,,,,,,,,
+2155.0,v1,,,,,,,,
+2157.0,v1,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+2158.0,v1,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,"New Orleans, LA"
+2159.0,v1,"Kankakee, IL",Kankakee,IL,"Kankakee, IL",,,Bobby,"Kankakee, IL"
+2160.0,v1,Modesto,Modesto,CA,"Modesto, CA",,,Bobby,"Modesto, CA"
+2161.0,v1,Augusta,Augusta,GA,"Augusta, GA",,,Bobby,
+2162.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2163.0,v1,SAC,Sacramento,CA,"Sacramento, CA",,,Bobby,"Sacramento, CA"
+2164.0,v1,"Portland, OR",Portland,OR,"Portland, OR",,,Bobby,"Portland, OR"
+2165.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2166.0,v1,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2167.0,v1,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2168.0,v1,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2169.0,v1,"Elgin, IL",Elgin,IL,"Elgin, IL",,,Bobby,"Elgin, IL"
+2170.0,v1,"Arlington, TX",Arlington,TX,"Arlington, TX",,,Bobby,"Arlington, TX"
+2171.0,v1,"Bethlehem, PA",Bethlehem,PA,"Bethlehem, PA",,,Bobby,"Bethlehem, PA"
+2172.0,v1,"Springfield, VA",Springfield,VA,"Springfield, VA",,,Bobby,"Springfield, VA"
+2173.0,v1,"Liberty, MS",Liberty,MS,"Liberty, MS",,,Bobby,"Liberty, MS"
+2174.0,v1,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+2175.0,v1,"Auburn, AL",Auburn,AL,"Auburn, AL",,,Bobby,"Auburn, AL"
+2176.0,v1,Tallahassee,Tallahassee,FL,"Tallahassee, FL",,,Bobby,"Tallahassee, FL"
+2177.0,v1,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,"Woodstock, GA"
+2178.0,v1,,,,,,,,
+2179.0,v1,,,,,,,,
+2180.0,v1,"Roswell, GA",Roswell,GA,"Roswell, GA",,,Bobby,"Roswell, GA"
+2181.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+2182.0,v1,"Charleston, WV",Charleston,WV,"Charleston, WV",,,Bobby,"Charleston, WV"
+2183.0,v1,Fargo,Fargo,ND,"Fargo, ND",,,Bobby,"Fargo, ND"
+2184.0,v1,"Social Circle, GA",Social Circle,GA,"Social Circle, GA",,,Bobby,"Social Circle, GA"
+2185.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2186.0,v1,Riverside,Riverside,CA,"Riverside, CA",,,Bobby,"Riverside, CA"
+2188.0,v1,"Newnan, GA",Newnan,GA,"Newnan, GA",,,Bobby,"Newnan, GA"
+2189.0,v1,Baltimore,Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+2191.0,v1,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2192.0,v1,"Natchitoches, LA",Natchitoches,LA,"Natchitoches, LA",,,Bobby,"Natchitoches, LA"
+2193.0,v1,Ft. Myers,Fort Myers,FL,"Fort Myers, FL",,,Bobby,"Fort Myers, FL"
+2194.0,v1,Diamond Bar,Diamond Bar,CA,"Diamond Bar, CA",,,Bobby,"Diamond Bar, CA"
+2195.0,v1,"Festus, MO",Festus,MO,"Festus, MO",,,Bobby,
+2196.0,v1,"Coeur D'Alene, ID",Coeur d'Alene,ID,"Coeur d'Alene, ID",,,Bobby,"Coeur d'Alene, ID"
+2197.0,v1,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+2198.0,v1,K.C.,Kansas City,MO,"Kansas City, MO",,"Kansas City, KS is also possible",Bobby,"Kansas City, MO"
+2199.0,v1,Huntsville,Huntsville,AL,"Huntsville, AL",,,Bobby,"Huntsville, AL"
+2200.0,v1,Cedar Rapids,Cedar Rapids,IA,"Cedar Rapids, IA",,,Bobby,
+2201.0,v1,DEN,Denver,CO,"Denver, CO",,,Bobby,
+2202.0,v1,"Charleston, SC",Charleston,SC,"Charleston, SC",,,Bobby,
+2203.0,v1,Dayton,Dayton,OH,"Dayton, OH",,,Bobby,"Dayton, OH"
+2204.0,v1,BKN,Brooklyn,NY,"Brooklyn, NY",,,Bobby,"Brooklyn, NY"
+2205.0,v1,"POR, OR",Portland,OR,"Portland, OR",,,Bobby,
+2206.0,v1,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+2207.0,v1,Lubbock,Lubbock,TX,"Lubbock, TX",,,Bobby,"Lubbock, TX"
+2208.0,v1,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+2209.0,v1,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,
+2210.0,v1,,Chicago,IL,"Chicago, IL",,,captions,"Chicago, IL"
+2211.0,v1,"Athens, GA",Athens,GA,"Athens, GA",,,Bobby,
+2212.0,v1,"Columbia, MD",Columbia,MD,"Columbia, MD",,,Bobby,"Columbia, MD"
+2213.0,v1,"Thomaston, GA",Thomaston,GA,"Thomaston, GA",,,Bobby,"Thomaston, GA"
+2214.0,v1,,,,,,,,
+2215.0,v1,,,,,,,,
+2216.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2217.0,v1,"MIA, FL",Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+2218.0,v1,"Mililani, HI",Mililani,HI,"Mililani, HI",,,Bobby,
+2219.0,v1,Kennesaw,Kennesaw,GA,"Kennesaw, GA",,,Bobby,"Kennesaw, GA"
+2221.0,v1,"Oswego, NY",Oswego,NY,"Oswego, NY",,,Bobby,"Oswego, NY"
+2222.0,v1,"Harleysville, PA",Harleysville,PA,"Harleysville, PA",,,Bobby,"Harleysville, PA"
+2223.0,v1,Long Beach,Long Beach,CA,"Long Beach, CA",,,Bobby,"Long Beach, CA"
+2224.0,v1,SAC,Sacramento,CA,"Sacramento, CA",,,Bobby,"Sacramento, CA"
+2225.0,v1,BIR,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+2226.0,v1,"Columbus, NJ",Columbus,NJ,"Columbus, NJ",,,Bobby,"Columbus, NJ"
+2227.0,v1,Decatur,Decatur,GA,"Decatur, GA",,"Decatur, AL and IL are also possible",Bobby,"Decatur, GA"
+2228.0,v1,"Temple Hills, MD",Temple Hills,MD,"Temple Hills, MD",,,Bobby,"Temple Hills, MD"
+2229.0,v1,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2230.0,v1,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,
+2231.0,v2,"Newnan, GA",Newnan,GA,"Newnan, GA",,,Bobby,"Newnan, GA"
+2232.0,v2,,Brooklyn,NY,"Brooklyn, NY",,,captions,"Brooklyn, NY"
+2233.0,v2,"Waseca, MN",Waseca,MN,"Waseca, MN",,,Bobby,"Waseca, MN"
+2234.0,v2,MIA,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+2235.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2236.0,v2,,Georgetown,KY,"Georgetown, KY",,,captions,"Georgetown, KY"
+2237.0,v2,PIT,Pittsburgh,PA,"Pittsburgh, PA",,,Bobby,"Pittsburgh, PA"
+2238.0,v2,"Fayetteville, GA",Fayetteville,GA,"Fayetteville, GA",,,Bobby,"Fayetteville, GA"
+2239.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2240.0,v2,"Newnan, GA",Newnan,GA,"Newnan, GA",,,Bobby,"Newnan, GA"
+2241.0,v2,"Fayetteville, AR",Fayetteville,AR,"Fayetteville, AR",,,Bobby,"Fayetteville, AR"
+2242.0,v2,DEN,Denver,CO,"Denver, CO",,,Bobby,"Denver, CO"
+2243.0,v2,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+2244.0,v2,"Seaford, DE",Seaford,DE,"Seaford, DE",,,Bobby,"Seaford, DE"
+2245.0,v2,"Columbia, SC",Columbia,SC,"Columbia, SC",,,Bobby,"Columbia, SC"
+2246.0,v2,"Lawrenceville, GA",Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,
+2247.0,v2,Wheaton,Wheaton,IL,"Wheaton, IL",,,Bobby,"Wheaton, IL"
+2248.0,v2,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+2249.0,v2,"Mercer Island, WA",Mercer Island,WA,"Mercer Island, WA",,,Bobby,"Mercer Island, WA"
+2250.0,v2,"Ypsilanti, MI",Ypsilanti,MI,"Ypsilanti, MI",,,Bobby,"Ypsilanti, MI"
+2251.0,v2,"West Monroe, LA",West Monroe,LA,"West Monroe, LA",,,Bobby,"West Monroe, LA"
+2252.0,v2,"Pike Road, AL",Pike Road,AL,"Pike Road, AL",,,Bobby,"Pike Road, AL"
+2253.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2254.0,v2,"Loganville, GA",Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+2255.0,v2,"Hampton, VA",Hampton,VA,"Hampton, VA",,,Bobby,"Hampton, VA"
+2256.0,v2,"Cumming, GA",Cumming,GA,"Cumming, GA",,,Bobby,"Cumming, GA"
+2257.0,v2,"Florence, SC",Florence,SC,"Florence, SC",,,Bobby,"Florence, SC"
+2258.0,v2,"Kennesaw, GA",Kennesaw,GA,"Kennesaw, GA",,,Bobby,
+2259.0,v2,MD,,MD,,,state only,,
+2260.0,v2,,,,,,,,
+2261.0,v2,,,,,,,,
+2262.0,v2,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+2263.0,v2,Grand Rapids,Grand Rapids,MI,"Grand Rapids, MI",,,Bobby,"Grand Rapids, MI"
+2264.0,v2,,,,,,,,
+2265.0,v2,"Canton, MS",Canton,MS,"Canton, MS",,,Bobby,"Canton, MS"
+2266.0,v2,"Oneonta, NY",Oneonta,NY,"Oneonta, NY",,,Bobby,"Oneonta, NY"
+2267.0,v2,"Natchez, MS",Natchez,MS,"Natchez, MS",,,Bobby,"Natchez, MS"
+2268.0,v2,Wichita,Wichita,KS,"Wichita, KS",,,Bobby,"Wichita, KS"
+2269.0,v2,"Carrollton, VA",Carrollton,VA,"Carrollton, VA",,,Bobby,"Carrollton, VA"
+2270.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2271.0,v2,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,"Columbus, OH"
+2272.0,v2,"Kelso, WA",Kelso,WA,"Kelso, WA",,,Bobby,"Kelso, WA"
+2273.0,v2,"Snellville, GA",Snellville,GA,"Snellville, GA",,,Bobby,"Snellville, GA"
+2274.0,v2,"King George, VA",King George,VA,"King George, VA",,,Bobby,"King George, VA"
+2275.0,v2,Vallejo,Vallejo,CA,"Vallejo, CA",,,Bobby,"Vallejo, CA"
+2276.0,v2,"Flossmoor, IL",Flossmoor,IL,"Flossmoor, IL",,,Bobby,"Flossmoor, IL"
+2277.0,v2,"East St. Louis, IL",East St. Louis,IL,"East St. Louis, IL",,,Bobby,"East St. Louis, IL"
+2278.0,v2,BNX,Bronx,NY,"Bronx, NY",,,Bobby,"Bronx, NY"
+2279.0,v2,"Greenville, SC",Greenville,SC,"Greenville, SC",,,Bobby,
+2280.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+2281.0,v2,"Inola, OK",Inola,OK,"Inola, OK",,,Bobby,"Inola, OK"
+2282.0,v2,"Centerville, VA",Centreville,VA,"Centreville, VA",,,Bobby,"Centreville, VA"
+2283.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2284.0,v2,"Reynolds, GA",Reynolds,GA,"Reynolds, GA",,,Bobby,"Reynolds, GA"
+2285.0,v2,"Mohawk, NY",Mohawk,NY,"Mohawk, NY",,,Bobby,"Mohawk, NY"
+2286.0,v2,Boulder,Boulder,CO,"Boulder, CO",,,Bobby,
+2287.0,v2,"Hillside, NJ",Hillside,NJ,"Hillside, NJ",,,Bobby,"Hillside, NJ"
+2288.0,v2,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+2289.0,v2,"Schererville, IN",Schererville,IN,"Schererville, IN",,,Bobby,"Schererville, IN"
+2290.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2291.0,v2,"Somerset, NJ",Somerset,NJ,"Somerset, NJ",,,Bobby,"Somerset, NJ"
+2292.0,v2,"Sulphur, LA",Sulphur,LA,"Sulphur, LA",,,Bobby,"Sulphur, LA"
+2293.0,v2,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2294.0,v2,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,"Cleveland, OH"
+2295.0,v2,"Wilmington, DE",Wilmington,DE,"Wilmington, DE",,,Bobby,"Wilmington, DE"
+2296.0,v2,Torrance,Torrance,CA,"Torrance, CA",,,Bobby,
+2297.0,v2,"Brandywine, MD",Brandywine,MD,"Brandywine, MD",,,Bobby,"Brandywine, MD"
+2298.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2299.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2300.0,v2,"Boca Raton, FL",Boca Raton,FL,"Boca Raton, FL",,,Bobby,"Boca Raton, FL"
+2301.0,v2,"Athens, GA",Athens,GA,"Athens, GA",,,Bobby,"Athens, GA"
+2302.0,v2,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+2303.0,v2,"Stone Mountain, GA",Stone Mountain,GA,"Stone Mountain, GA",,,Bobby,"Stone Mountain, GA"
+2304.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+2305.0,v2,BOS,Boston,MA,"Boston, MA",,,Bobby,
+2306.0,v2,,,,,,,,
+2307.0,v2,,,,,,,,
+2308.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,
+2309.0,v2,"Tyler, TX",Tyler,TX,"Tyler, TX",,,Bobby,"Tyler, TX"
+2310.0,v2,"Westminster, MD",Westminster,MD,"Westminster, MD",,,Bobby,"Westminster, MD"
+2311.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2312.0,v2,"Dixon, CA",Dixon,CA,"Dixon, CA",,,Bobby,"Dixon, CA"
+2313.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2314.0,v2,Omaha,Omaha,NE,"Omaha, NE",,,Bobby,"Omaha, NE"
+2315.0,v2,"Meridian, MS",Meridian,MS,"Meridian, MS",,,Bobby,"Meridian, MS"
+2316.0,v2,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,"Raleigh, NC"
+2317.0,v2,"Central Islip, NY",Central Islip,NY,"Central Islip, NY",,,Bobby,"Central Islip, NY"
+2318.0,v2,"Columbia, TN",Columbia,TN,"Columbia, TN",,,Bobby,"Columbia, TN"
+2319.0,v2,"Crab Orchard, KY",Crab Orchard,KY,"Crab Orchard, KY",,,Bobby,"Crab Orchard, KY"
+2320.0,v2,Roswell,Roswell,GA,"Roswell, GA",,"Roswell, NM is also possible",Bobby,"Roswell, GA"
+2321.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2322.0,v2,"Parkland, FL",Parkland,FL,"Parkland, FL",,,Bobby,"Parkland, FL"
+2323.0,v2,Peachtree City,Peachtree City,GA,"Peachtree City, GA",,,Bobby,
+2324.0,v2,"Vancouver, WA",Vancouver,WA,"Vancouver, WA",,,Bobby,"Vancouver, WA"
+2325.0,v2,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,"St. Louis, MO"
+2326.0,v2,Baton Rouge,Baton Rouge,LA,"Baton Rouge, LA",,,Bobby,"Baton Rouge, LA"
+2327.0,v2,"Mishawaka, IN",Mishawaka,IN,"Mishawaka, IN",,,Bobby,"Mishawaka, IN"
+2328.0,v2,MEM,Memphis,TN,"Memphis, TN",,,Bobby,"Memphis, TN"
+2329.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2330.0,v2,"Cumming, GA",Cumming,GA,"Cumming, GA",,,Bobby,
+2331.0,v2,"Columbus, GA",Columbus,GA,"Columbus, GA",,,Bobby,"Columbus, GA"
+2332.0,v2,"Charlottesville, VA",Charlottesville,VA,"Charlottesville, VA",,,Bobby,"Charlottesville, VA"
+2333.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2334.0,v2,"Lodi, NJ",Lodi,NJ,"Lodi, NJ",,,Bobby,"Lodi, NJ"
+2335.0,v2,"Agora Hills, CA",Agoura Hills,CA,"Agoura Hills, CA",,,Bobby,
+2336.0,v2,"Yakima, WA",Yakima,WA,"Yakima, WA",,,Bobby,"Yakima, WA"
+2337.0,v2,North Little Rock,North Little Rock,AR,"North Little Rock, AR",,,Bobby,"North Little Rock, AR"
+2338.0,v2,"Independence, LA",Independence,LA,"Independence, LA",,,Bobby,
+2339.0,v2,"Clifton, NJ",Clifton,NJ,"Clifton, NJ",,,Bobby,
+2340.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2341.0,v2,"Royersford, PA",Royersford,PA,"Royersford, PA",,,Bobby,"Royersford, PA"
+2342.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2343.0,v2,"Idabel, OK",Idabel,OK,"Idabel, OK",,,Bobby,"Idabel, OK"
+2344.0,v2,Newport News,Newport News,VA,"Newport News, VA",,,Bobby,"Newport News, VA"
+2345.0,v2,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,"Raleigh, NC"
+2346.0,v2,Ft. Lauderdale,Fort Lauderdale,FL,"Fort Lauderdale, FL",,,Bobby,
+2347.0,v2,BOS,Boston,MA,"Boston, MA",,,Bobby,"Boston, MA"
+2348.0,v2,"Warner-Robins, GA",Warner Robins,GA,"Warner Robins, GA",,,Bobby,"Warner Robins, GA"
+2349.0,v2,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,"San Antonio, TX"
+2350.0,v2,"Lilburn, GA",Lilburn,GA,"Lilburn, GA",,,Bobby,"Lilburn, GA"
+2351.0,v2,"Jackson, MS",Jackson,MS,"Jackson, MS",,,Bobby,"Jackson, MS"
+2352.0,v2,,Long Island,NY,"Long Island, NY",,,captions,"Long Island, NY"
+2353.0,v2,Alpharetta,Alpharetta,GA,"Alpharetta, GA",,,Bobby,"Alpharetta, GA"
+2354.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+2355.0,v2,"Lockport, IL",Lockport,IL,"Lockport, IL",,,Bobby,"Lockport, IL"
+2356.0,v2,Corona,Corona,CA,"Corona, CA",,,Bobby,"Corona, CA"
+2357.0,v2,orig. from Haiti,Atlanta,GA,"Atlanta, GA",Originally from Haiti,,captions,"Atlanta, GA"
+2358.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2359.0,v2,"Tucker, GA",Tucker,GA,"Tucker, GA",,,Bobby,"Tucker, GA"
+2360.0,v2,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,
+2361.0,v2,Wilmington,Wilmington,DE,"Wilmington, DE",,"Wilmington, NC is also possible",Bobby,"Wilmington, DE"
+2362.0,v2,IND,Indianapolis,IN,"Indianapolis, IN",,,Bobby,"Indianapolis, IN"
+2363.0,v2,ORL,Orlando,FL,"Orlando, FL",,,Bobby,"Orlando, FL"
+2364.0,v2,"Methuen, MA; orig. from Lebanon",Methuen,MA,"Methuen, MA",Originally from Lebanon,,Bobby,
+2365.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2366.0,v2,"Tifton, GA",Tifton,GA,"Tifton, GA",,,Bobby,"Tifton, GA"
+2367.0,v2,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2368.0,v2,"Grove City, OH",Grove City,OH,"Grove City, OH",,,Bobby,
+2369.0,v2,"Little Elm, TX",Little Elm,TX,"Little Elm, TX",,,Bobby,"Little Elm, TX"
+2370.0,v2,NSH,Nashville,TN,"Nashville, TN",,,Bobby,"Nashville, TN"
+2371.0,v2,"Fair Oaks, CA",Fair Oaks,CA,"Fair Oaks, CA",,,Bobby,"Fair Oaks, CA"
+2372.0,v2,Birmingham,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+2373.0,v2,"Norwalk, CT",Norwalk,CT,"Norwalk, CT",,,Bobby,"Norwalk, CT"
+2374.0,v2,"Happy Valley, OR",Happy Valley,OR,"Happy Valley, OR",,,Bobby,"Happy Valley, OR"
+2375.0,v2,"Port Orchard, WA",Port Orchard,WA,"Port Orchard, WA",,,Bobby,"Port Orchard, WA"
+2376.0,v2,,,,,,,,
+2377.0,v2,Baltimore,Baltimore,MD,"Baltimore, MD",,,Bobby,"Baltimore, MD"
+2378.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2379.0,v2,,,,,,,,
+2380.0,v2,"Jonesboro, GA",Jonesboro,GA,"Jonesboro, GA",,,Bobby,"Jonesboro, GA"
+2381.0,v2,"Stockbridge, GA",Stockbridge,GA,"Stockbridge, GA",,,Bobby,
+2382.0,v2,Miami,Miami,FL,"Miami, FL",,,Bobby,"Miami, FL"
+2383.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+2384.0,v2,"Dublin, GA",Dublin,GA,"Dublin, GA",,,Bobby,"Dublin, GA"
+2385.0,v2,"Aurora, IL",Aurora,IL,"Aurora, IL",,,Bobby,
+2386.0,v2,"Valdosta, GA",Valdosta,GA,"Valdosta, GA",,,Bobby,"Valdosta, GA"
+2387.0,v2,BIR,Birmingham,AL,"Birmingham, AL",,,Bobby,"Birmingham, AL"
+2388.0,v2,,,,,,,,
+2389.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2390.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2391.0,v2,,,,,,,,
+2392.0,v2,,,,,,,,
+2393.0,v2,Chino Hills,Chino Hills,CA,"Chino Hills, CA",,,Bobby,
+2394.0,v2,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,"Buffalo, NY"
+2395.0,v2,"Tiverton, RI",Tiverton,RI,"Tiverton, RI",,,Bobby,
+2396.0,v2,Annapolis,Annapolis,MD,"Annapolis, MD",,,Bobby,"Annapolis, MD"
+2397.0,v2,Honolulu,Honolulu,HI,"Honolulu, HI",,,Bobby,"Honolulu, HI"
+2398.0,v2,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+2399.0,v2,"Agawam, MA",Agawam,MA,"Agawam, MA",,,Bobby,"Agawam, MA"
+2400.0,v2,"Belleview, IL",Belleville,IL,"Belleville, IL",,guess: no Belleview in Illinois,Bobby,"Belleville, IL"
+2401.0,v2,"Pikeville, GA",Pikeville,GA,"Pikeville, GA",,no Pikeville in Georgia found,Bobby,
+2402.0,v2,,,,,,,,
+2403.0,v2,"Farm River, MA",Fall River,MA,"Fall River, MA",,guess,Bobby,
+2404.0,v2,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,"Douglasville, GA"
+2405.0,v2,,Honolulu,HI,"Honolulu, HI",,,captions,"Honolulu, HI"
+2406.0,v2,"Laurel, MS- Lebanese family",Laurel,MS,"Laurel, MS",Lebanese family,,Bobby,"Laurel, MS"
+2407.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+2408.0,v2,"Greenwood, SC",Greenwood,SC,"Greenwood, SC",,,Bobby,"Greenwood, SC"
+2409.0,v2,Lincoln,Lincoln,NE,"Lincoln, NE",,,Bobby,
+2410.0,v2,New Orleans,New Orleans,LA,"New Orleans, LA",,,Bobby,
+2411.0,v2,Queens,Queens,NY,"Queens, NY",,,Bobby,
+2412.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,
+2413.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+2414.0,v2,"Berwick, PA",Berwick,PA,"Berwick, PA",,"Steve says Berwyn, PA",Bobby,"Berwyn, PA"
+2415.0,v2,"Plainfield, NJ",Plainfield,NJ,"Plainfield, NJ",,,Bobby,"Plainfield, NJ"
+2416.0,v2,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,
+2417.0,v2,"Middletown, CT",Middletown,CT,"Middletown, CT",,,Bobby,"Middletown, CT"
+2418.0,v2,"Jasper, TX",Jasper,TX,"Jasper, TX",,,Bobby,
+2419.0,v2,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+2420.0,v2,,,,,,,,
+2421.0,v2,"Smyrna, GA",Smyrna,GA,"Smyrna, GA",,,Bobby,"Smyrna, GA"
+2422.0,v2,,,,,,,,
+2423.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2424.0,v2,"Sonora, CA",Sonora,CA,"Sonora, CA",,,Bobby,"Sonora, CA"
+2425.0,v2,"Rockmart, GA",Rockmart,GA,"Rockmart, GA",,,Bobby,"Rockmart, GA"
+2426.0,v2,"Tucker, GA",Tucker,GA,"Tucker, GA",,,Bobby,"Tucker, GA"
+2427.0,v2,"Shelbyville, KY",Shelbyville,KY,"Shelbyville, KY",,,Bobby,"Shelbyville, KY"
+2428.0,v2,El Paso,El Paso,TX,"El Paso, TX",,,Bobby,"El Paso, TX"
+2429.0,v2,"Orange, VA",Orange,VA,"Orange, VA",,,Bobby,"Orange, VA"
+2430.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+2431.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2432.0,v2,"Monrovia, AL",Monrovia,AL,"Monrovia, AL",,"Steve says Monroeville, AL",Bobby,"Monroeville, AL"
+2433.0,v2,"Lincoln, RI",Lincoln,RI,"Lincoln, RI",,,Bobby,"Lincoln, RI"
+2434.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2435.0,v2,Peachtree Corners,Peachtree Corners,GA,"Peachtree Corners, GA",,,Bobby,"Peachtree Corners, GA"
+2436.0,v2,"Kittanning, PA",Kittanning,PA,"Kittanning, PA",,,Bobby,"Kittanning, PA"
+2437.0,v2,,,,,,,,
+2438.0,v2,"Madison, MS",Madison,MS,"Madison, MS",,,Bobby,"Madison, MS"
+2439.0,v2,"Richland, WA",Richland,WA,"Richland, WA",,,Bobby,"Richland, WA"
+2440.0,v2,"San Dimas, CA",San Dimas,CA,"San Dimas, CA",,,Bobby,"San Dimas, CA"
+2441.0,v2,"Opelika, AL",Opelika,AL,"Opelika, AL",,,Bobby,"Opelika, AL"
+2442.0,v2,"Monroe, LA",Monroe,LA,"Monroe, LA",,,Bobby,"Monroe, LA"
+2443.0,v2,"Kalispell, MT",Kalispell,MT,"Kalispell, MT",,,Bobby,"Kalispell, MT"
+2444.0,v2,"Roopville, GA",Roopville,GA,"Roopville, GA",,,Bobby,"Roopville, GA"
+2445.0,v2,"Madison, GA",Madison,GA,"Madison, GA",,,Bobby,
+2446.0,v2,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,"Charlotte, NC"
+2447.0,v2,"Laguna Niguel, CA",Laguna Niguel,CA,"Laguna Niguel, CA",,,Bobby,"Laguna Niguel, CA"
+2448.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+2449.0,v2,"Dublin, GA",Dublin,GA,"Dublin, GA",,,Bobby,"Dublin, GA"
+2450.0,v2,"Natick, MA",Natick,MA,"Natick, MA",,,Bobby,
+2451.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,
+2452.0,v2,"Belleville, IL",Belleville,IL,"Belleville, IL",,,Bobby,"Belleville, IL"
+2453.0,v2,TAM,Tampa,FL,"Tampa, FL",,,Bobby,"Tampa, FL"
+2454.0,v2,,Belleville,IL,"Belleville, IL",,,captions,"Belleville, IL"
+2455.0,v2,Queens,Queens,NY,"Queens, NY",,,Bobby,"Queens, NY"
+2456.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,
+2457.0,v2,"Fayetteville, GA",Fayetteville,GA,"Fayetteville, GA",,,Bobby,"Fayetteville, GA"
+2458.0,v2,,Cincinnati,OH,"Cincinnati, OH",,,captions,"Cincinnati, OH"
+2459.0,v2,MEM,Memphis,TN,"Memphis, TN",,,Bobby,
+2460.0,v2,"Melrose, MA",Melrose,MA,"Melrose, MA",,,Bobby,"Melrose, MA"
+2461.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,"Houston, TX"
+2462.0,v2,"Eatonton, GA",Eatonton,GA,"Eatonton, GA",,,Bobby,"Eatonton, GA"
+2463.0,v2,"Gaithersburg, MD; orig. from Nigeria",Gaithersburg,MD,"Gaithersburg, MD",Originally from Nigeria,,Bobby,"Gaithersburg, MD"
+2464.0,v2,"Stockbridge, GA",Stockbridge,GA,"Stockbridge, GA",,,Bobby,"Stockbridge, GA"
+2465.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2466.0,v2,"Hampton, GA",Hampton,GA,"Hampton, GA",,,Bobby,"Hampton, GA"
+2467.0,v2,Savannah,Savannah,GA,"Savannah, GA",,,Bobby,
+2468.0,v2,"Columbia, SC",Columbia,SC,"Columbia, SC",,,Bobby,
+2469.0,v2,"Thubodeaux, LA",Thibodaux,LA,"Thibodaux, LA",,,Bobby,"Thibodaux, LA"
+2470.0,v2,"Burlington, MA",Burlington,MA,"Burlington, MA",,,Bobby,
+2471.0,v2,"Ball Ground, GA",Ball Ground,GA,"Ball Ground, GA",,,Bobby,"Ball Ground, GA"
+2472.0,v2,"Hamden, CT",Hamden,CT,"Hamden, CT",,,Bobby,"Hamden, CT"
+2473.0,v2,"Richmond, VA",Richmond,VA,"Richmond, VA",,,Bobby,"Richmond, VA"
+2474.0,v2,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,
+2475.0,v2,"Churchville, PA",Churchville,PA,"Churchville, PA",,,Bobby,
+2476.0,v2,"Casper, WY",Casper,WY,"Casper, WY",,,Bobby,
+2477.0,v2,"Paxville, SC",Paxville,SC,"Paxville, SC",,,Bobby,"Paxville, SC"
+2478.0,v2,"Dacula, GA",Dacula,GA,"Dacula, GA",,,Bobby,"Dacula, GA"
+2479.0,v2,"Cartersville, GA",Cartersville,GA,"Cartersville, GA",,,Bobby,"Cartersville, GA"
+2480.0,v2,"Cumming, GA",Cumming,GA,"Cumming, GA",,,Bobby,"Cumming, GA"
+2481.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2482.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2483.0,v2,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,"Long Island, NY"
+2484.0,v2,"New England, GA",New England,GA,"New England, GA",,a very small community in Georgia; check,Bobby,"New England, GA"
+2485.0,v2,"Rutledge, PA",Rutledge,PA,"Rutledge, PA",,,Bobby,"Rutledge, PA"
+2486.0,v2,Santa Ana,Santa Ana,CA,"Santa Ana, CA",,,Bobby,
+2487.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2488.0,v2,"Monroe, GA",Monroe,GA,"Monroe, GA",,,Bobby,"Monroe, GA"
+2489.0,v2,"Claremont, FL",Clermont,FL,"Clermont, FL",,,Bobby,"Clermont, FL"
+2490.0,v2,"Dinmore, MI",Dinmore,MI,"Dinmore, MI",,no Dinmore in Michigan found,Bobby,
+2491.0,v2,DET,Detroit,MI,"Detroit, MI",,,Bobby,"Detroit, MI"
+2492.0,v2,BOS,Boston,MA,"Boston, MA",,,Bobby,
+2493.0,v2,"Willis, TX",Willis,TX,"Willis, TX",,,Bobby,"Willis, TX"
+2494.0,v2,Boise,Boise,ID,"Boise, ID",,,Bobby,"Boise, ID"
+2495.0,v2,"Tucker, GA",Tucker,GA,"Tucker, GA",,,Bobby,"Tucker, GA"
+2496.0,v2,"Sheridan, AR",Sheridan,AR,"Sheridan, AR",,,Bobby,"Sheridan, AR"
+2497.0,v2,,,,,,,,
+2498.0,v2,Knoxville,Knoxville,TN,"Knoxville, TN",,,Bobby,"Knoxville, TN"
+2499.0,v2,"Mount Laurel, NJ",Mount Laurel,NJ,"Mount Laurel, NJ",,"Steve says Monroe, NJ",Bobby,"Monroe, NJ"
+2500.0,v2,"Waverly Hall, GA",Waverly Hall,GA,"Waverly Hall, GA",,,Bobby,"Waverly Hall, GA"
+2501.0,v2,"Ball Ground, GA",Ball Ground,GA,"Ball Ground, GA",,,Bobby,"Ball Ground, GA"
+2502.0,v2,"Newburgh, NY",Newburgh,NY,"Newburgh, NY",,,Bobby,"Newburgh, NY"
+2503.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+2504.0,v2,"Merillville, IN",Merrillville,IN,"Merrillville, IN",,,Bobby,"Merrillville, IN"
+2505.0,v2,"Charlottesville, VA",Charlottesville,VA,"Charlottesville, VA",,,Bobby,"Charlottesville, VA"
+2506.0,v2,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,"Woodstock, GA"
+2507.0,v2,Toledo,Toledo,OH,"Toledo, OH",,,Bobby,
+2508.0,v2,"Naugatuck, CT",Naugatuck,CT,"Naugatuck, CT",,,Bobby,"Naugatuck, CT"
+2509.0,v2,Talladega,Talladega,AL,"Talladega, AL",,,Bobby,
+2510.0,v2,,,,,,,,
+2511.0,v2,SAC,Sacramento,CA,"Sacramento, CA",,,Bobby,"Sacramento, CA"
+2512.0,v2,"Duluth, GA",Duluth,GA,"Duluth, GA",,,Bobby,"Duluth, GA"
+2513.0,v2,"Cohoes, NY",Cohoes,NY,"Cohoes, NY",,,Bobby,
+2514.0,v2,,El Paso,TX,"El Paso, TX",,,captions,"El Paso, TX"
+2515.0,v2,,,,,,,,
+2516.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2517.0,v2,Saginaw,Saginaw,MI,"Saginaw, MI",,,Bobby,"Saginaw, MI"
+2518.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,"Dallas, TX"
+2519.0,v2,"Loganville, GA",Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+2520.0,v2,"Scottdale, GA",Scottdale,GA,"Scottdale, GA",,,Bobby,
+2521.0,v2,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,"Woodstock, GA"
+2522.0,v2,,,,,,,,
+2523.0,v2,,,,,,,,
+2524.0,v2,MEM,Memphis,TN,"Memphis, TN",,,Bobby,
+2525.0,v2,K.C.,Kansas City,MO,"Kansas City, MO",,"Kansas City, KS is also possible",Bobby,
+2526.0,v2,"Cedar Rapids, IA",Cedar Rapids,IA,"Cedar Rapids, IA",,,Bobby,"Cedar Rapids, IA"
+2527.0,v2,"Loganville, GA",Loganville,GA,"Loganville, GA",,,Bobby,"Loganville, GA"
+2528.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2529.0,v2,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,"Louisville, KY"
+2530.0,v2,"Valdosta, GA",Valdosta,GA,"Valdosta, GA",,,Bobby,
+2531.0,v2,"Inland Empire, CA",Inland Empire,CA,"Inland Empire, CA",,"a region, not a city",Bobby,"Inland Empire, CA"
+2532.0,v2,"Elyria, OH",Elyria,OH,"Elyria, OH",,,Bobby,
+2533.0,v2,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,
+2534.0,v2,"Scotch Plains, NJ",Scotch Plains,NJ,"Scotch Plains, NJ",,,Bobby,
+2535.0,v2,"Marietta, GA",Marietta,GA,"Marietta, GA",,,Bobby,"Marietta, GA"
+2536.0,v2,"Auburn, AL",Auburn,AL,"Auburn, AL",,,Bobby,"Auburn, AL"
+2537.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+2538.0,v2,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,"Columbus, OH"
+2539.0,v2,"Charlottesville, VA",Charlottesville,VA,"Charlottesville, VA",,,Bobby,
+2540.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2541.0,v2,"Gifford, FL",Gifford,FL,"Gifford, FL",,,Bobby,
+2542.0,v2,Northridge,Northridge,CA,"Northridge, CA",,,Bobby,
+2543.0,v2,"Covington, GA",Covington,GA,"Covington, GA",,,Bobby,
+2544.0,v2,"Evans, GA",Evans,GA,"Evans, GA",,,Bobby,"Evans, GA"
+2545.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2546.0,v2,"Little Town, NJ",Little Town,NJ,"Little Town, NJ",,"no Little Town in New Jersey found; Steve says Middletown, NJ",Bobby,"Middletown, NJ"
+2547.0,v2,"Columbus, GA",Columbus,GA,"Columbus, GA",,,Bobby,"Columbus, GA"
+2548.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+2549.0,v2,"Dublin, CA",Dublin,CA,"Dublin, CA",,,Bobby,
+2550.0,v2,Ft. Worth,Fort Worth,TX,"Fort Worth, TX",,,Bobby,
+2551.0,v2,"Summerset, MA",Somerset,MA,"Somerset, MA",,,Bobby,"Somerset, MA"
+2552.0,v2,,,,,,,,
+2553.0,v2,"Riverdale, GA",Riverdale,GA,"Riverdale, GA",,,Bobby,"Riverdale, GA"
+2554.0,v2,,,,,,,,
+2555.0,v2,"Alachua, FL",Alachua,FL,"Alachua, FL",,,Bobby,"Alachua, FL"
+2556.0,v2,NYC,New York,NY,"New York, NY",,,Bobby,"New York, NY"
+2557.0,v2,"Merrick, NY",Merrick,NY,"Merrick, NY",,,Bobby,"Merrick, NY"
+2558.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+2559.0,v2,El Paso,El Paso,TX,"El Paso, TX",,,Bobby,
+2560.0,v2,"Charleston, SC",Charleston,SC,"Charleston, SC",,,Bobby,
+2561.0,v2,"Ft Washington, MD",Fort Washington,MD,"Fort Washington, MD",,,Bobby,
+2562.0,v2,"Rome, GA",Rome,GA,"Rome, GA",,,Bobby,"Rome, GA"
+2563.0,v2,"El Cajon, CA",El Cajon,CA,"El Cajon, CA",,,Bobby,
+2564.0,v2,"Independence, KS",Independence,KS,"Independence, KS",,,Bobby,
+2565.0,v2,"Melbourne, FL",Melbourne,FL,"Melbourne, FL",,,Bobby,"Melbourne, FL"
+2566.0,v2,"Butte, MT",Butte,MT,"Butte, MT",,,Bobby,
+2567.0,v2,Newport News,Newport News,VA,"Newport News, VA",,,Bobby,
+2568.0,v2,"Cullman, AL",Cullman,AL,"Cullman, AL",,,Bobby,
+2569.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2570.0,v2,"Warren, MI",Warren,MI,"Warren, MI",,,Bobby,
+2571.0,v2,"Moss Point, MS",Moss Point,MS,"Moss Point, MS",,,Bobby,"Moss Point, MS"
+2572.0,v2,"Westminster, CA",Westminster,CA,"Westminster, CA",,,Bobby,"Westminster, CA"
+2573.0,v2,Decatur,Decatur,GA,"Decatur, GA",,"Decatur, AL and IL are also possible",Bobby,
+2574.0,v2,"Stone Mountain, GA",Stone Mountain,GA,"Stone Mountain, GA",,,Bobby,
+2575.0,v2,Peachtree City,Peachtree City,GA,"Peachtree City, GA",,,Bobby,
+2576.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2577.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2578.0,v2,,,,,,,,
+2579.0,v2,Long Beach,Long Beach,CA,"Long Beach, CA",,,Bobby,
+2580.0,v2,,,,,,,,
+2581.0,v2,,,,,,,,
+2582.0,v2,"Sandy Springs, GA",Sandy Springs,GA,"Sandy Springs, GA",,,Bobby,
+2583.0,v2,"Anderson, IN",Anderson,IN,"Anderson, IN",,,Bobby,
+2584.0,v2,Austin,Austin,TX,"Austin, TX",,,Bobby,
+2585.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2586.0,v2,"Hollywood, FL",Hollywood,FL,"Hollywood, FL",,,Bobby,
+2587.0,v2,"East Chicago, IN",East Chicago,IN,"East Chicago, IN",,,Bobby,
+2588.0,v2,"Yardley, PA",Yardley,PA,"Yardley, PA",,,Bobby,
+2589.0,v2,Costa Mesa,Costa Mesa,CA,"Costa Mesa, CA",,,Bobby,"Costa Mesa, CA"
+2590.0,v2,"Palatka, FL",Palatka,FL,"Palatka, FL",,,Bobby,"Palatka, FL"
+2591.0,v2,"Lawrenceville, GA",Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,"Lawrenceville, GA"
+2592.0,v2,"Portland, OR",Portland,OR,"Portland, OR",,,Bobby,
+2593.0,v2,Little Rock,Little Rock,AR,"Little Rock, AR",,,Bobby,
+2594.0,v2,"Aberdeen, MD",Aberdeen,MD,"Aberdeen, MD",,,Bobby,
+2595.0,v2,"Sewell, NJ",Sewell,NJ,"Sewell, NJ",,,Bobby,
+2596.0,v2,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,
+2597.0,v2,"Aurora, IL",Aurora,IL,"Aurora, IL",,,Bobby,
+2598.0,v2,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,
+2599.0,v2,"Calexico, CA",Calexico,CA,"Calexico, CA",,,Bobby,
+2600.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2601.0,v2,"Camilla, GA",Camilla,GA,"Camilla, GA",,,Bobby,
+2602.0,v2,"Shelton, CT",Shelton,CT,"Shelton, CT",,,Bobby,
+2603.0,v2,"Stockbridge, GA",Stockbridge,GA,"Stockbridge, GA",,,Bobby,
+2604.0,v2,"Canton, GA",Canton,GA,"Canton, GA",,,Bobby,
+2605.0,v2,DEN,Denver,CO,"Denver, CO",,,Bobby,
+2606.0,v2,,,,,,,,
+2607.0,v2,"Gnadenhutten, OH",Gnadenhutten,OH,"Gnadenhutten, OH",,,Bobby,
+2608.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,"Chicago, IL"
+2609.0,v2,,,,,,,,
+2610.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2611.0,v2,Lincoln,Lincoln,NE,"Lincoln, NE",,,Bobby,"Lincoln, NE"
+2612.0,v2,,,,,,,,
+2613.0,v2,"Ft Wayne, IN",Fort Wayne,IN,"Fort Wayne, IN",,,Bobby,"Fort Wayne, IN"
+2614.0,v2,"Bossier City, LA",Bossier City,LA,"Bossier City, LA",,,Bobby,"Bossier City, LA"
+2615.0,v2,,,,,,,,
+2616.0,v2,"Richmond, VA",Richmond,VA,"Richmond, VA",,,Bobby,
+2617.0,v2,"Carmel, IN",Carmel,IN,"Carmel, IN",,,Bobby,
+2618.0,v2,"Lancaster, CA",Lancaster,CA,"Lancaster, CA",,,Bobby,"Lancaster, CA"
+2619.0,v2,BIR,Birmingham,AL,"Birmingham, AL",,,Bobby,
+2620.0,v2,"Bronxville, NY",Bronxville,NY,"Bronxville, NY",,,Bobby,"Bronxville, NY"
+2621.0,v2,Mobile,Mobile,AL,"Mobile, AL",,,Bobby,
+2622.0,v2,"Cleveland, TN",Cleveland,TN,"Cleveland, TN",,,Bobby,"Cleveland, TN"
+2623.0,v2,"Kennesaw, GA",Kennesaw,GA,"Kennesaw, GA",,,Bobby,
+2624.0,v2,"Newcastle, PA",New Castle,PA,"New Castle, PA",,,Bobby,
+2625.0,v2,"Murfreesboro, TN",Murfreesboro,TN,"Murfreesboro, TN",,,Bobby,"Murfreesboro, TN"
+2626.0,v2,"Ringgold, GA",Ringgold,GA,"Ringgold, GA",,,Bobby,
+2627.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,
+2628.0,v2,,,,,,,,
+2629.0,v2,"Powder Springs, GA",Powder Springs,GA,"Powder Springs, GA",,,Bobby,
+2630.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,
+2631.0,v2,"Tallmadge, OH",Tallmadge,OH,"Tallmadge, OH",,,Bobby,
+2632.0,v2,SYR,Syracuse,NY,"Syracuse, NY",,,Bobby,
+2633.0,v2,"Rochester, NY",Rochester,NY,"Rochester, NY",,,Bobby,"Rochester, NY"
+2634.0,v2,"Vidalia, GA",Vidalia,GA,"Vidalia, GA",,,Bobby,"Vidalia, GA"
+2635.0,v2,Anchorage,Anchorage,AK,"Anchorage, AK",,,Bobby,
+2636.0,v2,"Mansfield, GA",Mansfield,GA,"Mansfield, GA",,,Bobby,
+2637.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2638.0,v2,"Stone Mountain, GA",Stone Mountain,GA,"Stone Mountain, GA",,,Bobby,
+2639.0,v2,"Keller, TX",Keller,TX,"Keller, TX",,,Bobby,"Keller, TX"
+2640.0,v2,BUF,Buffalo,NY,"Buffalo, NY",,,Bobby,
+2641.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,
+2642.0,v2,"New Albany, OH",New Albany,OH,"New Albany, OH",,,Bobby,"New Albany, OH"
+2643.0,v2,"Waldorf, MD",Waldorf,MD,"Waldorf, MD",,,Bobby,"Waldorf, MD"
+2644.0,v2,"Dawsonville, GA",Dawsonville,GA,"Dawsonville, GA",,,Bobby,
+2645.0,v2,"Covington, GA",Covington,GA,"Covington, GA",,,Bobby,"Covington, GA"
+2646.0,v2,"Macon, GA",Macon,GA,"Macon, GA",,,Bobby,"Macon, GA"
+2647.0,v2,"Claremont, GA",Clermont,GA,"Clermont, GA",,,Bobby,
+2648.0,v2,"Waco, GA",Waco,GA,"Waco, GA",,,Bobby,
+2649.0,v2,"Coleman, AL",Coleman,AL,"Coleman, AL",,no Coleman in Alabama found,Bobby,
+2650.0,v2,"Columbua, GA",Columbus,GA,"Columbus, GA",,,Bobby,"Columbus, GA"
+2651.0,v2,"Carrollton, GA",Carrollton,GA,"Carrollton, GA",,,Bobby,"Carrollton, GA"
+2652.0,v2,S.F.,San Francisco,CA,"San Francisco, CA",,,Bobby,"San Francisco, CA"
+2653.0,v2,"Emerson, AR",Emerson,AR,"Emerson, AR",,,Bobby,"Emerson, AR"
+2654.0,v2,"Joplin, MO",Joplin,MO,"Joplin, MO",,,Bobby,"Joplin, MO"
+2655.0,v2,"Charlottesville, VA",Charlottesville,VA,"Charlottesville, VA",,,Bobby,
+2656.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,
+2657.0,v2,"San Benito, TX",San Benito,TX,"San Benito, TX",,,Bobby,"San Benito, TX"
+2658.0,v2,"North Attleborough, MA",North Attleborough,MA,"North Attleborough, MA",,,Bobby,"North Attleborough, MA"
+2659.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,
+2660.0,v2,Knoxville,Knoxville,TN,"Knoxville, TN",,,Bobby,
+2661.0,v2,"Kennesaw, GA",Kennesaw,GA,"Kennesaw, GA",,,Bobby,
+2662.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2663.0,v2,Miami,Miami,FL,"Miami, FL",,,Bobby,
+2664.0,v2,Naperville,Naperville,IL,"Naperville, IL",,,Bobby,"Naperville, IL"
+2665.0,v2,"Selmer, TN",Selmer,TN,"Selmer, TN",,,Bobby,"Selmer, TN"
+2666.0,v2,"Locust Grove, GA",Locust Grove,GA,"Locust Grove, GA",,,Bobby,
+2667.0,v2,"Laurel, MD",Laurel,MD,"Laurel, MD",,,Bobby,"Laurel, MD"
+2668.0,v2,,,,,,,,
+2669.0,v2,Alpharetta,Alpharetta,GA,"Alpharetta, GA",,,Bobby,
+2670.0,v2,Peachtree City,Peachtree City,GA,"Peachtree City, GA",,,Bobby,
+2671.0,v2,"Ponte Vedra Beach, FL",Ponte Vedra Beach,FL,"Ponte Vedra Beach, FL",,,Bobby,
+2672.0,v2,"Loganville, GA",Loganville,GA,"Loganville, GA",,,Bobby,
+2673.0,v2,,,,,,,,
+2674.0,v2,,Ponte Vedra Beach,FL,"Ponte Vedra Beach, FL",,,captions,"Ponte Vedra Beach, FL"
+2675.0,v2,"Polson, MT",Polson,MT,"Polson, MT",,,Bobby,"Polson, MT"
+2676.0,v2,"Macon, GA",Macon,GA,"Macon, GA",,,Bobby,
+2677.0,v2,"Greenfield, IN",Greenfield,IN,"Greenfield, IN",,,Bobby,"Greenfield, IN"
+2678.0,v2,"Huntington, NY",Huntington,NY,"Huntington, NY",,,Bobby,
+2679.0,v2,,,,,,,,
+2680.0,v2,"Franklin Lakes, NJ",Franklin Lakes,NJ,"Franklin Lakes, NJ",,,Bobby,
+2681.0,v2,"Brentwood, CA",Brentwood,CA,"Brentwood, CA",,,Bobby,
+2682.0,v2,"Snellville, GA",Snellville,GA,"Snellville, GA",,,Bobby,
+2683.0,v2,San Jose,San Jose,CA,"San Jose, CA",,,Bobby,
+2684.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,
+2685.0,v2,"Salem, NH",Salem,NH,"Salem, NH",,,Bobby,
+2686.0,v2,,,,,,,,
+2687.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,
+2688.0,v2,Austin,Austin,TX,"Austin, TX",,,Bobby,
+2689.0,v2,,,,,,,,
+2690.0,v2,Tucson,Tucson,AZ,"Tucson, AZ",,,Bobby,
+2691.0,v2,Miami,Miami,FL,"Miami, FL",,,Bobby,
+2692.0,v2,"Washington, D.C.",Washington,DC,"Washington, DC",,,Bobby,
+2693.0,v2,"Newnan, GA",Newnan,GA,"Newnan, GA",,,Bobby,
+2694.0,v2,MEM,Memphis,TN,"Memphis, TN",,,Bobby,
+2695.0,v2,Grand Rapids,Grand Rapids,MI,"Grand Rapids, MI",,,Bobby,
+2696.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,"Philadelphia, PA"
+2697.0,v2,"McDonough, GA",McDonough,GA,"McDonough, GA",,,Bobby,"McDonough, GA"
+2698.0,v2,"Dallas, GA",Dallas,GA,"Dallas, GA",,,Bobby,
+2699.0,v2,"Decatur, AL",Decatur,AL,"Decatur, AL",,,Bobby,"Decatur, AL"
+2700.0,v2,"Lithonia, GA",Lithonia,GA,"Lithonia, GA",,,Bobby,"Lithonia, GA"
+2701.0,v2,"Fairborn, GA",Fairburn,GA,"Fairburn, GA",,,Bobby,
+2702.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+2703.0,v2,,,,,,,,
+2704.0,v2,"King George, VA",King George,VA,"King George, VA",,,Bobby,"King George, VA"
+2705.0,v2,"Seguin, TX",Seguin,TX,"Seguin, TX",,,Bobby,"Seguin, TX"
+2706.0,v2,,,,,,,,
+2707.0,v2,Myrtle Beach,Myrtle Beach,SC,"Myrtle Beach, SC",,,Bobby,"Myrtle Beach, SC"
+2708.0,v2,,Seguin,TX,"Seguin, TX",,,captions,"Seguin, TX"
+2709.0,v2,"Kaneohe, HI",Kaneohe,HI,"Kaneohe, HI",,,Bobby,
+2710.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2711.0,v2,"Seminole, OK",Seminole,OK,"Seminole, OK",,,Bobby,
+2712.0,v2,"Sonora, CA",Sonora,CA,"Sonora, CA",,,Bobby,"Sonora, CA"
+2713.0,v2,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+2714.0,v2,Staten Island,Staten Island,NY,"Staten Island, NY",,,Bobby,
+2715.0,v2,,,,,,,,
+2716.0,v2,,,,,,,,
+2717.0,v2,"Carlsbad, CA",Carlsbad,CA,"Carlsbad, CA",,,Bobby,"Carlsbad, CA"
+2718.0,v2,"Greenville, SC",Greenville,SC,"Greenville, SC",,,Bobby,"Greenville, SC"
+2719.0,v2,"King George, VA",King George,VA,"King George, VA",,,Bobby,
+2720.0,v2,NSH,Nashville,TN,"Nashville, TN",,,Bobby,"Nashville, TN"
+2721.0,v2,CLE,Cleveland,OH,"Cleveland, OH",,,Bobby,
+2722.0,v2,"Tyrone, GA",Tyrone,GA,"Tyrone, GA",,,Bobby,"Tyrone, GA"
+2723.0,v2,"Glen Allen, VA",Glen Allen,VA,"Glen Allen, VA",,,Bobby,
+2724.0,v2,"orig. from Hermitage, PA",Hermitage,PA,"Hermitage, PA","Originally from Hermitage, PA",town taken from where they are originally from,Bobby,"Hermitage, PA"
+2725.0,v2,St. Paul,St. Paul,MN,"St. Paul, MN",,,Bobby,
+2726.0,v2,,,,,,,,
+2727.0,v2,,,,,,,,
+2728.0,v2,Gainesville,Gainesville,FL,"Gainesville, FL",,"Gainesville, GA is also possible",Bobby,
+2729.0,v2,"Katy, TX",Katy,TX,"Katy, TX",,,Bobby,
+2730.0,v2,"Lawrenceville, GA",Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,
+2731.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+2732.0,v2,"Shelbyville, KY",Shelbyville,KY,"Shelbyville, KY",,,Bobby,
+2733.0,v2,"Ackworth, GA",Acworth,GA,"Acworth, GA",,,Bobby,
+2734.0,v2,,Raleigh,NC,"Raleigh, NC",,,captions,"Raleigh, NC"
+2735.0,v2,,Shelbyville,KY,"Shelbyville, KY",,,captions,"Shelbyville, KY"
+2736.0,v2,Pensacola,Pensacola,FL,"Pensacola, FL",,,Bobby,"Pensacola, FL"
+2737.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2738.0,v2,IND,Indianapolis,IN,"Indianapolis, IN",,,Bobby,
+2739.0,v2,"Grand Rapids, MI",Grand Rapids,MI,"Grand Rapids, MI",,,Bobby,"Grand Rapids, MI"
+2740.0,v2,"St. Anthony, ID",St. Anthony,ID,"St. Anthony, ID",,,Bobby,
+2741.0,v2,Knoxville,Knoxville,TN,"Knoxville, TN",,,Bobby,
+2742.0,v2,"Weehawken, NJ",Weehawken,NJ,"Weehawken, NJ",,,Bobby,
+2743.0,v2,Lawrenceville,Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,
+2744.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,
+2745.0,v2,Wichita,Wichita,KS,"Wichita, KS",,,Bobby,"Wichita, KS"
+2746.0,v2,TAM,Tampa,FL,"Tampa, FL",,,Bobby,
+2747.0,v2,Lawrence Group,,,,"Location holds an organization, not a town: Lawrence Group",not a town,,
+2748.0,v2,Douglas Bros. Foundation,,,,"Location holds an organization, not a town: Douglas Bros. Foundation",not a town,,
+2749.0,v2,,,,,,,,
+2750.0,v2,Cedar Rapids,Cedar Rapids,IA,"Cedar Rapids, IA",,,Bobby,
+2751.0,v2,"Newport, MI",Newport,MI,"Newport, MI",,,Bobby,
+2752.0,v2,"Ft. Thomas, KY",Fort Thomas,KY,"Fort Thomas, KY",,,Bobby,
+2753.0,v2,"orig. from Williamston, NC",Williamston,NC,"Williamston, NC","Originally from Williamston, NC",town taken from where they are originally from,Bobby,
+2754.0,v2,"Oxnard, CA",Oxnard,CA,"Oxnard, CA",,,Bobby,
+2755.0,v2,"Perry Home, MD",Perry Hall,MD,"Perry Hall, MD",,guess: no Perry Home in Maryland,Bobby,
+2756.0,v2,"Stafford, VA",Stafford,VA,"Stafford, VA",,,Bobby,
+2757.0,v2,"Oakland, NJ",Oakland,NJ,"Oakland, NJ",,,Bobby,
+2758.0,v2,Chandler,Chandler,AZ,"Chandler, AZ",,,Bobby,
+2759.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,
+2760.0,v2,"Columbus, GA",Columbus,GA,"Columbus, GA",,,Bobby,"Columbus, GA"
+2761.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+2762.0,v2,"Macon, GA",Macon,GA,"Macon, GA",,,Bobby,
+2763.0,v2,,,,,,,,
+2764.0,v2,Loganville,Loganville,GA,"Loganville, GA",,,Bobby,
+2765.0,v2,CIN,Cincinnati,OH,"Cincinnati, OH",,,Bobby,"Cincinnati, OH"
+2766.0,v2,CIN,Cincinnati,OH,"Cincinnati, OH",,,Bobby,
+2767.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2768.0,v2,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,
+2769.0,v2,Annapolis,Annapolis,MD,"Annapolis, MD",,,Bobby,"Annapolis, MD"
+2770.0,v2,Anaheim Hills,Anaheim Hills,CA,"Anaheim Hills, CA",,,Bobby,
+2771.0,v2,,,,,,,,
+2772.0,v2,"Suisun City, CA",Suisun City,CA,"Suisun City, CA",,,Bobby,
+2773.0,v2,Louisville,Louisville,KY,"Louisville, KY",,,Bobby,
+2774.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,
+2775.0,v2,"Kalispell, MT",Kalispell,MT,"Kalispell, MT",,,Bobby,"Kalispell, MT"
+2776.0,v2,"San Marcos, TX",San Marcos,TX,"San Marcos, TX",,,Bobby,
+2777.0,v2,"East Point, GA",East Point,GA,"East Point, GA",,,Bobby,"East Point, GA"
+2778.0,v2,CIN,Cincinnati,OH,"Cincinnati, OH",,,Bobby,
+2779.0,v2,Gary,Gary,IN,"Gary, IN",,,Bobby,"Gary, IN"
+2780.0,v2,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,
+2781.0,v2,"Killen, AL",Killen,AL,"Killen, AL",,,Bobby,
+2782.0,v2,"Opelika, AL",Opelika,AL,"Opelika, AL",,,Bobby,
+2783.0,v2,"Augusta, GA",Augusta,GA,"Augusta, GA",,,Bobby,
+2784.0,v2,"Freer, TX",Freer,TX,"Freer, TX",,,Bobby,"Freer, TX"
+2785.0,v2,"Cummings, GA",Cumming,GA,"Cumming, GA",,,Bobby,"Cumming, GA"
+2786.0,v2,"Griffin, GA",Griffin,GA,"Griffin, GA",,,Bobby,"Griffin, GA"
+2787.0,v2,"Columbus, GA",Columbus,GA,"Columbus, GA",,,Bobby,"Columbus, GA"
+2788.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2789.0,v2,"Madera, CA",Madera,CA,"Madera, CA",,,Bobby,
+2790.0,v2,Tacoma,Tacoma,WA,"Tacoma, WA",,,Bobby,
+2791.0,v2,"Owensboro, KY",Owensboro,KY,"Owensboro, KY",,,Bobby,
+2792.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+2793.0,v2,"Swanee, GA",Suwanee,GA,"Suwanee, GA",,,Bobby,
+2794.0,v2,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,
+2795.0,v2,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,
+2796.0,v2,"Rochester, NY",Rochester,NY,"Rochester, NY",,,Bobby,
+2797.0,v2,"Columbus, OH",Columbus,OH,"Columbus, OH",,,Bobby,
+2798.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+2799.0,v2,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,
+2800.0,v2,"Red Bay, AL",Red Bay,AL,"Red Bay, AL",,,Bobby,
+2801.0,v2,Stockton,Stockton,CA,"Stockton, CA",,,Bobby,
+2802.0,v2,"Columbus, GA",Columbus,GA,"Columbus, GA",,,Bobby,
+2803.0,v2,MEM,Memphis,TN,"Memphis, TN",,,Bobby,
+2804.0,v2,"Piscataway, NJ",Piscataway,NJ,"Piscataway, NJ",,,Bobby,
+2805.0,v2,BAL,Baltimore,MD,"Baltimore, MD",,,Bobby,
+2806.0,v2,,,,,,,,
+2807.0,v2,Savannah,Savannah,GA,"Savannah, GA",,,Bobby,
+2808.0,v2,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,
+2809.0,v2,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,
+2810.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,"Los Angeles, CA"
+2811.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+2812.0,v2,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,
+2813.0,v2,ORL,Orlando,FL,"Orlando, FL",,,Bobby,"Orlando, FL"
+2814.0,v2,"Libertyville, IL",Libertyville,IL,"Libertyville, IL",,,Bobby,"Libertyville, IL"
+2815.0,v2,"Hinesville, GA",Hinesville,GA,"Hinesville, GA",,,Bobby,"Hinesville, GA"
+2816.0,v2,"Fayetteville, GA",Fayetteville,GA,"Fayetteville, GA",,,Bobby,
+2817.0,v2,"Canton, GA",Canton,GA,"Canton, GA",,,Bobby,
+2818.0,v2,,,,,,,,
+2819.0,v2,Kennesaw,Kennesaw,GA,"Kennesaw, GA",,,Bobby,
+2820.0,v2,"Lawrenceville, GA",Lawrenceville,GA,"Lawrenceville, GA",,,Bobby,
+2821.0,v2,Chattanooga,Chattanooga,TN,"Chattanooga, TN",,,Bobby,
+2822.0,v2,"Temple Hills, MD",Temple Hills,MD,"Temple Hills, MD",,,Bobby,"Temple Hills, MD"
+2823.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,"Las Vegas, NV"
+2824.0,v2,"Alpine, UT",Alpine,UT,"Alpine, UT",,,Bobby,"Alpine, UT"
+2825.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2826.0,v2,"Cummings, GA",Cumming,GA,"Cumming, GA",,,Bobby,
+2827.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2828.0,v2,"Bradenton, FL",Bradenton,FL,"Bradenton, FL",,,Bobby,
+2829.0,v2,Vegas,Las Vegas,NV,"Las Vegas, NV",,,Bobby,
+2830.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,
+2831.0,v2,"Harlingen, TX",Harlingen,TX,"Harlingen, TX",,,Bobby,
+2832.0,v2,Fresno,Fresno,CA,"Fresno, CA",,,Bobby,"Fresno, CA"
+2833.0,v2,"Summerville, GA",Summerville,GA,"Summerville, GA",,,Bobby,"Summerville, GA"
+2834.0,v2,"Fayetteville, AR",Fayetteville,AR,"Fayetteville, AR",,,Bobby,"Fayetteville, AR"
+2835.0,v2,"Clarkston, GA",Clarkston,GA,"Clarkston, GA",,,Bobby,"Clarkston, GA"
+2836.0,v2,CHI,Chicago,IL,"Chicago, IL",,,Bobby,
+2837.0,v2,,Atlanta,GA,"Atlanta, GA",,,captions,"Atlanta, GA"
+2838.0,v2,NSH,Nashville,TN,"Nashville, TN",,,Bobby,
+2839.0,v2,"Columbia, MO",Columbia,MO,"Columbia, MO",,,Bobby,
+2840.0,v2,Long Island,Long Island,NY,"Long Island, NY",,"a region, not a city",Bobby,
+2841.0,v2,"Berkley Heights, NJ",Berkeley Heights,NJ,"Berkeley Heights, NJ",,,Bobby,
+2842.0,v2,Ackworth,Acworth,GA,"Acworth, GA",,,Bobby,
+2843.0,v2,"Laurel, MD",Laurel,MD,"Laurel, MD",,,Bobby,
+2844.0,v2,"Biloxi, MS",Biloxi,MS,"Biloxi, MS",,,Bobby,
+2845.0,v2,,,,,,,,
+2846.0,v2,L.A.,Los Angeles,CA,"Los Angeles, CA",,,Bobby,
+2847.0,v2,"Rockville Center, NY",Rockville Centre,NY,"Rockville Centre, NY",,,Bobby,
+2848.0,v2,"Plymouth, MI",Plymouth,MI,"Plymouth, MI",,,Bobby,
+2849.0,v2,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,
+2850.0,v2,NSH,Nashville,TN,"Nashville, TN",,,Bobby,
+2851.0,v2,"Pharr, TX",Pharr,TX,"Pharr, TX",,,Bobby,
+2852.0,v2,"Sallis, MS",Sallis,MS,"Sallis, MS",,,Bobby,
+2853.0,v2,IND,Indianapolis,IN,"Indianapolis, IN",,,Bobby,
+2854.0,v2,Knoxville,Knoxville,TN,"Knoxville, TN",,,Bobby,
+2855.0,v2,,,,,,,,
+2856.0,v2,"Richmond, VA",Richmond,VA,"Richmond, VA",,,Bobby,
+2857.0,v2,Simi Valley,Simi Valley,CA,"Simi Valley, CA",,,Bobby,
+2858.0,v2,"Dewy Rose, GA",Dewy Rose,GA,"Dewy Rose, GA",,,Bobby,
+2859.0,v2,,,,,,,,
+2860.0,v2,,,,,,,,
+2861.0,v2,"Milltown, NJ",Milltown,NJ,"Milltown, NJ",,,Bobby,
+2862.0,v2,"St. George, UT",St. George,UT,"St. George, UT",,,Bobby,
+2863.0,v2,,,,,,,,
+2864.0,v2,JAX,Jacksonville,FL,"Jacksonville, FL",,,Bobby,
+2865.0,v2,"Rockland, MA",Rockland,MA,"Rockland, MA",,,Bobby,
+2866.0,v2,"Marysville, CA",Marysville,CA,"Marysville, CA",,,Bobby,
+2867.0,v2,Charlotte,Charlotte,NC,"Charlotte, NC",,,Bobby,
+2868.0,v2,"Columbus, GA",Columbus,GA,"Columbus, GA",,,Bobby,
+2869.0,v2,Chattanooga,Chattanooga,TN,"Chattanooga, TN",,,Bobby,
+2870.0,v2,"Canton, GA",Canton,GA,"Canton, GA",,,Bobby,
+2871.0,v2,"Irmo, SC",Irmo,SC,"Irmo, SC",,,Bobby,
+2872.0,v2,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,
+2873.0,v2,Ackworth,Acworth,GA,"Acworth, GA",,,Bobby,
+2874.0,v2,"Blairsville, GA",Blairsville,GA,"Blairsville, GA",,,Bobby,
+2875.0,v2,Tulsa,Tulsa,OK,"Tulsa, OK",,,Bobby,
+2876.0,v2,PHI,Philadelphia,PA,"Philadelphia, PA",,,Bobby,
+2877.0,v2,"Newcastle, MA",Newcastle,MA,"Newcastle, MA",,no Newcastle in Massachusetts found,Bobby,
+2878.0,v2,,,,,,,,
+2879.0,v2,"Waldorf, MD",Waldorf,MD,"Waldorf, MD",,,Bobby,
+2880.0,v2,"Ft. Mills, SC",Fort Mill,SC,"Fort Mill, SC",,,Bobby,
+2881.0,v2,,,,,,,,
+2882.0,v2,HOU,Houston,TX,"Houston, TX",,,Bobby,
+2883.0,v2,"Dacula, GA",Dacula,GA,"Dacula, GA",,,Bobby,
+2884.0,v2,"Chickamauga, GA",Chickamauga,GA,"Chickamauga, GA",,,Bobby,
+2885.0,v2,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,
+2886.0,v2,TAM,Tampa,FL,"Tampa, FL",,,Bobby,
+2887.0,v2,"Villa Rica, GA",Villa Rica,GA,"Villa Rica, GA",,,Bobby,
+2888.0,v2,"Jackson, MS",Jackson,MS,"Jackson, MS",,,Bobby,
+2889.0,v2,"Sudbury, MA",Sudbury,MA,"Sudbury, MA",,,Bobby,
+2890.0,v2,"Fredon Township, NJ",Fredon Township,NJ,"Fredon Township, NJ",,,Bobby,
+2891.0,v2,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,
+2892.0,v2,"Queens, NY",Queens,NY,"Queens, NY",,,Bobby,
+2893.0,v2,Huntsville,Huntsville,AL,"Huntsville, AL",,,Bobby,
+2894.0,v2,"Lake Forest, CA",Lake Forest,CA,"Lake Forest, CA",,,Bobby,
+2895.0,v2,San Antonio,San Antonio,TX,"San Antonio, TX",,,Bobby,
+2896.0,v2,BIR,Birmingham,AL,"Birmingham, AL",,,Bobby,
+2897.0,v2,BOS,Boston,MA,"Boston, MA",,,Bobby,
+2898.0,v2,"Leo, IN",Leo,IN,"Leo, IN",,,Bobby,
+2899.0,v2,"Madison, WI",Madison,WI,"Madison, WI",,,Bobby,
+2900.0,v2,Marietta,Marietta,GA,"Marietta, GA",,,Bobby,
+2901.0,v2,Douglasville,Douglasville,GA,"Douglasville, GA",,,Bobby,
+2902.0,v2,,,,,,,,
+2903.0,v2,"Bismarck, ND",Bismarck,ND,"Bismarck, ND",,,Bobby,
+2904.0,v2,,,,,,,,
+2905.0,v2,"St. Marys, GA",St. Marys,GA,"St. Marys, GA",,,Bobby,
+2906.0,v2,,,,,,,,
+2907.0,v2,Winston-Salem,Winston-Salem,NC,"Winston-Salem, NC",,,Bobby,
+2908.0,v2,Loganville,Loganville,GA,"Loganville, GA",,,Bobby,
+2909.0,v2,"Woodstock, GA",Woodstock,GA,"Woodstock, GA",,,Bobby,
+2910.0,v2,DET,Detroit,MI,"Detroit, MI",,,Bobby,
+2911.0,v2,,,,,,,,
+2912.0,v2,"Oleatha, KS",Olathe,KS,"Olathe, KS",,,Bobby,
+2913.0,v2,PHX,Phoenix,AZ,"Phoenix, AZ",,,Bobby,
+2914.0,v2,,,,,,,,
+2915.0,v2,,,,,,,,
+2916.0,v2,"Sewell, NJ",Sewell,NJ,"Sewell, NJ",,,Bobby,
+2917.0,v2,,,,,,,,
+2918.0,v2,SEA,Seattle,WA,"Seattle, WA",,,Bobby,
+2919.0,v2,Alpharetta,Alpharetta,GA,"Alpharetta, GA",,,Bobby,
+2920.0,v2,STL,St. Louis,MO,"St. Louis, MO",,,Bobby,
+2921.0,v2,"Monroe, GA",Monroe,GA,"Monroe, GA",,,Bobby,
+2922.0,v2,DAL,Dallas,TX,"Dallas, TX",,,Bobby,
+2923.0,v2,Raleigh,Raleigh,NC,"Raleigh, NC",,,Bobby,
+2924.0,v2,Loganville,Loganville,GA,"Loganville, GA",,,Bobby,
+2925.0,v2,"Wrens, GA",Wrens,GA,"Wrens, GA",,,Bobby,
+2926.0,v2,BAL,Baltimore,MD,"Baltimore, MD",,,Bobby,
