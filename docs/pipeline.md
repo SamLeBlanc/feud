@@ -16,7 +16,7 @@ Supporting sources: [`human_archive/game_info/`](../human_archive/game_info/) (e
 
 ## Notebooks
 
-All notebooks are in [`python/`](../python/). The links open the `.ipynb` file. From the repo you can view it in VS Code or Jupyter (see [Viewing and running](#viewing-and-running)).
+Current notebooks are in [`python/`](../python/); older ones are in `human_archive/`. The links open the `.ipynb` file. From the repo you can view it in VS Code or Jupyter (see [Viewing and running](#viewing-and-running)).
 
 | Notebook | Status | What it does |
 |---|---|---|
@@ -27,13 +27,13 @@ All notebooks are in [`python/`](../python/). The links open the `.ipynb` file. 
 | [Guesses&Answers.ipynb](../python/Guesses%26Answers.ipynb) | Current | Expands each round's `All_Entries` into one row per entry → `all_entries.csv` |
 | [Supa.ipynb](../python/Supa.ipynb) | Utility | Reads `ff_episode_guide` and `ff_round_ff_parsed`; checks family names against YouTube TV captions. **Contains a hardcoded service key; never commit or share it.** |
 | [Bobby Extract - Current.ipynb](../python/Bobby%20Extract%20-%20Current.ipynb) | Current (re-run for new posts) | Downloads Bobby's posts and splits them into posts, comments, games and rounds; fixes his family-name typos (checked against Trakt and video) |
-| [Bobby Extract - OG.ipynb](../python/Bobby%20Extract%20-%20OG.ipynb) | Historical | The original extractor |
-| [FEUD.ipynb](../python/FEUD.ipynb) | Probably historical (unconfirmed) | Earlier all-in-one notebook; was critical at one point |
+| [Bobby Extract - OG.ipynb](../human_archive/python/Bobby%20Extract%20-%20OG.ipynb) | Historical | The original extractor |
+| [FEUD.ipynb](../human_archive/python/FEUD.ipynb) | Probably historical (unconfirmed) | Earlier all-in-one notebook; was critical at one point |
 | [openai_feud.py](../python/openai_feud.py) | Historical | gpt-4o, run 10 times per round, keeping the output most runs agreed on; produced the first Round_Fixed candidates ([details](round-fixed-format.md#where-round_fixed-came-from)). **Contains a hardcoded OpenAI key.** |
 | [human_archive/game_info/*.ipynb](../human_archive/game_info/) | Archive | Episode and air-date scrapers: Google sidebar, IMDB, Philo, TV Guide, Trakt |
-| [yttv/*.ipynb](../yttv/) | In progress | YouTube TV episode list and captions |
+| [human_archive/yttv/](../human_archive/yttv/) | Archive | First YouTube TV episode list, caption search, screenshots and face-recognition tests. They expect to run from `yttv/`. The current scripts are in [`yttv/`](../yttv/) |
 
-The FF, FM and SD notebooks share the same helper cells: **Sheet Funcs** (`load_df_from_sheet`, `write_to_sheet`) and **Supa Funcs** (`read_supabase_table`, `write_supabase_table`, `create_or_replace_supabase_table`). `Bobby Extract - Current` and `FEUD` still read `../tables_final/`, which moved to `human_archive/tables_final/` on 2026-12-28: fix that path before running those cells. Each one starts from Supabase `ff_round_family` (rounds joined with family info), and the "Refresh" section is the part you re-run.
+The FF, FM and SD notebooks share the same helper cells: **Sheet Funcs** (`load_df_from_sheet`, `write_to_sheet`) and **Supa Funcs** (`read_supabase_table`, `write_supabase_table`, `create_or_replace_supabase_table`). `Bobby Extract - Current` still reads `../tables_final/`, which moved to `human_archive/tables_final/` on 2026-12-28: fix that path before running those cells. The original `FF.ipynb` still writes a copy to `../browser_game/`, which moved to `human_archive/browser_game/` on 2027-01-01 (`FF_v1v2` has the new path). Each one starts from Supabase `ff_round_family` (rounds joined with family info), and the "Refresh" section is the part you re-run.
 
 **Since the v2 merge, don't run the originals' last cell.** `create_or_replace_supabase_table` drops the parsed table and recreates it from v1 rows only, which deletes the v2 rows. The original notebooks also now read v2 rounds from `ff_round_family`. Use the `_v1v2` copies.
 
