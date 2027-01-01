@@ -23,7 +23,7 @@ _TODO: earlier history, failed approaches worth remembering, key decisions._
 ## Where we are now
 
 - Regular rounds: 8,352 of 8,544 resolved. The rest are in `df_unresolved_full.csv` with notes.
-- Fast Money: 2,135 rounds, all complete. Sudden Death: 416 rounds.
+- Fast Money: v1 2,125 of 2,135 resolved, v2 260 of 720 (2026-12-31; the rest of v2 mostly passes the checker but isn't marked). Sudden Death: 416 v1 rounds.
 - Answer grouping (`all_entries.csv`, Class column) is an early draft.
 
 ## Where we're going

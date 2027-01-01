@@ -86,6 +86,18 @@ Unsaid 6PM, swim & cut
 - Five questions, then one line per player with five answers in question order.
 - Colours from Bobby's HTML are kept as `<color=…>` tags: **red = 0 points**, **green = the #1 answer**.
 - `Unsaid` lists the #1 answers for the questions where nobody gave the #1 answer.
+- **No answer** to a question is `X`, with no colour, in that question's place. Every player has exactly five answers.
+- **Ties for #1** (the checker needs these marks):
+
+| How many of the tied answers were given | Write |
+|---|---|
+| Both (2/2) | Both answers green, and a last line `T1 2/2 Q3` |
+| One (1/2) | The one given green, and the other in Unsaid: `four (T1 1/2 Q2)` |
+| Neither (0/2) | In Unsaid: `5 + 7 (T1 0/2 Q1)` |
+
+- A three-way tie has no agreed form yet (v1 2827, v2 13058): leave it unresolved.
+- An "&" inside an answer becomes `'n`, because "&" separates answers. A name with a number is written `Karla II`, not `Karla #2`.
+- Answers Bobby gives after "game over" (G.O.) are that player's last answers; keep them.
 
 ## Sudden Death (SD)
 

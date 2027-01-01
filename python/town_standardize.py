@@ -9,7 +9,11 @@ imported: every Location is worked out again from the rules below, so the table 
 
 Columns: FamilyID, DataVersion, Location_Raw (as Bobby wrote it), City, State (two-letter code, DC for Washington),
 Town ("City, ST"; "" when there is no place), Town_Note (where the family is originally from, or what the field held when
-it is not a town), Town_Flag ("" = sure; otherwise why it is a guess: Sam can check those).
+it is not a town), Town_Flag ("" = sure; otherwise why it is a guess: Sam can check those), Town_Source ("Bobby", or
+"captions" when Bobby wrote no town and the town comes from Steve's introduction in the YouTube TV captions), Caption_Town
+(Bobby + captions: Bobby's city, with the state Steve says, when Bobby wrote no state), Caption_Town
+(the town Steve says, standardized, whatever Bobby wrote; blank without captions). A Bobby town that Steve contradicts is
+flagged "Steve says ...". The captions are read by yttv/caption_review/intro_check.py; run that first.
 
 How a Location is read, in order:
   1. "X; orig. from Y": the town is X and the note says "Originally from Y". With only "orig. from Y", the town is Y when
@@ -207,6 +211,77 @@ def standardize(loc):
     return dict(City=c, State=s, Town=f"{c}, {s}" if c and s else c, Town_Note=note, Town_Flag=f)
 
 
+# --- towns from Steve's introductions in the YouTube TV captions (yttv/caption_review/intro_check.csv) ---
+CAPTION_FILE = os.path.join(HERE, "..", "yttv", "caption_review", "intro_check.csv")
+STATE_NAMES = {
+    "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA", "Cali": "CA", "Colorado": "CO",
+    "Connecticut": "CT", "Delaware": "DE", "Florida": "FL", "Georgia": "GA", "G.A": "GA", "Hawaii": "HI", "Idaho": "ID",
+    "Illinois": "IL", "Indiana": "IN", "Iowa": "IA", "Kansas": "KS", "Kentucky": "KY", "Louisiana": "LA", "Maine": "ME",
+    "Maryland": "MD", "Massachusetts": "MA", "Mass": "MA", "Michigan": "MI", "Minnesota": "MN", "Mississippi": "MS",
+    "Missouri": "MO", "Montana": "MT", "Nebraska": "NE", "Nevada": "NV", "New Hampshire": "NH", "New Jersey": "NJ",
+    "New Mexico": "NM", "New York": "NY", "North Carolina": "NC", "North Dakota": "ND", "Ohio": "OH", "Oklahoma": "OK",
+    "Oregon": "OR", "Pennsylvania": "PA", "P.A": "PA", "Pa": "PA", "Rhode Island": "RI", "South Carolina": "SC",
+    "South Dakota": "SD", "Tennessee": "TN", "Texas": "TX", "Utah": "UT", "Vermont": "VT", "Virginia": "VA",
+    "Washington": "WA", "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY", "D.C": "DC", "Dc": "DC",
+}
+NICK = {"Our Nation's Capital": "Washington", "Our Nation'S Capital": "Washington", "Hotlanta": "Atlanta", "L.A.": "Los Angeles", "L.A": "Los Angeles", "Philly": "Philadelphia", "Oaktown": "Oakland"}
+LEAD = re.compile(r"^(right here in|right here,|right up the road in|right up the road,|right here|straight out of|"
+                  r"the boogie[- ]down|my hometown of|hometown of|hometown|beautiful|sunny|the great state of|the)\s*", re.I)
+
+
+def caption_town(said):
+    """Steve's 'from PLACE, STATE' as intro_check.py read it -> (city, state) or None when it is not clearly a town"""
+    if not said or ", " not in said:
+        return None
+    city, st = [x.strip() for x in said.rsplit(", ", 1)]
+    for _ in range(2):
+        city = LEAD.sub("", city).strip(" ,-")
+    if "-" in city and re.search(r"-\s*-|--", city):  # 'Philly--Philadelphia'
+        parts = [NICK.get(x.strip(" -"), x.strip(" -")) for x in re.split(r"-+", city) if x.strip(" -")]
+        city = max(parts, key=len)
+    city = NICK.get(city, city).replace("East. ", "East ")
+    if city == "Washington" and st in ("Washington", "D.C", "Dc", "DC"):
+        return ("Washington", "DC")
+    if st in STATE_NAMES:
+        st = STATE_NAMES[st]
+    elif NICK.get(st, st) in NO_STATE and isinstance(NO_STATE[NICK.get(st, st)], str):  # 'The Motor City, Detroit'
+        city, st = NICK.get(st, st), NO_STATE[NICK.get(st, st)]
+    else:
+        return None
+    if not city or len(city) > 30 or not re.match(r"^[A-Z][A-Za-z .'\-]+$", city):
+        return None
+    c, s2, _ = place(f"{city}, {st}")
+    return (c, s2) if c else None
+
+
+def caption_towns():
+    """FamilyID, DataVersion -> (Town, how many of the family's intros said it, how many intros named a town)"""
+    from collections import Counter, defaultdict
+    if not os.path.exists(CAPTION_FILE):
+        return {}
+    said = defaultdict(Counter)
+    for r in csv.DictReader(open(CAPTION_FILE, encoding="utf-8")):
+        if r["Day_Check"] == "weak":
+            continue
+        t = caption_town(r["Town_Said"])
+        if t:
+            said[(float(r["FamilyID"]), r["DataVersion"])][f"{t[0]}, {t[1]}"] += 1
+    return {k: (c.most_common(1)[0][0], c.most_common(1)[0][1], sum(c.values())) for k, c in said.items()}
+
+
+# caption towns read by hand (2026-12-29): FamilyID, Caption_Town, Flag, Heard. These win over intro_check.csv; an empty
+# Caption_Town means the captions disagree or were misheard, so nothing is filled in. Where the town differs from
+# Bobby's, his stays and the family is in towns/town_conflicts.csv (Supabase ff_family_town_conflict).
+CHECKED_FILE = os.path.join(HERE, "towns", "caption_towns_checked.csv")
+
+
+def checked_towns():
+    """FamilyID -> (town or '', flag)"""
+    if not os.path.exists(CHECKED_FILE):
+        return {}
+    return {float(r["FamilyID"]): (r["Caption_Town"], r["Flag"]) for r in csv.DictReader(open(CHECKED_FILE, encoding="utf-8"))}
+
+
 def load():
     import psycopg2
     from dotenv import dotenv_values
@@ -220,10 +295,51 @@ def main(write=False):
     cur = con.cursor()
     cur.execute('select "FamilyID", "DataVersion", "Location" from ff_family order by "FamilyID", "DataVersion"')
     rows = []
-    for fid, ver, loc in cur.fetchall():
-        rows.append(dict(FamilyID=float(fid), DataVersion=ver, Location_Raw=(loc or "").strip(), **standardize(loc)))
+    caps = caption_towns()
+    checked = checked_towns()
+    fetched = cur.fetchall()
+    # Bobby's spelling of each city, to correct the captions' spelling ('Mcpherson' -> 'McPherson')
+    bobby_city = {}
+    for fid, ver, loc in fetched:
+        d = standardize(loc)
+        if d["City"] and d["State"]:
+            bobby_city.setdefault((d["City"].lower(), d["State"]), d["City"])
+    def fix_case(t):
+        c, st = t.rsplit(", ", 1)
+        return f"{bobby_city.get((c.lower(), st), c)}, {st}", (c.lower(), st) in bobby_city
+    for fid, ver, loc in fetched:
+        r = dict(FamilyID=float(fid), DataVersion=ver, Location_Raw=(loc or "").strip(), **standardize(loc))
+        hand = checked.get(float(fid))
+        ct = caps.get((float(fid), ver)) if hand is None else (hand[0], 1, 1) if hand[0] else None
+        known = True
+        if ct and hand is None:
+            t, known = fix_case(ct[0])
+            ct = (t,) + ct[1:]
+        r["Caption_Town"] = ct[0] if ct else ""
+        r["Town_Source"] = "Bobby" if r["Town"] else ""
+        if hand and hand[1] and not r["Location_Raw"] and not ct:
+            r["Town_Flag"] = hand[1]
+        if ct and (not r["Location_Raw"] or (not r["Town"] and r["Town_Note"].startswith("Originally from"))):
+            # Bobby wrote no town: use the one Steve says in the family's introduction
+            c, st = ct[0].rsplit(", ", 1)
+            flags = [] if known else ["spelling from captions: no Bobby town has it"]
+            if hand and hand[1]:
+                flags.append(hand[1])
+            if ct[1] != ct[2]:
+                flags.append(f"captions name {ct[2] - ct[1]} other town(s) for this family")
+            r.update(City=c, State=st, Town=ct[0], Town_Source="captions", Town_Flag="; ".join(flags))
+        elif ct and r["Town"] and ct[0] != r["Town"] and not re.search(r",\s*[A-Z]{2}$", r["Location_Raw"]) \
+                and ct[0].rsplit(", ", 1)[0].lower() == r["City"].lower():
+            # Bobby gave the city with no state and the state was guessed: Steve's state wins
+            st = ct[0].rsplit(", ", 1)[1]
+            r.update(State=st, Town=f"{r['City']}, {st}", Town_Source="Bobby + captions",
+                     Town_Flag="state from Steve's introduction (Bobby wrote no state)")
+        elif ct and r["Town"] and ct[0] != r["Town"]:
+            r["Town_Flag"] = (r["Town_Flag"] + "; " if r["Town_Flag"] else "") + f"Steve says {ct[0]}"
+        rows.append(r)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    cols = ["FamilyID", "DataVersion", "Location_Raw", "City", "State", "Town", "Town_Note", "Town_Flag"]
+    cols = ["FamilyID", "DataVersion", "Location_Raw", "City", "State", "Town", "Town_Note", "Town_Flag", "Town_Source",
+            "Caption_Town"]
     with open(OUT, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
         w.writeheader()
@@ -236,9 +352,11 @@ def main(write=False):
         cur.execute("""create table if not exists ff_family_town ("FamilyID" double precision not null, "DataVersion" text not null,
             "Location_Raw" text, "City" text, "State" text, "Town" text, "Town_Note" text, "Town_Flag" text,
             primary key ("FamilyID", "DataVersion"))""")
+        cur.execute('alter table ff_family_town add column if not exists "Town_Source" text')
+        cur.execute('alter table ff_family_town add column if not exists "Caption_Town" text')
         cur.execute("delete from ff_family_town")
         from psycopg2.extras import execute_values  # one round trip, not one per row
-        execute_values(cur, "insert into ff_family_town values %s", [[r[c] for c in cols] for r in rows], page_size=1000)
+        execute_values(cur, "insert into ff_family_town (" + ", ".join(f'"{c}"' for c in cols) + ") values %s", [[r[c] for c in cols] for r in rows], page_size=1000)
         con.commit()
         cur.execute("select count(*) from ff_family_town")
         print("ff_family_town rows:", cur.fetchone()[0])

@@ -298,13 +298,24 @@ clips had made, and 273 were left for Sam.)
 | `channel.json` | The channel's video list (id, title, length), saved the first time and reused; `clips.py fetch N --refresh-list` reloads it to pick up new uploads. PC only. |
 | `fetch.log`, `loop.log` | PC downloads; one line per batch with running totals |
 
+**Scan cost** (2026-12-29): 78% of the clips phase was the cleanup after the scan, making cloud calls for every video ever
+queued (60 to 80 idle minutes a run). `run_batch.sh` now removes the empty leftover folders and cleans up only the videos
+of that run.
+
+**Two PCs** (2026-12-29): each PC fetches only its own share of the channel, set in `clips/part.txt` (`1/2`, `2/2`, or
+`1/1` for everything; local, never copy it). A video's share comes from its id, and `clips_loop_start.sh` claims the share
+in the bucket (`data/clips_parts/`) and refuses one another PC holds. Only share 1 starts the cloud scan. Setup for the
+second PC: [photos/CLIPS_SECOND_PC.md](../photos/CLIPS_SECOND_PC.md); its files are in the bucket under `pc_kit/`
+(copy them again after changing `clips.py` or the loop scripts). The window and `clips/loop.log` say when downloads and
+scans start and stop, with a `STATUS` line every hour. Before this version: `archive/clips_loop_2026-12-29/`.
+
 **Run it** (PC): double-click `photos/clips_loop_start.cmd`. It opens the loop in its own window, outside Claude, with
 Sam's settings (20 s between videos, batches of 100, no rest), and refuses to start twice (`clips/loop.pid`). Close the
 window to stop it. The owner's Google account comes from `clips/.gcloud_account` (local, never commit it).
 `FF_PAUSE` is the pause between videos (default 60), `REST` a rest between batches (default 3600), the number the
 batch size. On YouTube's bot check or two failures in a row it waits an hour (`RETRY`, default 3600 s; what was
 downloaded still gets scanned) and tries again; it ends when the channel is done. The cloud starts by itself in the background whenever it is off and at least
-`MIN_Q` (50) videos are queued; `touch clips/hold` keeps it off (for editing the master manifest from the PC),
+`MIN_Q` (150 since 2026-12-29, was 50; bigger batches use the 80 CPUs better) videos are queued; `touch clips/hold` keeps it off (for editing the master manifest from the PC),
 removing the file lets it start again. The PC must stay on and awake; no Claude session is needed. As a cost limit,
 `feud-batch` powers off 4 hours after it starts (`cloud/startup_limit.sh`) unless `~/KEEP_ON` exists on it. One video: `python clips.py fetch 0 <id>`;
 redo videos already done: add `--redo`. **Rescan without YouTube:** `python clips.py requeue <id ...>` (or `all`)

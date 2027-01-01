@@ -64,6 +64,7 @@ The connection settings are in `python/.env` (`SUPABASE_URL`, `SUPABASE_USER_ROL
 | `ff_episode_guide` | GameID → season, episode, version. v2 rows also have air dates and the proposed TheTVDB match (`TVDB_*`, `match_quality`) |
 | `ff_post`, `ff_post_content`, `ff_post_date`, `ff_comment`, `ff_comment_date`, `ff_game`, `ff_game_content`, `ff_round_content`, `ff_family`, `ff_player` | Facts from Bobby's blog. Older v1-only CSV copies (named `fct_*`) are in [`tables_final/`](../tables_final/) |
 | `ff_family_town` | Standardized family towns, one row per FamilyID + DataVersion: Location_Raw (as Bobby wrote it), City, State (two-letter, DC for Washington), Town ("City, ST"), Town_Note ("Originally from …", or why the field isn't a town), Town_Flag (empty = sure; otherwise why it's a guess), Town_Source (Bobby, captions, or Bobby + captions), Caption_Town (the town Steve says in the family's introduction). Built by [`town_standardize.py`](../python/town_standardize.py) from `ff_family.Location`, which it only reads; see [Family towns](#family-towns) |
+| `ff_family_town_conflict` | 24 families whose town differs between Bobby and the captions: both towns, what was heard, a quote, Claude's note and an empty `Sam_Decision`. Bobby's town stays in use. Filled by [`town_conflicts.py --write`](../python/town_conflicts.py) from `python/towns/town_conflicts.csv`; it never overwrites `Sam_Decision` |
 | `ff_caption_answer`, `ff_caption_relationship`, `ff_caption_fact`, `ff_caption_name`, `ff_caption_bobby_slip`, `ff_caption_faceoff`, `ff_caption_coverage` | Findings from the YouTube TV captions, created 2026-12-27: what was said beside Bobby's answer, how players are related, facts, name differences, slips in Bobby's record, faceoff order, and which games have captions. Read-only with the public key. `yttv/caption_review/to_supabase.py --write` refills them from the CSVs |
 | `ff_bullseye`, `ff_split_issues` | v2 only: the Bullseye segment, and problems found while splitting posts into games |
 | `ff_b31` | An old benchmark snapshot (one row per v1 game); not part of the pipeline |
@@ -83,6 +84,11 @@ caption episode ("from Canton, Georgia, it's the Griffin family") into `intro_ch
 - fills the town from the captions when Bobby wrote none (`Town_Source` = captions; a spelling no Bobby town has is flagged);
 - takes Steve's state when Bobby wrote a city with no state (`Bobby + captions`, e.g. Gainesville → Gainesville, GA);
 - otherwise keeps Bobby's town and flags "Steve says …" where the two differ (often a caption misspelling).
+
+On 2026-12-29 the introductions were reread for all 2,294 games with captions, and the town facts in `ff_caption_fact` were
+added. The hand-checked result is [`python/towns/caption_towns_checked.csv`](../python/towns/caption_towns_checked.csv), which
+wins over `intro_check.csv`. It filled 424 more towns; 2,393 of 2,771 families now have one. Real differences from Bobby are in
+[`python/towns/town_conflicts.csv`](../python/towns/town_conflicts.csv) and `ff_family_town_conflict`.
 Run `intro_check.py` first so the captions are current. `yttv/` is untracked; without it the caption columns stay blank.
 
 ```
@@ -96,6 +102,9 @@ rules and warns that the table is out of date. Every town was checked by hand on
 [`python/towns/town_mapping.csv`](../python/towns/town_mapping.csv) lists each spelling Bobby used with its clean town, family
 count and flag (flagged ones first). New spellings need a rule in the script: one with no state is flagged "not recognized",
 but one with a state is kept as written, so check new families' towns after an import.
+
+Feud Explorer also shows the caption facts and relationships on family and player pages, Steve's facts at `#steve`, and each
+game's captions at `#captions/<GameID>` (from `yttv/captions/clean/`). Its export needs `yttv/` on this PC.
 
 ## Viewing and running
 
@@ -120,6 +129,10 @@ Start Jupyter **from `python/`**, because the credential paths (`.env`, `feudbas
 | `create_or_replace_supabase_table` | Original notebooks: **drops** the table and recreates it (deletes v2 rows). `_v1v2` notebooks: replaces only the chosen versions' rows |
 
 In the `_v1v2` notebooks, `WRITE = False` turns every write into a CSV in `python/check_v1v2/` (made when needed; delete it when you're done).
+
+**FM checker (2026-12-31).** `FM_v1v2` now catches a tie for #1 that isn't marked and reads two tie marks on one line. Before this change:
+`archive/FM_v1v2_before_2026-12-31.ipynb`. The same day's fixes went straight to the changed cells and rows, not through the notebook, so
+`fm_final.csv` and `v2/out/fm_final_v2.csv` are older than the sheets and Supabase until the notebook is next run with `WRITE = True`.
 
 Before a write, save a backup. The `df_finished_benchmark/` and `previous_benchmarks/` folders hold earlier snapshots; Supabase and sheet backups go in `archive/supabase_backups/` as zips.
 
