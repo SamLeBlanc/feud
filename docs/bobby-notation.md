@@ -42,7 +42,7 @@ R2: Name the WORST place for you to lose your temper:          ← round label +
 | `Not needed: Food- 13`, `Not needed to be hit` | Steal already happened; Steve revealing the rest | Unsaid answer; the round is over |
 | `Steal to W or L Game`, `Steal to Continue`, `GW` | Filler commentary | None |
 | `R2 (men)`, `(women)`, `(ladies)` | The survey was of men or women only | Part of the question text |
-| **`BF`** | **Unknown.** Sam once worked it out and forgot. | **Open question.** Don't interpret it. |
+| **`BF`** | Brain freeze: the player gave no answer (Sam, 2027-01-01) | A strike, with no board slot. If a round doesn't fit that, add it to Sam's review list |
 
 ## How Unsaid answers are introduced
 
@@ -74,7 +74,7 @@ BA: Ask lotsa questions
 - "x" inside words (xmas, xray) isn't a strike.
 - `x/y` answers (`Store/mall`) are one answer with alternate wordings. Don't split them.
 - Bobby writes family names in the plural ("Praegers"). The family tables have both singular (`Family`) and plural (`Family_p`).
-- Curly and straight quotes differ. Family names with quotes have broken matching before (RoundIDs 2283/2284).
+- Curly and straight quotes are the same mark (Sam, 2027-01-01). `FF_v1v2.ipynb` compares family names that way and keeps the family table's spelling. In Round_Fixed, write a family name as the family table does.
 
 ## Bobby's mistakes
 

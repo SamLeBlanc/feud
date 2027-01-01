@@ -28,7 +28,7 @@ Current notebooks are in [`python/`](../python/); older ones are in `human_archi
 | [Supa.ipynb](../python/Supa.ipynb) | Utility | Reads `ff_episode_guide` and `ff_round_ff_parsed`; checks family names against YouTube TV captions. **Contains a hardcoded service key; never commit or share it.** |
 | [Bobby Extract - Current.ipynb](../python/Bobby%20Extract%20-%20Current.ipynb) | Current (re-run for new posts) | Downloads Bobby's posts and splits them into posts, comments, games and rounds; fixes his family-name typos (checked against Trakt and video) |
 | [Bobby Extract - OG.ipynb](../human_archive/python/Bobby%20Extract%20-%20OG.ipynb) | Historical | The original extractor |
-| [FEUD.ipynb](../human_archive/python/FEUD.ipynb) | Probably historical (unconfirmed) | Earlier all-in-one notebook; was critical at one point |
+| [FEUD.ipynb](../human_archive/python/FEUD.ipynb) | Historical | Earlier all-in-one notebook, fully replaced by FF, FM and SD (Sam, 2027-01-01) |
 | [openai_feud.py](../python/openai_feud.py) | Historical | gpt-4o, run 10 times per round, keeping the output most runs agreed on; produced the first Round_Fixed candidates ([details](round-fixed-format.md#where-round_fixed-came-from)). **Contains a hardcoded OpenAI key.** |
 | [human_archive/game_info/*.ipynb](../human_archive/game_info/) | Archive | Episode and air-date scrapers: Google sidebar, IMDB, Philo, TV Guide, Trakt |
 | [human_archive/yttv/](../human_archive/yttv/) | Archive | First YouTube TV episode list, caption search, screenshots and face-recognition tests. They expect to run from `yttv/`. The current scripts are in [`yttv/`](../yttv/) |
@@ -105,6 +105,10 @@ but one with a state is kept as written, so check new families' towns after an i
 
 Feud Explorer also shows the caption facts and relationships on family and player pages, Steve's facts at `#steve`, and each
 game's captions at `#captions/<GameID>` (from `yttv/captions/clean/`). Its export needs `yttv/` on this PC.
+
+**Fast Money records (2027-01-01).** Each Fast Money round shows the family's Fast Money record coming in ("1–1") and each earlier
+result. It is worked out at export by `tools/feud-explorer/fm_history.py` in the leblanc.work repo and is not stored in Supabase.
+Split FamilyIDs, games that aired out of order and games missing from Bobby's posts are listed by hand in that file, from the captions.
 
 ## Viewing and running
 
