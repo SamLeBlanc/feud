@@ -1,6 +1,6 @@
 # Data dictionary
 
-IDs: `GameID` is one game (one episode). `RoundID` is unique across all round types. `FamilyID` refers to `ff_family`. Every Supabase `ff_` table also has `DataVersion` (`v1` = posts up to 2/3/23, `v2` = later posts; see [v2.md](v2.md)). Episodes are labelled `S<season> E<episode>` (e.g. `S12 E1`).
+IDs: `GameID` is one game (one episode). `RoundID` is unique across all round types. `FamilyID` refers to `ff_family`. Episodes are labelled `S<season> E<episode>` (e.g. `S12 E1`).
 
 ## Shared round columns (FF, FM, SD finals)
 
@@ -18,7 +18,7 @@ IDs: `GameID` is one game (one episode). `RoundID` is unique across all round ty
 | `notes` | Why a round was edited or left unresolved (`Source requested` = a note for future readers) |
 | `Round_Content_Resolved` | `FALSE` = can't be verified; excluded from trusted analysis |
 
-## `python/ff_final.csv`: regular rounds (8,544)
+## `python/ff_final.csv`: regular rounds (11,418)
 
 | Column | Meaning |
 |---|---|
@@ -33,7 +33,7 @@ IDs: `GameID` is one game (one episode). `RoundID` is unique across all round ty
 
 The FF Google Sheet and the Supabase table `ff_round_ff_parsed` also carry the working columns: `All_Entries` (JSON, with `name` and `name_source` on each entry), `Interpolation_Changes`, `faceoff_max`, slot and score lists, per-section guess and strike counts, `finished`, `youtube`, and the check flags.
 
-## `python/fm_final.csv`: Fast Money (2,135)
+## `python/fm_final.csv`: Fast Money (2,855)
 
 | Column | Meaning |
 |---|---|
@@ -49,7 +49,7 @@ The FF Google Sheet and the Supabase table `ff_round_ff_parsed` also carry the w
 | `FamilyPlaying` | The family playing Fast Money (the game winner) |
 | `complete` | All checks pass |
 
-## `python/sd_final.csv`: Sudden Death (416)
+## `python/sd_final.csv`: Sudden Death (527)
 
 | Column | Meaning |
 |---|---|
@@ -60,17 +60,19 @@ The FF Google Sheet and the Supabase table `ff_round_ff_parsed` also carry the w
 | `WinningFamily*`, `LosingFamily*` | Result |
 | `score_total`, `score_awarded` | Raw score (no multiplier) |
 
-## Root canonical files
+## Older snapshots in `human_archive/`
+
+From 2025, covering GameIDs 1–2136 only. Nothing reads them, and the Google Sheet is newer. Moved from the repo root on 2027-01-01.
 
 | File | Columns | Meaning |
 |---|---|---|
-| [`ff_round_fixed_rows.csv`](../ff_round_fixed_rows.csv) | RoundID, Round_Fixed, notes, Round_Content_Resolved | Round_Fixed for all regular rounds |
-| [`df_unresolved_full.csv`](../df_unresolved_full.csv) | 53 parse and check columns | Rounds that can't be verified, with notes on why |
-| [`all_entries.csv`](../all_entries.csv) | RoundID, answer, Review, Class | One row per entry. `Class` is a **draft** answer grouping (e.g. "eat/chew" → `eat`). `Review` is a working mark. |
+| [`ff_round_fixed_rows.csv`](../human_archive/ff_round_fixed_rows.csv) | RoundID, Round_Fixed, notes, Round_Content_Resolved | Round_Fixed for all regular rounds |
+| [`df_unresolved_full.csv`](../human_archive/df_unresolved_full.csv) | 53 parse and check columns | Rounds that can't be verified, with notes on why |
+| [`all_entries.csv`](../human_archive/all_entries.csv) | RoundID, answer, Review, Class | One row per entry. `Class` is a **draft** answer grouping (e.g. "eat/chew" → `eat`). `Review` is a working mark. |
 
-## `human_archive/tables_final/` (older v1-only copies of the Supabase fact tables)
+## `human_archive/tables_final/` (older copies of the Supabase fact tables)
 
-These CSVs predate the v2 merge and the `ff_` table names: `fct_post.csv` is a copy of `ff_post`, and so on. They have no v2 rows and no `DataVersion` column.
+These CSVs are from before the `ff_` table names: `fct_post.csv` is a copy of `ff_post`, and so on. They stop at Bobby's posts of 2/3/23.
 
 | File | Key columns |
 |---|---|

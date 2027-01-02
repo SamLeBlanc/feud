@@ -74,7 +74,7 @@ BA: Ask lotsa questions
 - "x" inside words (xmas, xray) isn't a strike.
 - `x/y` answers (`Store/mall`) are one answer with alternate wordings. Don't split them.
 - Bobby writes family names in the plural ("Praegers"). The family tables have both singular (`Family`) and plural (`Family_p`).
-- Curly and straight quotes are the same mark (Sam, 2027-01-01). `FF_v1v2.ipynb` compares family names that way and keeps the family table's spelling. In Round_Fixed, write a family name as the family table does.
+- Curly and straight quotes are the same mark (Sam, 2027-01-01). `FF.ipynb` compares family names that way and keeps the family table's spelling. In Round_Fixed, write a family name as the family table does.
 
 ## Bobby's mistakes
 

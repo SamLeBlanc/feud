@@ -1,0 +1,21 @@
+# The GitHub repo is PUBLIC. Secrets: never commit, never force-add.
+.env
+.env.*
+python/feudbase-*.json
+Supa.ipynb
+python/openai_feud.py
+photos/clips/.gcloud_account
+photos/cloud/upload_login.txt
+
+# Database and sheet backups, notebook check output (large)
+/archive/
+python/check_v1v2/
+python/supabase_backup_*/
+
+# Environments and caches
+feud_env/
+yttv/newenv/
+photos/_tools/
+__pycache__/
+.ipynb_checkpoints/
+.~lock.*

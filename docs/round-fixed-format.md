@@ -8,7 +8,7 @@ Round_Fixed started out as **LLM output** and was then corrected by hand.
 
 1. [`python/openai_feud.py`](../python/openai_feud.py) stripped each round's RoundHTML to plain text, keeping line breaks. Fast Money and Sudden Death rounds were skipped.
 2. It sent each round to **gpt-4o 10 times** (temperature 0.5). The prompt told the model to split the round into Question / Faceoff / Main Round / Steal Attempt / Unsaid and to copy Bobby's text **exactly**. The rules it encoded are now in [bobby-notation.md](bobby-notation.md).
-3. The 10 outputs were compared after normalising each one (lowercase, punctuation removed). The output that the most runs agreed on became the candidate. `MostCommonNormCount` (how many runs agreed) and `MostCommonNormOutput` are recorded in `df_unresolved_full.csv`.
+3. The 10 outputs were compared after normalising each one (lowercase, punctuation removed). The output that the most runs agreed on became the candidate. `MostCommonNormCount` (how many runs agreed) and `MostCommonNormOutput` are recorded in `human_archive/df_unresolved_full.csv`.
 4. Sam corrected every candidate by hand in the Google Sheet. `diff_text_not_in_chat` still flags words in RoundText that are missing from Round_Fixed, as a guard against text the LLM dropped.
 
 Since then, Round_Fixed has been maintained **by hand**, and the LLM isn't part of the pipeline.
@@ -19,7 +19,7 @@ Hand edits do two jobs: they normalise the layout, and they correct Bobby's veri
 
 ### Parsing calls Sam has confirmed
 
-These come from Sam's December 2026 review of v2 rounds (the "sams note to claude" column in the v2 FF sheet, RoundIDs 11097–11208). Apply them when parsing new Bobby rounds. Flag anything they don't cover.
+These come from Sam's December 2026 review (the "sams note to claude" column in what was then the v2 FF sheet, RoundIDs 11097–11208). Apply them when parsing new Bobby rounds. Flag anything they don't cover.
 
 - **X, XX or XXX is one strike.** In the main round, a run of X's is a single strike where nothing was said. The count is Bobby marking which strike it was, such as the second. (11097, 11165, 11173)
 - **Commentary isn't part of the answer.** Drop it from Round_Fixed and keep the score. It turns up most on the steal result: "Stockings- THAT OR SOCKS WORK (4)" becomes `Stockings (4)`, and "Corsage- WELL DONE (4)" becomes `Corsage (4)`. Asides in the Unsaid list, such as "I think Maria #1 said it but it wasn't taken", go too. (11101, 11119, 11122)
@@ -30,7 +30,7 @@ These come from Sam's December 2026 review of v2 rounds (the "sams note to claud
 - **A sweep with 1 BA left is a strong hint, not a rule.** When the board has one BA left and the sweep ends on a hit with no slot, that hit is usually the BA (11149). It isn't always, so check the scores and open slots, and flag the round when they don't settle it.
 - **When Bobby's slot count doesn't fit**, such as a 6-slot board with a #6 and a separate BA, treat it as his mistake. Leave the round unresolved with "Source requested". (11112)
 - **"Didn't get: Y" with no slot** that could fit more than one slot, such as T3 or BA, stays unresolved. (11143)
-- **`Round_Content_Resolved` is Sam's field.** Nothing overwrites it. The `_v1v2` notebooks keep the sheet's value when they rewrite the sheet.
+- **`Round_Content_Resolved` is Sam's field.** Nothing overwrites it. The notebooks keep the sheet's value when they rewrite the sheet.
 
 ## Regular rounds (FF)
 
@@ -95,7 +95,7 @@ Unsaid 6PM, swim & cut
 | One (1/2) | The one given green, and the other in Unsaid: `four (T1 1/2 Q2)` |
 | Neither (0/2) | In Unsaid: `5 + 7 (T1 0/2 Q1)` |
 
-- A three-way tie has no agreed form yet (v1 2827, v2 13058): leave it unresolved.
+- A three-way tie has no agreed form yet (RoundIDs 2827 and 13058): leave it unresolved.
 - An "&" inside an answer becomes `'n`, because "&" separates answers. A name with a number is written `Karla II`, not `Karla #2`.
 - Answers Bobby gives after "game over" (G.O.) are that player's last answers; keep them.
 

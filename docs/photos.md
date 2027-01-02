@@ -229,7 +229,7 @@ PC  clips_loop.sh (Git Bash)  ──  clips.py fetch 100
      1 channel list (titles, lengths; saved in clips/channel.json, asked of YouTube again only with --refresh-list):
        skip tried, celebrity / compilation titles, over 10 minutes   (no per-video request)
      2 details + English captions, no video: skip celebrity (description); captions + title → top 5 candidate rounds
-       (every v1 + v2 round, clips/ref_rounds.csv); none fits → skip
+       (every round, clips/ref_rounds.csv); none fits → skip
      3 the 720p video with its audio (from the details saved in step 2: no second page request)
        → gs://feudbase-feud-photos/data/clips_queue/<video id>/ {v.mp4, job.json}
        (via clips/outbox/: videos upload in the background while the next one downloads; skip notes go up
@@ -298,7 +298,7 @@ clips had made, and 273 were left for Sam.)
 | `videos.csv` | one row per video tried: id, title, result (`ok`, `skipped: …`, `no match`, `not confirmed …`, `stopped: …`), game, round, episode, caption scores, how it was confirmed, when. It decides what has been tried; `stopped` videos are tried again |
 | `manifest_clips.csv`, `images/` | every clip picture, with the clip URL and second (`source_type youtube_clip`) |
 | `merged.txt` | ids already added to the master copy |
-| `ref_rounds.csv`, `ref_families.csv`, `ref_games.csv` | every round, roster and game, v1 + v2 (from Supabase, `clips.py` build_ref / ref_games). `dashboard.py` takes v2 games and families from them |
+| `ref_rounds.csv`, `ref_families.csv`, `ref_games.csv` | every round, roster and game (from Supabase, `clips.py` build_ref / ref_games). `dashboard.py` takes v2 games and families from them |
 | `channel.json` | The channel's video list (id, title, length), saved the first time and reused; `clips.py fetch N --refresh-list` reloads it to pick up new uploads. PC only. |
 | `fetch.log`, `loop.log` | PC downloads; one line per batch with running totals |
 
@@ -350,7 +350,6 @@ Last full review: 2026-12-27 (5,130 new pictures and 362 older ones). 4,081 conf
 | `clips_loop_start.cmd`, `clips_loop_start.sh` | start the clip loop in its own window |
 | `clip_review_sheets.py`, `clip_review_apply.py` | contact sheets for the clip review, and applying its decisions ([CLIPS_REVIEW.md](../photos/CLIPS_REVIEW.md)) |
 | `headshot_pick.py` | which of two headshots is better (above) |
-| `doc_refresh.py` | the progress-doc update, run by the hourly watchdog task (paused 2026-12-25) (gallery sheets in `gallery/`, ops files in `work/`) |
 | `board_check/` | boards vs Bobby (above) |
 | `cloud/` | VM scripts and units, `push.sh`, `sync_down.ps1`, the Cloud Run app |
 | `games.csv`, `targets_*.csv`, `ia_index.csv` | game list, rosters, IA search results (inputs) |

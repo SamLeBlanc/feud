@@ -15,8 +15,8 @@ Each Standard game has, in order:
 | Sudden Death (only if needed) | `SuddenDeath` | none: raw score, recorded but doesn't affect the game |
 | Fast Money | `FastMoney` | none |
 
-- Every game in the dataset has exactly four regular rounds (2,136 games → 8,544 rounds).
-- Sudden Death happens in 416 games.
+- Every game has four regular rounds. In the data, 2,853 of 2,858 games do; for the other 5, Bobby's posts cover only part of the game (11,418 rounds in all).
+- Sudden Death happens in 527 games.
 - A rare promotion week or big-money tournament may differ (for example, skipping Fast Money). It never introduces other multipliers.
 
 ## A regular round
@@ -63,7 +63,7 @@ they were said, so an unnamed faceoff answer is named only in a single-pair face
 | Cleared the Board | All answers found by the playing family; no steal |
 | Failed Steal Attempt | The steal guess was a strike; playing family wins |
 | Successful Steal Attempt | The steal guess was on the board; stealing family wins |
-| Undetermined | The code couldn't tell (7 rounds; see [open-questions](open-questions.md)) |
+| Undetermined | The code couldn't tell (37 rounds; see [open-questions](open-questions.md)) |
 
 ## The board
 
@@ -83,4 +83,4 @@ they were said, so an unnamed faceoff answer is named only in a single-pair face
 ## Sudden Death
 
 - A single question. The family that hits the higher answer wins the game.
-- `score_awarded` = the raw survey score (no multiplier).
+- `score_awarded` = the raw survey score (no multiplier). Sam chose this on 2027-01-01 and will confirm it later.

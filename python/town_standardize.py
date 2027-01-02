@@ -3,11 +3,11 @@
     feud_env\\Scripts\\python.exe python\\town_standardize.py            # writes python/towns/family_town.csv, prints what is flagged
     feud_env\\Scripts\\python.exe python\\town_standardize.py --write    # also replaces Supabase table ff_family_town
 
-ff_family is only read. The result goes to its own table, ff_family_town (one row per FamilyID + DataVersion), because the
-v2 import (v2/v2_06_supabase.py) rewrites ff_family's v2 rows and would drop extra columns. Re-run after new families are
+ff_family is only read. The result goes to its own table, ff_family_town (one row per FamilyID), so
+ff_family keeps exactly what Bobby wrote. Re-run after new families are
 imported: every Location is worked out again from the rules below, so the table always matches ff_family.
 
-Columns: FamilyID, DataVersion, Location_Raw (as Bobby wrote it), City, State (two-letter code, DC for Washington),
+Columns: FamilyID, Location_Raw (as Bobby wrote it), City, State (two-letter code, DC for Washington),
 Town ("City, ST"; "" when there is no place), Town_Note (where the family is originally from, or what the field held when
 it is not a town), Town_Flag ("" = sure; otherwise why it is a guess: Sam can check those), Town_Source ("Bobby", or
 "captions" when Bobby wrote no town and the town comes from Steve's introduction in the YouTube TV captions), Caption_Town
@@ -255,7 +255,7 @@ def caption_town(said):
 
 
 def caption_towns():
-    """FamilyID, DataVersion -> (Town, how many of the family's intros said it, how many intros named a town)"""
+    """FamilyID -> (Town, how many of the family's intros said it, how many intros named a town)"""
     from collections import Counter, defaultdict
     if not os.path.exists(CAPTION_FILE):
         return {}
@@ -265,7 +265,7 @@ def caption_towns():
             continue
         t = caption_town(r["Town_Said"])
         if t:
-            said[(float(r["FamilyID"]), r["DataVersion"])][f"{t[0]}, {t[1]}"] += 1
+            said[float(r["FamilyID"])][f"{t[0]}, {t[1]}"] += 1
     return {k: (c.most_common(1)[0][0], c.most_common(1)[0][1], sum(c.values())) for k, c in said.items()}
 
 
@@ -293,24 +293,24 @@ def load():
 def main(write=False):
     con = load()
     cur = con.cursor()
-    cur.execute('select "FamilyID", "DataVersion", "Location" from ff_family order by "FamilyID", "DataVersion"')
+    cur.execute('select "FamilyID", "Location" from ff_family order by "FamilyID"')
     rows = []
     caps = caption_towns()
     checked = checked_towns()
     fetched = cur.fetchall()
     # Bobby's spelling of each city, to correct the captions' spelling ('Mcpherson' -> 'McPherson')
     bobby_city = {}
-    for fid, ver, loc in fetched:
+    for fid, loc in fetched:
         d = standardize(loc)
         if d["City"] and d["State"]:
             bobby_city.setdefault((d["City"].lower(), d["State"]), d["City"])
     def fix_case(t):
         c, st = t.rsplit(", ", 1)
         return f"{bobby_city.get((c.lower(), st), c)}, {st}", (c.lower(), st) in bobby_city
-    for fid, ver, loc in fetched:
-        r = dict(FamilyID=float(fid), DataVersion=ver, Location_Raw=(loc or "").strip(), **standardize(loc))
+    for fid, loc in fetched:
+        r = dict(FamilyID=float(fid), Location_Raw=(loc or "").strip(), **standardize(loc))
         hand = checked.get(float(fid))
-        ct = caps.get((float(fid), ver)) if hand is None else (hand[0], 1, 1) if hand[0] else None
+        ct = caps.get(float(fid)) if hand is None else (hand[0], 1, 1) if hand[0] else None
         known = True
         if ct and hand is None:
             t, known = fix_case(ct[0])
@@ -338,7 +338,7 @@ def main(write=False):
             r["Town_Flag"] = (r["Town_Flag"] + "; " if r["Town_Flag"] else "") + f"Steve says {ct[0]}"
         rows.append(r)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    cols = ["FamilyID", "DataVersion", "Location_Raw", "City", "State", "Town", "Town_Note", "Town_Flag", "Town_Source",
+    cols = ["FamilyID", "Location_Raw", "City", "State", "Town", "Town_Note", "Town_Flag", "Town_Source",
             "Caption_Town"]
     with open(OUT, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n")
@@ -349,9 +349,9 @@ def main(write=False):
           f"{len({r['Town'] for r in have if r['Town']})} distinct (was {len({r['Location_Raw'] for r in have})}), "
           f"{sum(1 for r in have if r['Town_Flag'])} flagged; written to {OUT}")
     if write:
-        cur.execute("""create table if not exists ff_family_town ("FamilyID" double precision not null, "DataVersion" text not null,
+        cur.execute("""create table if not exists ff_family_town ("FamilyID" double precision not null,
             "Location_Raw" text, "City" text, "State" text, "Town" text, "Town_Note" text, "Town_Flag" text,
-            primary key ("FamilyID", "DataVersion"))""")
+            primary key ("FamilyID"))""")
         cur.execute('alter table ff_family_town add column if not exists "Town_Source" text')
         cur.execute('alter table ff_family_town add column if not exists "Caption_Town" text')
         cur.execute("delete from ff_family_town")
